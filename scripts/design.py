@@ -23,6 +23,7 @@ REV = "D"                                  # schematic title blocks
 COMPANY = "averyizatt.com  -  Water-Methanol Injection Controller"
 
 R0805 = "Resistor_SMD:R_0805_2012Metric"
+R1206 = "Resistor_SMD:R_1206_3216Metric"   # 0.25 W: parts that can see a 24 V jump start (pcbkit ratings check)
 C0805 = "Capacitor_SMD:C_0805_2012Metric"
 C1206 = "Capacitor_SMD:C_1206_3216Metric"
 JP_BRIDGED = "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
@@ -137,7 +138,7 @@ part("D5", "Device:D_TVS_Dual_AAC", "NUP2105L", "Package_TO_SOT_SMD:SOT-23",
 def sensor(name, adc, rpu=None, rs=None, rd=None, c=None):
     sig = name + "_IN"
     if rpu:        # fixed pull-up for an NTC thermistor / switch to ground
-        R(rpu, "2.49k", "+5V_SENS", sig, mpn="1% 0805")
+        R(rpu, "2.49k", "+5V_SENS", sig, fp=R1206, mpn="1% 0805")   # 1206: survives a wire shorted to 24 V
     R(rs, "10k", sig, adc, mpn="1% 0805")
     R(rd, "18k", adc, "GND", mpn="1% 0805")
     C(c, "100nF", adc, "GND")
@@ -161,7 +162,7 @@ R("R17", "4.7k", "PUMP_PWM", "GND")
 part("U3", "Driver_FET:FAN3111C", "UCC27517A", "Package_TO_SOT_SMD:SOT-23-5",
      {"1": "VDRV", "2": "GND", "3": "PUMP_PWM", "4": "GND", "5": "GATE_DRV"},
      "UCC27517ADBVR", "Low-side MOSFET gate driver, non-inverting (IN- tied to GND)")
-R("R16", "680R", "VIN", "VDRV")
+R("R16", "680R", "VIN", "VDRV", fp=R1206)      # 1206 (0.25 W): 0.11 W at a 24 V jump start was 95 % of an 0805
 part("D6", "Device:D_Zener", "15V", "Diode_SMD:D_SOD-123", {"1": "VDRV", "2": "GND"},
      "BZT52C15", "Keeps the gate-driver supply under 18 V")
 C("C14", "1uF 50V", "VDRV", "GND")

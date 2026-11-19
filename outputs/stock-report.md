@@ -1,6 +1,6 @@
 # Stock check - WaterMethController
 
-Checked 2026-11-18 21:11 through the Mouser / DigiKey APIs. The cart upload is still the final check.
+Checked 2026-11-18 22:35 through the Mouser / DigiKey APIs. The cart upload is still the final check.
 
 | Shop | Refs | MPN | Qty | Stock | Status | Unit | Line | Lifecycle | Lead | Other shop |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -30,11 +30,11 @@ Checked 2026-11-18 21:11 through the Mouser / DigiKey APIs. The cart upload is s
 | Mouser | Q1 Q2 | IPD025N06NATMA1 | 4 | 6160 | OK | $3.300 | $13.20 |  | 119 Days |  |
 | Mouser | Q3 | IPD50P04P4L11ATMA2 | 2 | 18145 | OK | $1.810 | $3.62 |  | 84 Days |  |
 | Mouser | R1 R23 | RC0805FR-071KL | 10 | 1883163 | OK | $0.018 | $0.18 |  | 112 Days |  |
-| Mouser | R2 R5 R10 | RC0805FR-072K49L | 10 | 173031 | OK | $0.018 | $0.18 |  | 112 Days |  |
+| Mouser | R2 R5 R10 | RC1206FR-072K49L | 10 | 11602 | OK | $0.025 | $0.25 |  | 112 Days |  |
 | Mouser | R3 R6 R8 R11 R13 R19 R26 R27 | RC0805FR-0710KL | 16 | 4342955 | OK | $0.018 | $0.29 |  | 112 Days |  |
 | Mouser | R4 R7 R9 R12 R14 | RC0805FR-0718KL | 10 | 54358 | OK | $0.018 | $0.18 |  | 112 Days |  |
 | Mouser | R15 | RC0805FR-07120RL | 10 | 541435 | OK | $0.018 | $0.18 |  | 112 Days |  |
-| Mouser | R16 | RC0805FR-07680RL | 10 | 149188 | OK | $0.021 | $0.21 |  | 112 Days |  |
+| Mouser | R16 | RC1206FR-07680RL | 10 | 148418 | OK | $0.030 | $0.30 |  | 112 Days |  |
 | Mouser | R17 R24 | RC0805FR-074K7L | 10 | 691159 | OK | $0.018 | $0.18 |  | 112 Days |  |
 | Mouser | R18 R25 | RC0805FR-0710RL | 10 | 432531 | OK | $0.038 | $0.38 |  | 112 Days |  |
 | Mouser | R20 | RC0805FR-07100KL | 10 | 1440868 | OK | $0.018 | $0.18 |  | 112 Days |  |
@@ -48,6 +48,6 @@ Checked 2026-11-18 21:11 through the Mouser / DigiKey APIs. The cart upload is s
 | DigiKey | U1 | AP63205WU-7 | 2 | 3426 | OK | $0.990 | $1.98 | Active | 32 weeks |  |
 | DigiKey | U3 U6 | UCC27517ADBVR | 4 | 8427 | OK | $1.060 | $4.24 | Active | 26 weeks |  |
 
-Parts total at these quantities: Mouser $119.72, DigiKey $6.22 (before shipping and tax).
+Parts total at these quantities: Mouser $119.88, DigiKey $6.22 (before shipping and tax).
 
 Every line is in stock and active.

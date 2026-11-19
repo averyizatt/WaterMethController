@@ -84,6 +84,8 @@ MOUSER_PN = {
 }
 for _v in ("1KL", "2K49L", "10KL", "18KL", "120RL", "680RL", "4K7L", "10RL", "100KL", "15KL"):
     MOUSER_PN["RC0805FR-07" + _v] = "603-RC0805FR-07" + _v
+for _v in ("2K49L", "680RL"):
+    MOUSER_PN["RC1206FR-07" + _v] = "603-RC1206FR-07" + _v
 
 ALT = {
     "U2": "Microchip ATA6563-GAQW1 or MCP2562FD-E/SN, NXP TJA1051T/3/1J (all SOIC-8 with VIO on pin 5, same pinout)",
@@ -111,6 +113,8 @@ def lookup(p):
     ref, val, fp = p["ref"], p["value"], p["fp"]
     if ref in ORDER:
         return ORDER[ref]
+    if p["sym"] == "Device:R" and fp.endswith("R_1206_3216Metric"):
+        return ("Yageo", "RC1206FR-07" + YAGEO[val])
     if p["sym"] == "Device:R" and fp.endswith("R_0805_2012Metric"):
         return ("Yageo", "RC0805FR-07" + YAGEO[val])
     if p["sym"] == "Device:C":

@@ -1,6 +1,6 @@
 # Datasheets - WaterMethController
 
-32 of 43 parts have a datasheet here; 18 checked against it. Rebuilt by `datasheets.py`.
+30 of 43 parts have a datasheet here; 18 checked against it. Rebuilt by `datasheets.py`.
 
 | Refs | MPN | Maker | Datasheet | Checked | Part |
 |---|---|---|---|---|---|
@@ -32,11 +32,11 @@
 | Q1 Q2 | IPD025N06NATMA1 | Infineon | [IPD025N06NATMA1.pdf](IPD025N06NATMA1.pdf) | 2026-11-18: Claude: TO-252 G pin 1 / D tab+pin 2 / S pin 3 matches Q_NMOS_GDS; VGS +/-20 V; VGS(th) 2.1-3.3 V so it needs the ~10 V+ gate drive; RthJA 40 K/W with 6 cm2 copper | Pump low-side switch, 60 V 2.5 mohm |
 | Q3 | IPD50P04P4L11ATMA2 | Infineon | [IPD50P04P4L11ATMA2.pdf](IPD50P04P4L11ATMA2.pdf) | 2026-11-18: Claude: G pin 1 / D pin 2+tab / S pin 3 matches Q_PMOS_GDS; drain to battery, source to load = body diode conducts the right way; VGS is limited to -16 V: the 10 V zener (SZMMSZ5240B) keeps it at -10 V (sim -9.997 V) | Reverse-battery protection MOSFET, -40 V 10.6 mohm P-channel |
 | R1 R23 | RC0805FR-071KL | Yageo | [RC0805FR-07.pdf](RC0805FR-07.pdf) | not checked | 1k |
-| R2 R5 R10 | RC0805FR-072K49L | Yageo | [RC0805FR-07.pdf](RC0805FR-07.pdf) | not checked | 2.49k |
+| R2 R5 R10 | RC1206FR-072K49L | Yageo | [link](https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf) | not checked | 2.49k |
 | R27 R3 R6 R8 R11 R13 R19 R26 | RC0805FR-0710KL | Yageo | [RC0805FR-07.pdf](RC0805FR-07.pdf) | not checked | 10k |
 | R4 R7 R9 R12 R14 | RC0805FR-0718KL | Yageo | [RC0805FR-07.pdf](RC0805FR-07.pdf) | not checked | 18k |
 | R15 | RC0805FR-07120RL | Yageo | [RC0805FR-07.pdf](RC0805FR-07.pdf) | not checked | 120R |
-| R16 | RC0805FR-07680RL | Yageo | [RC0805FR-07.pdf](RC0805FR-07.pdf) | not checked | 680R |
+| R16 | RC1206FR-07680RL | Yageo | [link](https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf) | not checked | 680R |
 | R17 R24 | RC0805FR-074K7L | Yageo | [RC0805FR-07.pdf](RC0805FR-07.pdf) | not checked | 4.7k |
 | R18 R25 | RC0805FR-0710RL | Yageo | [RC0805FR-07.pdf](RC0805FR-07.pdf) | not checked | 10R |
 | R20 | RC0805FR-07100KL | Yageo | [RC0805FR-07.pdf](RC0805FR-07.pdf) | not checked | 100k |

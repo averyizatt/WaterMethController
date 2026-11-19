@@ -3950,5 +3950,101 @@
    "replacement": "",
    "desc": "RES 680 OHM 1% 1/8W 0805"
   }
+ },
+ "Mouser:603-RC1206FR-072K49L": {
+  "t": 1795066512.7844164,
+  "r": {
+   "found": true,
+   "shop_pn": "603-RC1206FR-072K49L",
+   "mpn": "RC1206FR-072K49L",
+   "mfr": "YAGEO",
+   "stock": 11602,
+   "lifecycle": "",
+   "lead": "112 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.025
+    ],
+    [
+     100,
+     0.019
+    ],
+    [
+     1000,
+     0.017
+    ],
+    [
+     5000,
+     0.015
+    ],
+    [
+     10000,
+     0.013
+    ],
+    [
+     25000,
+     0.009
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/YAGEO/RC1206FR-072K49L?qs=fiyQ2z0a5enkp4BEXpmN7g%3D%3D",
+   "replacement": "",
+   "desc": "Thick Film Resistors - SMD General Purpose Chip Resistor 1206, 2.49kOhms, 1%, 1/4W"
+  }
+ },
+ "Mouser:603-RC1206FR-07680RL": {
+  "t": 1795066515.0309684,
+  "r": {
+   "found": true,
+   "shop_pn": "603-RC1206FR-07680RL",
+   "mpn": "RC1206FR-07680RL",
+   "mfr": "YAGEO",
+   "stock": 148418,
+   "lifecycle": "",
+   "lead": "112 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.03
+    ],
+    [
+     100,
+     0.019
+    ],
+    [
+     1000,
+     0.017
+    ],
+    [
+     5000,
+     0.01
+    ],
+    [
+     10000,
+     0.009
+    ],
+    [
+     25000,
+     0.008
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/YAGEO/RC1206FR-07680RL?qs=bz%2FLPVPAsTJ33YljGmSB%2Fg%3D%3D",
+   "replacement": "",
+   "desc": "Thick Film Resistors - SMD General Purpose Chip Resistor 1206, 680Ohms, 1%, 1/4W"
+  }
  }
 }

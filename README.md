@@ -547,11 +547,12 @@ scratch and throws the hand layout away.
 `scripts/electrical.py` gives the real voltages (including the simulated load dump), currents and heat sources.
 
 - `outputs/ratings-report.md`: every pin against its datasheet limits (`pcbkit/facts.json`, 18 parts checked
-  against their PDFs). Open items:
-  - R16 (680R 0805) reaches 95 % of its power rating at a 24 V jump start. The thermal estimate puts it 6 % over
-    its derated rating at 85 C, so a 1206 (0.25 W) would give margin.
-  - The 2.49k sensor pull-ups (R2, R5, R10, 0805) overheat only if a sensor wire is shorted to the battery during a
-    24 V jump start. That's unlikely, but 1206 parts would cover it too.
+  against their PDFs). Nothing is over a rating. The check found two problems, fixed on the same day:
+  - R16 (680R) was 0805 and reached 95 % of its power rating at a 24 V jump start (106 % of its derated rating at
+    85 C). It is now 1206 (RC1206FR-07680RL): 53 %.
+  - The sensor pull-ups R2, R5 and R10 (2.49k) were 0805 and would overheat with a sensor wire shorted to the
+    battery during a 24 V jump start. They are now 1206 (RC1206FR-072K49L): 93 % in that worst case. They moved
+    0.5 mm toward the board edge to clear the series resistors.
 - `outputs/review-report.md`: four decoupling capacitors are 5.6-7 mm from their IC pin (aim < 5 mm). This is
   minor and needs no change.
 - `outputs/thermal-report.md`: at 85 C ambient Q3 runs at about 146 C and D7 at about 128 C, both within their

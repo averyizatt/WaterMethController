@@ -64,7 +64,7 @@ BLOCK_Y = {"IAT1": 8.0, "IAT2": 16.8, "PRESS": 25.6, "LEVEL": 34.4, "VBAT": 43.2
 def _block(name, a, b, c, d, x=0.0, y0=None):
     y0 = BLOCK_Y[name] if y0 is None else y0
     if a:
-        PLACE[a] = (x + 3.3, y0 + 2.2, 0)    # pin 1 (5 V / input) on the left
+        PLACE[a] = (x + 2.8, y0 + 2.2, 0)    # pin 1 (5 V / input) on the left; 1206, so 0.5 mm further out
     PLACE[b] = (x + 6.9, y0 + 2.2, 0)        # pin 1 (signal) left, pin 2 (ADC) right
     PLACE[c] = (x + 3.3, y0 + 6.5, 180)      # pin 1 right (next to the ADC node), ground on the left
     PLACE[d] = (x + 6.9, y0 + 6.5, 0)        # pin 1 left
