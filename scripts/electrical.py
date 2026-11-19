@@ -46,3 +46,12 @@ POWER = {"U1": 0.35}
 # heat from the sims (sim/out/<name>.txt): (sim name, measurement) -> ref; the worst step is used
 SIM_POWER = {("pump", "P_Q"): "Q1", ("pump", "P_DFW"): "D7", ("pump", "P_SHUNT"): "R22", ("pump", "P_QREV"): "Q3",
              ("solenoid", "P_Q_on"): "Q2", ("gate_supply", "P_Z"): "D6", ("gate_supply", "P_RZ"): "R16"}
+# expected rail voltages at 13.8 V in (bring-up checklist): D3 / D9 Schottky drops, sim gate_supply step 2
+SUPPLY_V = 13.8
+NOMINAL = {"VBAT": 13.8, "VIN": 13.4, "+5V": 5.0, "+5V_MCU": 4.7, "+5V_SENS": 4.7, "+5V_SF": 5.0, "+3V3": 3.3, "VDRV": 11.5}
+# harness: pin 5 is the power ground (pump return), pin 14 only the sensor ground
+PIN_CURRENT = {"J1": {"5": 12.5, "14": 0.3}}
+# AMPSEAL gold contacts 770520-3: 20-16 AWG wire (check the TE drawing for your exact contact)
+CONTACT_MAX = {"J1": (16, "AMPSEAL 770520 contacts")}
+# enclosure: the vertical AMPSEAL stands ~22 mm tall and its flange overhangs the bottom edge (panel mount)
+ENCLOSURE = {"height": 28.0, "cutouts": {"J1": {"z": [0, 24]}, "U4": {"z": [0, 6]}}}

@@ -36,7 +36,7 @@ Mouser Part Number,Mfr Part Number,Manufacturer,Quantity,Qty per board,Customer 
 603-RC0805FR-0715KL,RC0805FR-0715KL,Yageo,10,1,R21,15k
 71-WSLP25125L000FEA,WSLP25125L000FEA,Vishay Dale,2,1,R22,Pump current shunt
 595-TCAN1042VDRQ1,TCAN1042VDRQ1,Texas Instruments,2,1,U2,"CAN FD transceiver, automotive, 3.3 V logic via VIO, STB tied low = always on (MCP2562 symbol used for its identical pinout) | alternate: Microchip ATA6563-GAQW1 or MCP2562FD-E/SN, NXP TJA1051T/3/1J (all SOIC-8 with VIO on pin 5, same pinout)"
-713-113991114,113991114,Seeed Studio,2,1,U4,Controller module
+713-113991114,113991114,Seeed Studio,2,1,U4,Controller module | alternate: XIAO ESP32S3 with pre-soldered headers (not for SMD)
 595-INA240A1DR,INA240A1DR,Texas Instruments,2,1,U5,"PWM-rejecting current-sense amplifier, gain 20 | alternate: INA240A1D (same chip in tubes), INA240A1QDRQ1 (automotive grade)"
 576-0297015.WXNV,0297015.WXNV,Littelfuse,3,1,F3,15 A MINI blade fuse for the holder
 710-60900213421,60900213421,Wurth Elektronik,2,1,JP4,2.54 mm jumper shunt for CAN termination (fits the Wurth 61300211121 header)

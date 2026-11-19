@@ -1,0 +1,387 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>WaterMethController</title><style>body{font-family:system-ui,sans-serif;max-width:1100px;margin:2em auto;padding:0 1em;color:#222}img{max-width:32%;border:1px solid #ccc;margin:2px}table{border-collapse:collapse;font-size:13px;margin:.5em 0}td,th{border:1px solid #ddd;padding:3px 6px;text-align:left}th{background:#f3f3f3}details{margin:.4em 0;border:1px solid #ddd;padding:.3em .8em;border-radius:6px}summary{cursor:pointer;font-weight:600}code{background:#f3f3f3;padding:0 3px}.dim{color:#666}</style></head><body>
+<h1>WaterMethController</h1><p class='dim'>Rev D - page generated 2026-11-18 22:19 by pcbkit. 80 parts.</p>
+<a href="board-top.png"><img src="board-top.png"></a><a href="board-bottom.png"><img src="board-bottom.png"></a><a href="board-angle.png"><img src="board-angle.png"></a>
+<h2>Files</h2><ul><li><a href="WaterMethController-schematic.pdf">Schematic PDF</a></li><li><a href="WaterMethController-gerbers.zip">Gerbers for JLCPCB</a></li><li><a href="WaterMethController-Mouser-BOM.csv">Mouser BOM</a></li><li><a href="WaterMethController-DigiKey-BOM.csv">DigiKey BOM</a></li><li><a href="assembly-drawing.pdf">Assembly drawing</a></li><li><a href="WaterMethController.step">3D model (STEP)</a></li><li><a href="enclosure.scad">Enclosure (OpenSCAD)</a></li><li><a href="erc-report.txt">ERC report</a></li><li><a href="drc-report.txt">DRC report</a></li></ul>
+<details><summary>Stock and prices</summary><p class='dim'>Checked 2026-11-18 21:11 through the Mouser / DigiKey APIs. The cart upload is still the final check.</p><h2>Stock check - WaterMethController</h2>
+<p>Checked 2026-11-18 21:11 through the Mouser / DigiKey APIs. The cart upload is still the final check.</p>
+<table>
+<tr><th>Shop</th><th>Refs</th><th>MPN</th><th>Qty</th><th>Stock</th><th>Status</th><th>Unit</th><th>Line</th><th>Lifecycle</th><th>Lead</th><th>Other shop</th></tr>
+<tr><td>Mouser</td><td>C1</td><td>C3225X7R1H106K250AC</td><td>2</td><td>2527</td><td>OK</td><td>$1.230</td><td>$2.46</td><td></td><td>168 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>C2 C3 C7 C8 C9 C10 C11 C12 C13 C16 C17 C18 C19</td><td>CL21B104KBCNNNC</td><td>26</td><td>19231</td><td>OK</td><td>$0.045</td><td>$1.17</td><td></td><td>364 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>C4 C5</td><td>CL31A226MOHNNNE</td><td>4</td><td>793</td><td>OK</td><td>$0.480</td><td>$1.92</td><td></td><td>364 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>C6</td><td>CC0805KKX5R8BB106</td><td>10</td><td>140591</td><td>OK</td><td>$0.260</td><td>$2.60</td><td></td><td>140 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>C14 C21</td><td>CC0805KKX7R9BB105</td><td>10</td><td>465107</td><td>OK</td><td>$0.186</td><td>$1.86</td><td></td><td>112 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>C15 C24</td><td>EEH-ZA1H101P</td><td>4</td><td>11372</td><td>OK</td><td>$2.100</td><td>$8.40</td><td></td><td>259 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>C22 C23</td><td>GRT31CR61H106KE01L</td><td>4</td><td>1467</td><td>OK</td><td>$0.850</td><td>$3.40</td><td></td><td>365 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>D1</td><td>SMBJ24A</td><td>2</td><td>134143</td><td>OK</td><td>$0.500</td><td>$1.00</td><td></td><td>224 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>D2</td><td>B340A-13-F</td><td>2</td><td>2914</td><td>OK</td><td>$0.580</td><td>$1.16</td><td></td><td>308 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>D3 D9</td><td>MBR140SFT1G</td><td>4</td><td>44504</td><td>OK</td><td>$0.600</td><td>$2.40</td><td></td><td>217 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>D4</td><td>LTST-C171KGKT</td><td>2</td><td>134481</td><td>OK</td><td>$0.160</td><td>$0.32</td><td></td><td>98 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>D5</td><td>NUP2105LT1G</td><td>2</td><td>2223</td><td>OK</td><td>$0.440</td><td>$0.88</td><td></td><td>364 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>D6</td><td>BZT52C15-7-F</td><td>2</td><td>2608</td><td>OK</td><td>$0.220</td><td>$0.44</td><td></td><td>224 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>D7</td><td>STPS1045B-TR</td><td>2</td><td>6455</td><td>OK</td><td>$1.120</td><td>$2.24</td><td></td><td>105 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>D8</td><td>SMCJ24A</td><td>2</td><td>43247</td><td>OK</td><td>$0.800</td><td>$1.60</td><td></td><td>238 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>D10</td><td>B360AM-13-F</td><td>2</td><td>13040</td><td>OK</td><td>$0.890</td><td>$1.78</td><td></td><td>224 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>D11</td><td>SZMMSZ5240BT1G</td><td>2</td><td>43406</td><td>OK</td><td>$0.340</td><td>$0.68</td><td></td><td>364 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>F1</td><td>1812L050/60MR</td><td>2</td><td>21509</td><td>OK</td><td>$1.020</td><td>$2.04</td><td></td><td>91 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>F2</td><td>MF-NSMF020-2</td><td>2</td><td>9725</td><td>OK</td><td>$0.370</td><td>$0.74</td><td></td><td>203 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>F3</td><td>3568</td><td>2</td><td>132266</td><td>OK</td><td>$1.150</td><td>$2.30</td><td></td><td>122 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>J1</td><td>1-776261-1</td><td>2</td><td>155</td><td>OK</td><td>$12.570</td><td>$25.14</td><td></td><td>91 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>JP4</td><td>61300211121</td><td>2</td><td>327508</td><td>OK</td><td>$0.130</td><td>$0.26</td><td></td><td>112 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>L1</td><td>74438357047</td><td>2</td><td>11569</td><td>OK</td><td>$1.690</td><td>$3.38</td><td></td><td>294 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>Q1 Q2</td><td>IPD025N06NATMA1</td><td>4</td><td>6160</td><td>OK</td><td>$3.300</td><td>$13.20</td><td></td><td>119 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>Q3</td><td>IPD50P04P4L11ATMA2</td><td>2</td><td>18145</td><td>OK</td><td>$1.810</td><td>$3.62</td><td></td><td>84 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>R1 R23</td><td>RC0805FR-071KL</td><td>10</td><td>1883163</td><td>OK</td><td>$0.018</td><td>$0.18</td><td></td><td>112 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>R2 R5 R10</td><td>RC0805FR-072K49L</td><td>10</td><td>173031</td><td>OK</td><td>$0.018</td><td>$0.18</td><td></td><td>112 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>R3 R6 R8 R11 R13 R19 R26 R27</td><td>RC0805FR-0710KL</td><td>16</td><td>4342955</td><td>OK</td><td>$0.018</td><td>$0.29</td><td></td><td>112 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>R4 R7 R9 R12 R14</td><td>RC0805FR-0718KL</td><td>10</td><td>54358</td><td>OK</td><td>$0.018</td><td>$0.18</td><td></td><td>112 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>R15</td><td>RC0805FR-07120RL</td><td>10</td><td>541435</td><td>OK</td><td>$0.018</td><td>$0.18</td><td></td><td>112 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>R16</td><td>RC0805FR-07680RL</td><td>10</td><td>149188</td><td>OK</td><td>$0.021</td><td>$0.21</td><td></td><td>112 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>R17 R24</td><td>RC0805FR-074K7L</td><td>10</td><td>691159</td><td>OK</td><td>$0.018</td><td>$0.18</td><td></td><td>112 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>R18 R25</td><td>RC0805FR-0710RL</td><td>10</td><td>432531</td><td>OK</td><td>$0.038</td><td>$0.38</td><td></td><td>112 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>R20</td><td>RC0805FR-07100KL</td><td>10</td><td>1440868</td><td>OK</td><td>$0.018</td><td>$0.18</td><td></td><td>112 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>R21</td><td>RC0805FR-0715KL</td><td>10</td><td>343485</td><td>OK</td><td>$0.018</td><td>$0.18</td><td></td><td>112 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>R22</td><td>WSLP25125L000FEA</td><td>2</td><td>43778</td><td>OK</td><td>$1.520</td><td>$3.04</td><td></td><td>350 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>U2</td><td>TCAN1042VDRQ1</td><td>2</td><td>1157</td><td>OK</td><td>$2.230</td><td>$4.46</td><td></td><td>182 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>U4</td><td>113991114</td><td>2</td><td>1986</td><td>OK</td><td>$7.490</td><td>$14.98</td><td></td><td>98 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>U5</td><td>INA240A1DR</td><td>2</td><td>62</td><td>OK</td><td>$4.250</td><td>$8.50</td><td></td><td>182 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>F3</td><td>0297015.WXNV</td><td>3</td><td>32982</td><td>OK</td><td>$0.330</td><td>$0.99</td><td></td><td>84 Days</td><td></td></tr>
+<tr><td>Mouser</td><td>JP4</td><td>60900213421</td><td>2</td><td>265914</td><td>OK</td><td>$0.310</td><td>$0.62</td><td></td><td>98 Days</td><td></td></tr>
+<tr><td>DigiKey</td><td>U1</td><td>AP63205WU-7</td><td>2</td><td>3426</td><td>OK</td><td>$0.990</td><td>$1.98</td><td>Active</td><td>32 weeks</td><td></td></tr>
+<tr><td>DigiKey</td><td>U3 U6</td><td>UCC27517ADBVR</td><td>4</td><td>8427</td><td>OK</td><td>$1.060</td><td>$4.24</td><td>Active</td><td>26 weeks</td><td></td></tr>
+</table>
+<p>Parts total at these quantities: Mouser $119.72, DigiKey $6.22 (before shipping and tax).</p>
+<p>Every line is in stock and active.</p></details>
+<details><summary>Ratings</summary><p class='dim'>87 checks passed, 3 over an absolute maximum, 2 warnings. Voltages from scripts/electrical.py, limits from pcbkit/facts.json.</p><h2>Ratings check - WaterMethController</h2>
+<p>87 checks passed, <b>3 over an absolute maximum</b>, 2 warnings. Voltages from scripts/electrical.py, limits from pcbkit/facts.json.</p>
+<h3>Over a rating</h3>
+<ul>
+<li>R2 2.49k: up to 0.231 W (rated 0.125 W, 185 %) - only if that worst case can last; check</li>
+<li>R5 2.49k: up to 0.231 W (rated 0.125 W, 185 %) - only if that worst case can last; check</li>
+<li>R10 2.49k: up to 0.231 W (rated 0.125 W, 185 %) - only if that worst case can last; check</li>
+</ul>
+<h3>Warnings (operating range or little margin)</h3>
+<ul>
+<li>R15 120R: up to 0.075 W (rated 0.125 W, 60 %)</li>
+<li>R16 680R: up to 0.119 W (rated 0.125 W, 95 %)</li>
+</ul>
+<h3>Parts with no datasheet facts yet (ask Claude to check them)</h3>
+<p>1-776261-1, 3568, 61300211121, 74438357047, LTST-C171KGKT, MF-NSMF020-2</p></details>
+<details><summary>Design review</summary><p class='dim'>4 item(s) to look at.</p><h2>Design review - WaterMethController</h2>
+<p>4 item(s) to look at.</p>
+<ul>
+<li>U4 pin 14 (+5V_MCU): nearest decoupling cap C6 is 5.8 mm away (aim for &lt; 5 mm)</li>
+<li>U2 pin 3 (+5V): nearest decoupling cap C16 is 6.0 mm away (aim for &lt; 5 mm)</li>
+<li>U5 pin 6 (+3V3): nearest decoupling cap C18 is 7.0 mm away (aim for &lt; 5 mm)</li>
+<li>U6 pin 1 (VDRV): nearest decoupling cap C21 is 5.6 mm away (aim for &lt; 5 mm)</li>
+</ul>
+<h3>Checked and fine</h3>
+<ul>
+<li>U1 pin 3: C1 at 2.8 mm</li>
+<li>U2 pin 5: C13 at 3.2 mm</li>
+<li>U3 pin 1: C14 at 2.6 mm</li>
+</ul></details>
+<details><summary>Thermal</summary><p class='dim'>Ambient 85 C. 1 part(s) over their limit. Estimates only: RthJA depends on the copper around each part.</p><h2>Thermal estimate - WaterMethController</h2>
+<p>Ambient 85 C. 1 part(s) over their limit. Estimates only: RthJA depends on the copper around each part.</p>
+<table>
+<tr><th>Ref</th><th>Part</th><th>Heat</th><th>Thermal path</th><th>Result</th><th></th><th>Source</th></tr>
+<tr><td>D6</td><td>15V</td><td>0.146 W</td><td>RthJA 338 K/W</td><td>Tj 134 C (max 150)</td><td>WARM</td><td>sim gate_supply P_Z</td></tr>
+<tr><td>D7</td><td>STPS1045B</td><td>0.866 W</td><td>RthJA 50 K/W</td><td>Tj 128 C (max 150)</td><td>WARM</td><td>sim pump P_DFW</td></tr>
+<tr><td>Q1</td><td>IPD025N06N</td><td>0.263 W</td><td>RthJA 40 K/W</td><td>Tj 96 C (max 175)</td><td>OK</td><td>sim pump P_Q</td></tr>
+<tr><td>Q2</td><td>IPD025N06N</td><td>0.010 W</td><td>RthJA 40 K/W</td><td>Tj 85 C (max 175)</td><td>OK</td><td>sim solenoid P_Q_on</td></tr>
+<tr><td>Q3</td><td>IPD50P04P4L-11</td><td>0.987 W</td><td>RthJA 62 K/W</td><td>Tj 146 C (max 175)</td><td>OK</td><td>sim pump P_QREV</td></tr>
+<tr><td>R16</td><td>680R</td><td>0.109 W</td><td>rated 0.12 W, 0.10 W at 85 C</td><td>106 % of derated rating</td><td><b>TOO HOT</b></td><td>sim gate_supply P_RZ</td></tr>
+<tr><td>R22</td><td>5mR 3W</td><td>0.493 W</td><td>rated 3.00 W, 2.47 W at 85 C</td><td>20 % of derated rating</td><td>OK</td><td>sim pump P_SHUNT</td></tr>
+<tr><td>U1</td><td>AP63205WU</td><td>0.350 W</td><td>RthJA 89 K/W</td><td>Tj 116 C (max 160)</td><td>OK</td><td>electrical.POWER</td></tr>
+</table></details>
+<details><summary>Track currents</summary><p class='dim'>2 oz copper, 20 C rise, IPC-2221 outer layer. 0 net(s) too narrow, 2 to check by eye.</p><h2>Track current check - WaterMethController</h2>
+<p>2 oz copper, 20 C rise, IPC-2221 outer layer. 0 net(s) too narrow, 2 to check by eye.</p>
+<table>
+<tr><th>Net</th><th>Current</th><th>Narrowest track</th><th>It carries</th><th>Pour</th><th>Result</th></tr>
+<tr><td>VBAT_IN</td><td>12.5 A</td><td>pour / pads only</td><td></td><td></td><td>OK</td></tr>
+<tr><td>VBAT_Q</td><td>12.5 A</td><td>pour / pads only</td><td></td><td></td><td>OK</td></tr>
+<tr><td>VBAT</td><td>12.5 A</td><td>1.00 mm</td><td>5.4 A</td><td>yes</td><td>check: pour carries it?</td></tr>
+<tr><td>PUMP_N</td><td>10.0 A</td><td>0.25 mm</td><td>2.0 A</td><td>yes</td><td>check: pour carries it?</td></tr>
+<tr><td>PUMP_SW</td><td>10.0 A</td><td>pour / pads only</td><td></td><td></td><td>OK</td></tr>
+<tr><td>SOL_N</td><td>2.0 A</td><td>1.00 mm</td><td>5.4 A</td><td>yes</td><td>OK</td></tr>
+<tr><td>SW</td><td>2.0 A</td><td>pour / pads only</td><td></td><td></td><td>OK</td></tr>
+<tr><td>+5V</td><td>1.0 A</td><td>0.50 mm</td><td>3.2 A</td><td></td><td>OK</td></tr>
+<tr><td>VFUSE</td><td>0.5 A</td><td>0.50 mm</td><td>3.2 A</td><td></td><td>OK</td></tr>
+<tr><td>VIN</td><td>0.5 A</td><td>0.50 mm</td><td>3.2 A</td><td></td><td>OK</td></tr>
+<tr><td>+5V_MCU</td><td>0.5 A</td><td>0.50 mm</td><td>3.2 A</td><td></td><td>OK</td></tr>
+<tr><td>+5V_SENS</td><td>0.2 A</td><td>0.25 mm</td><td>2.0 A</td><td></td><td>OK</td></tr>
+<tr><td>+5V_SF</td><td>0.2 A</td><td>pour / pads only</td><td></td><td></td><td>OK</td></tr>
+<tr><td>+3V3</td><td>0.2 A</td><td>0.50 mm</td><td>3.2 A</td><td></td><td>OK</td></tr>
+</table></details>
+<details><summary>BOM tidy-up</summary><p class='dim'>43 order lines.</p><h2>BOM tidy-up - WaterMethController</h2>
+<p>43 order lines.</p>
+<h3>Price breaks</h3>
+<p>No line gets cheaper by buying more.</p>
+<h3>Values that could merge (check the circuit first)</h3>
+<ul>
+<li>R21 (15k) -&gt; 18k, already used 5 times (R4 R7 R9 R12 R14)</li>
+<li>Capacitors: no near-duplicate values.</li>
+</ul></details>
+<details><summary>Alternates</summary><p class='dim'>From DigiKey&#x27;s substitutes list. Candidates only: check pinout and ratings before using one.</p><h2>Alternates - WaterMethController</h2>
+<p>From DigiKey&#x27;s substitutes list. Candidates only: check pinout and ratings before using one.</p>
+<h3>D1 SMBJ24A (TVS DIODE 24VWM 38.9VC DO214AA)</h3>
+<table>
+<tr><th>MPN</th><th>Maker</th><th>Type</th><th>Stock</th><th>Price</th><th>Same package?</th><th>Description</th></tr>
+<tr><td>SMBJ24A-13-F</td><td>Diodes Incorporated</td><td>Direct</td><td>88453</td><td>$0.63</td><td>yes</td><td>TVS DIODE 24VWM 38.9VC SMB</td></tr>
+<tr><td>SMBJ24A-TR</td><td>STMicroelectronics</td><td>Similar</td><td>13311</td><td>$0.68</td><td>yes</td><td>TVS DIODE 24VWM 38.9VC SMB</td></tr>
+<tr><td>SMBJ24A</td><td>Taiwan Semiconductor Corporation</td><td>Similar</td><td>8263</td><td>$0.63</td><td>yes</td><td>TVS DIODE 24VWM 38.9VC DO214AA</td></tr>
+<tr><td>SMBJ22A/TR13</td><td>YAGEO</td><td>Similar</td><td>7404</td><td>$0.4</td><td>yes</td><td>TVS DIODE 22VWM 35.5VC DO214AA</td></tr>
+<tr><td>P6SMB27A</td><td>Taiwan Semiconductor Corporation</td><td>Similar</td><td>5990</td><td>$0.67</td><td>yes</td><td>TVS DIODE 23.1VWM 37.5V DO214AA</td></tr>
+<tr><td>P6SMBJ24A</td><td>Diotec Semiconductor</td><td>Similar</td><td>5053</td><td>$0.38</td><td>yes</td><td>TVS DIODE 24VWM 38.9VC DO214AA</td></tr>
+<tr><td>P6SMBJ24A_R1_00001</td><td>Panjit International Inc.</td><td>Similar</td><td>444</td><td>$0.49</td><td>yes</td><td>TVS DIODE 24VWM 38.9VC DO214AA</td></tr>
+<tr><td>SMBJ22A/TR7</td><td>YAGEO</td><td>Similar</td><td>0</td><td>$0.11522</td><td>yes</td><td>TVS DIODE 22VWM 35.5VC DO214AA</td></tr>
+</table></details>
+<details><summary>Harness</summary><p class='dim'>Wire gauges are conservative for a bundled harness in a hot engine bay (automotive thin-wall wire). Twist CAN H and CAN L together, and keep sensor wires away from the pump and valve wires.</p><h2>Harness - WaterMethController</h2>
+<p>Wire gauges are conservative for a bundled harness in a hot engine bay (automotive thin-wall wire). Twist CAN H and CAN L together, and keep sensor wires away from the pump and valve wires.</p>
+<h3>J1 - AMPSEAL 14 (1-776261-1)</h3>
+<table>
+<tr><th>Pin</th><th>Net</th><th>Function</th><th>Current</th><th>Wire</th><th>Colour</th></tr>
+<tr><td>1</td><td>+5V_SENS</td><td>Sensor +5 V</td><td>0.2 A</td><td>22 AWG (0.35 mm2)</td><td>orange</td></tr>
+<tr><td>2</td><td>PUMP_N</td><td>Pump - (switched)</td><td>10.0 A</td><td>16 AWG (1.3 mm2)</td><td>any (label it)</td></tr>
+<tr><td>3</td><td>VBAT</td><td>Pump + and solenoid + (fused 12 V out)</td><td>12.5 A</td><td>14 AWG (2 mm2) - <b>thicker than the AMPSEAL 770520 contacts take (16 AWG max)</b>: use 16 AWG and keep the run short, or share the current over two pins</td><td>red</td></tr>
+<tr><td>4</td><td>VBAT_IN</td><td>+12 V battery in</td><td>6.2 A</td><td>18 AWG (0.8 mm2)</td><td>red</td></tr>
+<tr><td>5</td><td>GND</td><td>Ground in (battery negative)</td><td>12.5 A</td><td>14 AWG (2 mm2) - <b>thicker than the AMPSEAL 770520 contacts take (16 AWG max)</b>: use 16 AWG and keep the run short, or share the current over two pins</td><td>black</td></tr>
+<tr><td>6</td><td>CANH</td><td>CAN H</td><td>signal</td><td>22 AWG (0.35 mm2)</td><td>yellow (twisted with CAN L)</td></tr>
+<tr><td>7</td><td>CANL</td><td>CAN L</td><td>signal</td><td>22 AWG (0.35 mm2)</td><td>green (twisted with CAN H)</td></tr>
+<tr><td>8</td><td>LEVEL_IN</td><td>Tank level switch</td><td>signal</td><td>22 AWG (0.35 mm2)</td><td>any (label it)</td></tr>
+<tr><td>9</td><td>VBAT_IN</td><td>+12 V battery in</td><td>6.2 A</td><td>18 AWG (0.8 mm2)</td><td>red</td></tr>
+<tr><td>10</td><td>IAT1_IN</td><td>IAT 1 signal</td><td>signal</td><td>22 AWG (0.35 mm2)</td><td>any (label it)</td></tr>
+<tr><td>11</td><td>IAT2_IN</td><td>IAT 2 signal</td><td>signal</td><td>22 AWG (0.35 mm2)</td><td>any (label it)</td></tr>
+<tr><td>12</td><td>PRESS_IN</td><td>Pressure signal (0.5-4.5 V)</td><td>signal</td><td>22 AWG (0.35 mm2)</td><td>any (label it)</td></tr>
+<tr><td>13</td><td>SOL_N</td><td>Solenoid - (switched)</td><td>2.0 A</td><td>22 AWG (0.35 mm2)</td><td>any (label it)</td></tr>
+<tr><td>14</td><td>GND</td><td>Sensor ground</td><td>0.3 A</td><td>22 AWG (0.35 mm2)</td><td>black</td></tr>
+</table>
+<p>Fuse on the board: F3 15A MINI. Fuse the battery feed to the board at the battery as well (wire protection), rated for the wire.</p></details>
+<details><summary>Bring-up checklist</summary><p class='dim'>Work down the list; stop at the first thing that is wrong. Tools: multimeter, bench supply with a current limit, a 12 V lamp or a 10-20 ohm power resistor as a dummy load. Keep the pump and valve unplugged until step 6.</p><h2>Bring-up checklist - WaterMethController</h2>
+<p>Work down the list; stop at the first thing that is wrong. Tools: multimeter, bench supply with a current limit, a 12 V lamp or a 10-20 ohm power resistor as a dummy load. Keep the pump and valve unplugged until step 6.</p>
+<h3>1. Before power (board out of the car)</h3>
+<ul>
+<li>Inspect every joint, especially the fine-pitch ICs and the XIAO castellations (no bridges).</li>
+<li>Check the orientation of each polarised part against the assembly drawing (<code>outputs/assembly-drawing.pdf</code>): Q3, D11, D8, C15, C24, D2, D1, U1, D3, D4, D9, U4, U2, D5, U3, D6, Q1, D7, U5, U6, Q2, D10.</li>
+<li>Resistance from each rail to GND (meter on ohms, black lead on GND). A reading under ~50 ohm is a short - find it before powering. Big capacitors make the reading climb for a few seconds; that is normal.</li>
+</ul>
+<ul>
+<li>+5V_SENS to GND: ______ ohm</li>
+<li>VBAT to GND: ______ ohm</li>
+<li>VIN to GND: ______ ohm</li>
+<li>+5V to GND: ______ ohm</li>
+<li>+5V_MCU to GND: ______ ohm</li>
+<li>+5V_SF to GND: ______ ohm</li>
+<li>+3V3 to GND: ______ ohm</li>
+<li>VDRV to GND: ______ ohm</li>
+</ul>
+<h3>2. Reverse polarity (no XIAO plugged into USB)</h3>
+<ul>
+<li>Bench supply 13.8 V, current limit 100 mA, connected BACKWARDS to the battery input.</li>
+<li>Current should be ~0 mA and every rail ~0 V. If it current-limits, switch off at once.</li>
+</ul>
+<h3>3. First power</h3>
+<ul>
+<li>Supply 13.8 V the right way round, current limit 100 mA, nothing else connected.</li>
+<li>Idle current: ______ mA (expect tens of mA; a current-limited supply means a fault).</li>
+</ul>
+<table>
+<tr><th>Rail</th><th>Expected</th><th>Measured</th></tr>
+<tr><td>+5V_SENS</td><td>4.70 V</td><td></td></tr>
+<tr><td>VBAT</td><td>13.80 V</td><td></td></tr>
+<tr><td>VIN</td><td>13.40 V</td><td></td></tr>
+<tr><td>+5V</td><td>5.00 V</td><td></td></tr>
+<tr><td>+5V_MCU</td><td>4.70 V</td><td></td></tr>
+<tr><td>+5V_SF</td><td>5.00 V</td><td></td></tr>
+<tr><td>+3V3</td><td>3.30 V</td><td></td></tr>
+<tr><td>VDRV</td><td>11.50 V</td><td></td></tr>
+</table>
+<h3>4. Controller</h3>
+<ul>
+<li>Raise the current limit to 500 mA. Plug the XIAO&#x27;s USB into the PC as well (the board 5 V and USB can be connected together - the Schottky stops back-feed).</li>
+<li>Flash <code>firmware/bringup/bringup.ino</code> (Arduino IDE, board: XIAO_ESP32S3). Open the serial monitor at 115200: it prints every input once a second.</li>
+</ul>
+<h3>5. Inputs (compare the serial monitor with these)</h3>
+<table>
+<tr><th>Input</th><th>Apply on the wire</th><th>Pin should read</th></tr>
+<tr><td>IAT1_ADC</td><td>open (nothing connected)</td><td>3.21 V (pull-up 2490 ohm)</td></tr>
+<tr><td>IAT1_ADC</td><td>shorted to GND</td><td>0.00 V</td></tr>
+<tr><td>IAT2_ADC</td><td>open (nothing connected)</td><td>3.21 V (pull-up 2490 ohm)</td></tr>
+<tr><td>IAT2_ADC</td><td>shorted to GND</td><td>0.00 V</td></tr>
+<tr><td>VBAT_ADC</td><td>12.0 V</td><td>1.565 V</td></tr>
+<tr><td>VBAT_ADC</td><td>13.8 V</td><td>1.800 V</td></tr>
+<tr><td>PRESS_ADC</td><td>1.0 V</td><td>0.643 V</td></tr>
+<tr><td>PRESS_ADC</td><td>2.5 V</td><td>1.607 V</td></tr>
+<tr><td>PRESS_ADC</td><td>5.0 V</td><td>3.214 V</td></tr>
+<tr><td>VSENS_ADC</td><td>1.0 V</td><td>0.643 V</td></tr>
+<tr><td>VSENS_ADC</td><td>2.5 V</td><td>1.607 V</td></tr>
+<tr><td>VSENS_ADC</td><td>5.0 V</td><td>3.214 V</td></tr>
+<tr><td>LEVEL_SIG</td><td>open (nothing connected)</td><td>3.21 V (pull-up 2490 ohm)</td></tr>
+<tr><td>LEVEL_SIG</td><td>shorted to GND</td><td>0.00 V</td></tr>
+<tr><td>ISENSE_ADC</td><td>(no load)</td><td>~0.00 V = 0 A</td></tr>
+</table>
+<h3>6. Outputs</h3>
+<ul>
+<li>With a lamp / power resistor as the load and the supply limited to 2 A, type <code>on NAME</code>, then <code>off NAME</code> in the serial monitor for each output; for PWM outputs try <code>pwm NAME 20</code>, then 50, 80.</li>
+<li>Check the current-sense reading against the bench supply&#x27;s current meter.</li>
+<li>Feel the MOSFETs, diodes and the regulator after a minute at full load (warm is fine, too hot to touch is not).</li>
+<li>Only then connect the real pump and valve, still on the bench supply.</li>
+</ul>
+<h3>7. In the car</h3>
+<ul>
+<li>Fuse fitted, harness checked against <code>outputs/harness.md</code> before plugging in.</li>
+<li>Engine off, ignition on: rails and inputs as above. Then engine running: check the battery reading (13.5-14.5 V) and that nothing resets when the engine cranks.</li>
+</ul></details>
+<details><summary>Simulations</summary><p class='dim'>Run 2026-11-18 21:12 with python scripts/sim.py (LTspice batch mode). Part models are generic fits to datasheet numbers unless the project&#x27;s sim/models.lib has manufacturer models. Each check&#x27;s netlist and full log are i</p><h2>Simulation results - WaterMethController</h2>
+<p>Run 2026-11-18 21:12 with <code>python scripts/sim.py</code> (LTspice batch mode). Part models are generic fits to datasheet numbers unless the project&#x27;s sim/models.lib has manufacturer models. Each check&#x27;s netlist and full log are in sim/out/.</p>
+<p><b>All limits met.</b></p>
+<h3>load_dump</h3>
+<p>Suppressed (35 V) and unsuppressed ISO 16750-2 test A (101 V) load dump.</p>
+<p>Bench <code>supply_transient</code>, default values. 2.1 s.</p>
+<table>
+<tr><th>Measurement</th><th>case=1</th><th>case=2</th><th>Limit</th><th>Result</th></tr>
+<tr><td>vbat_pk</td><td>29.38</td><td>35.23</td><td></td><td></td></tr>
+<tr><td>vin_pk</td><td>28.69</td><td>31.99</td><td>.. 35</td><td>PASS</td></tr>
+<tr><td>i_tvs1_pk</td><td>3.809</td><td>24.54</td><td></td><td></td></tr>
+<tr><td>p_tvs1_pk</td><td>111.9</td><td>864.8</td><td></td><td></td></tr>
+<tr><td>e_tvs1</td><td>2.436</td><td>35.87</td><td></td><td></td></tr>
+<tr><td>p_tvs2_pk</td><td>17.55</td><td>167.5</td><td></td><td></td></tr>
+<tr><td>e_tvs2</td><td>309m</td><td>6.72</td><td></td><td></td></tr>
+<tr><td>vzrail_pk</td><td>15.12</td><td>15.15</td><td>.. 20</td><td>PASS</td></tr>
+<tr><td>p_z_pk</td><td>272m</td><td>345m</td><td></td><td></td></tr>
+<tr><td>e_z</td><td>26.3m</td><td>41.8m</td><td></td><td></td></tr>
+<tr><td>p_rz_pk</td><td>271m</td><td>417m</td><td></td><td></td></tr>
+<tr><td>vgs_rev_min</td><td>-9.985</td><td>-9.995</td><td>-20 ..</td><td>PASS</td></tr>
+<tr><td>vadc_pk</td><td>3.706</td><td>3.789</td><td></td><td></td></tr>
+<tr><td>i_clamp_pk</td><td>6.03u</td><td>35u</td><td>.. 1m</td><td>PASS</td></tr>
+</table>
+<h3>reverse_battery</h3>
+<p>Battery reversed (-14 V, step 1), then connected correctly (step 2). VBAT must not go negative.</p>
+<p>Bench <code>reverse_battery</code>, default values. 2.0 s.</p>
+<table>
+<tr><th>Measurement</th><th>vb=-14</th><th>vb=13.8</th><th>Limit</th><th>Result</th></tr>
+<tr><td>vbat_end</td><td>-390p</td><td>13.65</td><td></td><td></td></tr>
+<tr><td>vbat_min</td><td>-32.9u</td><td>0</td><td>-700m ..</td><td>PASS</td></tr>
+<tr><td>i_bat_end</td><td>-82.8p</td><td>2.73</td><td></td><td></td></tr>
+<tr><td>i_bat_pk</td><td>57.6u</td><td>4.079</td><td></td><td></td></tr>
+<tr><td>vgs_rev</td><td>490p</td><td>-9.935</td><td></td><td></td></tr>
+<tr><td>v_drop</td><td>-14</td><td>27.3m</td><td></td><td></td></tr>
+</table>
+<h3>pressure_input</h3>
+<p>0.5-4.5 V sensor through 10k / 18k / 100 nF, plus shorts to +14 V and -14 V.</p>
+<p>Bench <code>sensor_input</code>, default values. 1.4 s.</p>
+<table>
+<tr><th>Measurement</th><th>vs=-14</th><th>vs=0.5</th><th>vs=2.5</th><th>vs=4.5</th><th>vs=5</th><th>vs=14</th><th>Limit</th><th>Result</th></tr>
+<tr><td>v_adc</td><td>-719m</td><td>321m</td><td>1.607</td><td>2.893</td><td>3.214</td><td>3.971</td><td></td><td></td></tr>
+<tr><td>ratio</td><td>51.4m</td><td>643m</td><td>643m</td><td>643m</td><td>643m</td><td>284m</td><td></td><td></td></tr>
+<tr><td>i_clamp_hi</td><td>-1n</td><td>-1n</td><td>-1n</td><td>-1n</td><td>-841p</td><td>782u</td><td>.. 2m</td><td>PASS</td></tr>
+<tr><td>i_clamp_lo</td><td>1.29m</td><td>-999p</td><td>-1n</td><td>-1n</td><td>-1n</td><td>-1n</td><td>.. 2m</td><td>PASS</td></tr>
+<tr><td>t_settle_90</td><td>failed</td><td>1.48m</td><td>1.48m</td><td>1.48m</td><td>1.48m</td><td>326u</td><td></td><td></td></tr>
+</table>
+<h3>level_input</h3>
+<p>Tank level switch input with the 2.49k pull-up to the sensor 5 V (0 = switch closed).</p>
+<p>Bench <code>sensor_input</code>, PULLUP=2.49k, VLIST=0 5 14 -14. 1.4 s.</p>
+<table>
+<tr><th>Measurement</th><th>vs=-14</th><th>vs=0</th><th>vs=5</th><th>vs=14</th><th>Limit</th><th>Result</th></tr>
+<tr><td>v_adc</td><td>-719m</td><td>7.74u</td><td>3.214</td><td>3.971</td><td></td><td></td></tr>
+<tr><td>ratio</td><td>51.4m</td><td>1e+200</td><td>643m</td><td>284m</td><td></td><td></td></tr>
+<tr><td>i_clamp_hi</td><td>-1n</td><td>-1n</td><td>-841p</td><td>782u</td><td>.. 2m</td><td>PASS</td></tr>
+<tr><td>i_clamp_lo</td><td>1.29m</td><td>-0.166p</td><td>-1n</td><td>-1n</td><td>.. 2m</td><td>PASS</td></tr>
+<tr><td>t_settle_90</td><td>failed</td><td>failed</td><td>1.48m</td><td>326u</td><td></td><td></td></tr>
+</table>
+<h3>solenoid</h3>
+<p>2 A valve, UCC27517A driver, B360A flyback.</p>
+<p>Bench <code>lowside_solenoid</code>, default values. 1.5 s.</p>
+<table>
+<tr><th>Measurement</th><th>value</th><th>Limit</th><th>Result</th></tr>
+<tr><td>i_on</td><td>1.984</td><td></td><td></td></tr>
+<tr><td>v_soln_max</td><td>14.31</td><td></td><td></td></tr>
+<tr><td>v_over_bat</td><td>512m</td><td>.. 1.5</td><td>PASS</td></tr>
+<tr><td>i_dfly_pk</td><td>1.985</td><td></td><td></td></tr>
+<tr><td>p_q_on</td><td>10.1m</td><td></td><td></td></tr>
+<tr><td>t_rise90</td><td>10.8m</td><td></td><td></td></tr>
+<tr><td>t_fall10</td><td>50m</td><td></td><td></td></tr>
+<tr><td>e_dfly</td><td>3.34m</td><td></td><td></td></tr>
+</table>
+<h3>gate_supply</h3>
+<p>R16 680 ohm + 15 V zener from 9 V (cranking) to 24 V (jump start).</p>
+<p>Bench <code>zener_rail</code>, default values. 1.2 s.</p>
+<table>
+<tr><th>Measurement</th><th>vb=9</th><th>vb=13.8</th><th>vb=16</th><th>vb=24</th><th>Limit</th><th>Result</th></tr>
+<tr><td>vrail</td><td>6.713</td><td>11.49</td><td>13.68</td><td>15.07</td><td>6 .. 18</td><td>PASS</td></tr>
+<tr><td>i_z</td><td>1.01n</td><td>1.01n</td><td>1.01n</td><td>9.68m</td><td></td><td></td></tr>
+<tr><td>p_z</td><td>6.76n</td><td>11.6n</td><td>13.9n</td><td>146m</td><td></td><td></td></tr>
+<tr><td>p_rz</td><td>6.12m</td><td>6.12m</td><td>6.12m</td><td>109m</td><td></td><td></td></tr>
+</table>
+<h3>pump</h3>
+<p>10 A pump at 80 % duty, 250 Hz - 1 kHz.</p>
+<p>Bench <code>lowside_pwm</code>, default values. 15.6 s.</p>
+<table>
+<tr><th>Measurement</th><th>f=250</th><th>f=500</th><th>f=1000</th><th>Limit</th><th>Result</th></tr>
+<tr><td>i_motor_avg</td><td>9.577</td><td>9.457</td><td>9.458</td><td></td><td></td></tr>
+<tr><td>i_motor_pp</td><td>10.01</td><td>7.085</td><td>4.112</td><td></td><td></td></tr>
+<tr><td>p_q</td><td>263m</td><td>219m</td><td>202m</td><td></td><td></td></tr>
+<tr><td>p_dfw</td><td>6.5m</td><td>717m</td><td>866m</td><td></td><td></td></tr>
+<tr><td>p_shunt</td><td>493m</td><td>470m</td><td>455m</td><td></td><td></td></tr>
+<tr><td>p_qrev</td><td>987m</td><td>834m</td><td>778m</td><td></td><td></td></tr>
+<tr><td>i_cbulk_rms</td><td>109m</td><td>665m</td><td>979m</td><td>.. 2</td><td>PASS</td></tr>
+<tr><td>i_ccer_rms</td><td>19.1m</td><td>110m</td><td>165m</td><td></td><td></td></tr>
+<tr><td>vbat_pp</td><td>657m</td><td>1.424</td><td>1.603</td><td></td><td></td></tr>
+<tr><td>vbat_min</td><td>13.14</td><td>13.14</td><td>12.92</td><td></td><td></td></tr>
+<tr><td>vds_max</td><td>14.2</td><td>37.33</td><td>36.95</td><td>.. 48</td><td>PASS</td></tr>
+<tr><td>vgs_max</td><td>12.37</td><td>12.1</td><td>11.96</td><td>.. 20</td><td>PASS</td></tr>
+<tr><td>vdrv_avg</td><td>11.83</td><td>11.8</td><td>11.84</td><td></td><td></td></tr>
+<tr><td>isense_adc</td><td>911m</td><td>946m</td><td>946m</td><td></td><td></td></tr>
+<tr><td>isense_pp</td><td>946m</td><td>606m</td><td>292m</td><td></td><td></td></tr>
+<tr><td>t_off</td><td>failed</td><td>17.4n</td><td>17.3n</td><td></td><td></td></tr>
+<tr><td>t_on</td><td>8.42n</td><td>10.1n</td><td>10.6n</td><td></td><td></td></tr>
+</table></details>
+<details><summary>Datasheets</summary><p class='dim'>32 of 43 parts have a datasheet here; 18 checked against it. Rebuilt by datasheets.py.</p><h2>Datasheets - WaterMethController</h2>
+<p>32 of 43 parts have a datasheet here; 18 checked against it. Rebuilt by <code>datasheets.py</code>.</p>
+<table>
+<tr><th>Refs</th><th>MPN</th><th>Maker</th><th>Datasheet</th><th>Checked</th><th>Part</th></tr>
+<tr><td>C1</td><td>C3225X7R1H106K250AC</td><td>TDK</td><td><a href="https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf">link</a></td><td>not checked</td><td>10uF 50V</td></tr>
+<tr><td>C2 C3 C7 C13 C16 C8 C9 C10 C11 C12 C17 C18 C19</td><td>CL21B104KBCNNNC</td><td>Samsung Electro-Mechanics</td><td><a href="../datasheets/CL21B104KBCNNNC.pdf">CL21B104KBCNNNC.pdf</a></td><td>not checked</td><td>100nF 50V</td></tr>
+<tr><td>C14 C21</td><td>CC0805KKX7R9BB105</td><td>Yageo</td><td><a href="../datasheets/CC0805KKX7R9BB105.pdf">CC0805KKX7R9BB105.pdf</a></td><td>not checked</td><td>1uF 50V</td></tr>
+<tr><td>C15 C24</td><td>EEH-ZA1H101P</td><td>Panasonic</td><td><a href="https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ABA0000C1221.pdf">link</a></td><td>not checked</td><td>Bulk capacitor for pump PWM ripple current (hybrid polymer,</td></tr>
+<tr><td>C22 C23</td><td>GRT31CR61H106KE01L</td><td>Murata</td><td><a href="../datasheets/GRT31CR61H106KE01L.pdf">GRT31CR61H106KE01L.pdf</a></td><td>not checked</td><td>10uF 50V</td></tr>
+<tr><td>C4 C5</td><td>CL31A226MOHNNNE</td><td>Samsung Electro-Mechanics</td><td><a href="../datasheets/CL31A226MOHNNNE.pdf">CL31A226MOHNNNE.pdf</a></td><td>not checked</td><td>22uF 16V</td></tr>
+<tr><td>C6</td><td>CC0805KKX5R8BB106</td><td>Yageo</td><td><a href="../datasheets/CC0805KKX5R8BB106.pdf">CC0805KKX5R8BB106.pdf</a></td><td>not checked</td><td>10uF 25V</td></tr>
+<tr><td>D1</td><td>SMBJ24A</td><td>Littelfuse</td><td><a href="https://www.littelfuse.com/media?resourcetype=datasheets&amp;itemid=09A6AE9A-73CB-4AC4-ACAC-E6DAB92AB953&amp;filename=Littelfuse-TVS-Diode-SMBJ-Datasheet">link</a></td><td>2026-11-18: Claude: VRWM 24 V, VBR 26.7 V min, VC 38.9 V at IPP - from series table, re-check vs PDF</td><td>Second-stage clamp: keeps VIN under the regulator&#x27;s 35 V lim</td></tr>
+<tr><td>D10</td><td>B360AM-13-F</td><td>Diodes Incorporated</td><td><a href="../datasheets/B360AM-13-F.pdf">B360AM-13-F.pdf</a></td><td>2026-11-18: Claude: 60 V 3 A</td><td>Solenoid flyback diode, 60 V 3 A</td></tr>
+<tr><td>D11</td><td>SZMMSZ5240BT1G</td><td>onsemi</td><td><a href="../datasheets/SZMMSZ5240BT1G.pdf">SZMMSZ5240BT1G.pdf</a></td><td>2026-11-18: Claude: 10 V 500 mW</td><td>Gate-source clamp for Q3</td></tr>
+<tr><td>D2</td><td>B340A-13-F</td><td>Diodes Incorporated</td><td><a href="../datasheets/B340A-13-F.pdf">B340A-13-F.pdf</a></td><td>2026-11-18: Claude: 40 V 3 A</td><td>Reverse-polarity protection for the logic supply</td></tr>
+<tr><td>D3 D9</td><td>MBR140SFT1G</td><td>onsemi</td><td><a href="../datasheets/MBR140SFT1G.pdf">MBR140SFT1G.pdf</a></td><td>2026-11-18: Claude: 40 V 1 A</td><td>Stops USB 5 V back-feeding the board supply</td></tr>
+<tr><td>D4</td><td>LTST-C171KGKT</td><td>Lite-On</td><td><a href="../datasheets/LTST-C171KGKT.pdf">LTST-C171KGKT.pdf</a></td><td>not checked</td><td>Power LED</td></tr>
+<tr><td>D5</td><td>NUP2105LT1G</td><td>onsemi</td><td><a href="../datasheets/NUP2105LT1G.pdf">NUP2105LT1G.pdf</a></td><td>2026-11-18: Claude: 24 V working voltage, 350 W 8/20 us</td><td>CAN bus ESD protection</td></tr>
+<tr><td>D6</td><td>BZT52C15-7-F</td><td>Diodes Incorporated</td><td><a href="../datasheets/BZT52C15-7-F.pdf">BZT52C15-7-F.pdf</a></td><td>2026-11-18: Claude: 370 mW at 25 C ambient (500 mW at 75 C lead)</td><td>Keeps the gate-driver supply under 18 V</td></tr>
+<tr><td>D7</td><td>STPS1045B-TR</td><td>STMicroelectronics</td><td><a href="https://www.st.com/content/ccc/resource/technical/document/datasheet/3a/48/f3/37/fb/4a/43/df/CD00001539.pdf/files/CD00001539.pdf/jcr:content/translations/en.CD00001539.pdf">link</a></td><td>2026-11-18: Claude: pinout from the KiCad D_Schottky_AKA symbol (anode leads 1 and 3, cathode tab 2) - re-check against the PDF once downloaded</td><td>Pump freewheel diode, 45 V 10 A</td></tr>
+<tr><td>D8</td><td>SMCJ24A</td><td>Littelfuse</td><td><a href="https://www.littelfuse.com/media?resourcetype=datasheets&amp;itemid=37388813-0D6D-4329-969B-1AA8B7614AC1&amp;filename=Littelfuse-TVS-Diode-SMCJ-Datasheet">link</a></td><td>2026-11-18: Claude: VRWM 24 V, 1500 W 10/1000 us - from series table, re-check vs PDF</td><td>Primary load-dump / transient clamp (also blows F3 on revers</td></tr>
+<tr><td>F1</td><td>1812L050/60MR</td><td>Littelfuse</td><td><a href="https://www.littelfuse.com/assetdocs/resettable-ptcs-1812l-datasheet?assetguid=CA5C80CB-504E-4A8A-8E74-0107520A1717">link</a></td><td>2026-11-18: Claude: 0.5 A hold, 60 V max</td><td>Resettable fuse for the logic supply</td></tr>
+<tr><td>F2</td><td>MF-NSMF020-2</td><td>Bourns</td><td><a href="../datasheets/MF-NSMF020-2.pdf">MF-NSMF020-2.pdf</a></td><td>not checked</td><td>Protects the 5 V rail from a shorted sensor wire</td></tr>
+<tr><td>F3</td><td>3568</td><td>Keystone Electronics</td><td><a href="../datasheets/3568.pdf">3568.pdf</a></td><td>not checked</td><td>Main fuse: protects the pump circuit and the whole board</td></tr>
+<tr><td>F3</td><td>0297015.WXNV</td><td>Littelfuse</td><td><a href="https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1">link</a></td><td>not checked</td><td>15 A MINI blade fuse for the holder</td></tr>
+<tr><td>J1</td><td>1-776261-1</td><td>TE Connectivity</td><td><a href="https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&amp;DocNm=1-1773950-7&amp;DocType=Data%20Sheet&amp;DocLang=English&amp;DocFormat=pdf&amp;PartCntxt=1-776261-1">link</a></td><td>not checked</td><td>Main sealed automotive connector, panel mounted</td></tr>
+<tr><td>JP4</td><td>61300211121</td><td>Wurth Elektronik</td><td><a href="https://www.we-online.com/components/products/datasheet/61300211121.pdf">link</a></td><td>not checked</td><td>Fit the jumper to enable the 120 ohm CAN termination</td></tr>
+<tr><td>JP4</td><td>60900213421</td><td>Wurth Elektronik</td><td><a href="https://www.we-online.com/catalog/datasheet/60900213421.pdf">link</a></td><td>not checked</td><td>2.54 mm jumper shunt for CAN termination (fits the Wurth 613</td></tr>
+<tr><td>L1</td><td>74438357047</td><td>Wurth Elektronik</td><td><a href="https://www.we-online.com/components/products/datasheet/74438357047.pdf">link</a></td><td>not checked</td><td>Buck inductor (datasheet value for 5 V out)</td></tr>
+<tr><td>Q1 Q2</td><td>IPD025N06NATMA1</td><td>Infineon</td><td><a href="../datasheets/IPD025N06NATMA1.pdf">IPD025N06NATMA1.pdf</a></td><td>2026-11-18: Claude: TO-252 G pin 1 / D tab+pin 2 / S pin 3 matches Q_NMOS_GDS; VGS +/-20 V; VGS(th) 2.1-3.3 V so it needs the ~10 V+ gate drive; RthJA 40 K/W with 6 cm2 copper</td><td>Pump low-side switch, 60 V 2.5 mohm</td></tr>
+<tr><td>Q3</td><td>IPD50P04P4L11ATMA2</td><td>Infineon</td><td><a href="../datasheets/IPD50P04P4L11ATMA2.pdf">IPD50P04P4L11ATMA2.pdf</a></td><td>2026-11-18: Claude: G pin 1 / D pin 2+tab / S pin 3 matches Q_PMOS_GDS; drain to battery, source to load = body diode conducts the right way; VGS is limited to -16 V: the 10 V zener (SZMMSZ5240B) keeps it at -10 V (sim -9.997 V)</td><td>Reverse-battery protection MOSFET, -40 V 10.6 mohm P-channel</td></tr>
+<tr><td>R1 R23</td><td>RC0805FR-071KL</td><td>Yageo</td><td><a href="../datasheets/RC0805FR-07.pdf">RC0805FR-07.pdf</a></td><td>not checked</td><td>1k</td></tr>
+<tr><td>R2 R5 R10</td><td>RC0805FR-072K49L</td><td>Yageo</td><td><a href="../datasheets/RC0805FR-07.pdf">RC0805FR-07.pdf</a></td><td>not checked</td><td>2.49k</td></tr>
+<tr><td>R27 R3 R6 R8 R11 R13 R19 R26</td><td>RC0805FR-0710KL</td><td>Yageo</td><td><a href="../datasheets/RC0805FR-07.pdf">RC0805FR-07.pdf</a></td><td>not checked</td><td>10k</td></tr>
+<tr><td>R4 R7 R9 R12 R14</td><td>RC0805FR-0718KL</td><td>Yageo</td><td><a href="../datasheets/RC0805FR-07.pdf">RC0805FR-07.pdf</a></td><td>not checked</td><td>18k</td></tr>
+<tr><td>R15</td><td>RC0805FR-07120RL</td><td>Yageo</td><td><a href="../datasheets/RC0805FR-07.pdf">RC0805FR-07.pdf</a></td><td>not checked</td><td>120R</td></tr>
+<tr><td>R16</td><td>RC0805FR-07680RL</td><td>Yageo</td><td><a href="../datasheets/RC0805FR-07.pdf">RC0805FR-07.pdf</a></td><td>not checked</td><td>680R</td></tr>
+<tr><td>R17 R24</td><td>RC0805FR-074K7L</td><td>Yageo</td><td><a href="../datasheets/RC0805FR-07.pdf">RC0805FR-07.pdf</a></td><td>not checked</td><td>4.7k</td></tr>
+<tr><td>R18 R25</td><td>RC0805FR-0710RL</td><td>Yageo</td><td><a href="../datasheets/RC0805FR-07.pdf">RC0805FR-07.pdf</a></td><td>not checked</td><td>10R</td></tr>
+<tr><td>R20</td><td>RC0805FR-07100KL</td><td>Yageo</td><td><a href="../datasheets/RC0805FR-07.pdf">RC0805FR-07.pdf</a></td><td>not checked</td><td>100k</td></tr>
+<tr><td>R21</td><td>RC0805FR-0715KL</td><td>Yageo</td><td><a href="../datasheets/RC0805FR-07.pdf">RC0805FR-07.pdf</a></td><td>not checked</td><td>15k</td></tr>
+<tr><td>R22</td><td>WSLP25125L000FEA</td><td>Vishay Dale</td><td><a href="../datasheets/WSLP25125L000FEA.pdf">WSLP25125L000FEA.pdf</a></td><td>2026-11-18: Claude: 5 mohm 3 W 2512 (needs the pad copper)</td><td>Pump current shunt</td></tr>
+<tr><td>U1</td><td>AP63205WU-7</td><td>Diodes Incorporated</td><td><a href="../datasheets/AP63205WU-7.pdf">AP63205WU-7.pdf</a></td><td>2026-11-18: Claude: pinout matches (1 FB to the 5 V output for the fixed-5 V part, 2 EN to VIN, 3 VIN, 4 GND, 5 SW, 6 BST); EN may be tied to VIN (35 V rating)</td><td>12 V -&gt; 5 V 2 A buck regulator, fixed 5 V</td></tr>
+<tr><td>U2</td><td>TCAN1042VDRQ1</td><td>Texas Instruments</td><td><a href="../datasheets/TCAN1042VDRQ1.pdf">TCAN1042VDRQ1.pdf</a></td><td>2026-11-18: Claude: V-suffix pinout (VIO on pin 5) matches design and the MCP2562 symbol; STB tied low = normal mode; TXD and STB have internal pull-ups (TXD floating = recessive, bus quiet while the MCU boots); bus pins rated +/-58 V so a short to battery is survivable</td><td>CAN FD transceiver, automotive, 3.3 V logic via VIO, STB tie</td></tr>
+<tr><td>U3 U6</td><td>UCC27517ADBVR</td><td>Texas Instruments</td><td><a href="../datasheets/UCC27517ADBVR.pdf">UCC27517ADBVR.pdf</a></td><td>2026-11-18: Claude: pinout matches design (1 VDD, 2 GND, 3 IN+, 4 IN- tied to GND = non-inverting, 5 OUT); VIH 2.4 V max so 3.3 V logic drives it; input max not limited by VDD</td><td>Low-side MOSFET gate driver, non-inverting (IN- tied to GND)</td></tr>
+<tr><td>U4</td><td>113991114</td><td>Seeed Studio</td><td><a href="../datasheets/113991114.pdf">113991114.pdf</a></td><td>2026-11-18: Claude: ESP32-S3 GPIOs are not 5 V tolerant (VDD + 0.3 V); 3V3 pin is an output</td><td>Controller module</td></tr>
+<tr><td>U5</td><td>INA240A1DR</td><td>Texas Instruments</td><td><a href="../datasheets/INA240A1DR.pdf">INA240A1DR.pdf</a></td><td>2026-11-18: Claude: SOIC pinout matches - IN+ (pin 8) on the supply side of the shunt (pump -), IN- (pin 1) on the load side (MOSFET drain), REF1/REF2 to GND = unidirectional 0 V zero, NC to GND allowed</td><td>PWM-rejecting current-sense amplifier, gain 20</td></tr>
+</table></details>
+</body></html>

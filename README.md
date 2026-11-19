@@ -540,3 +540,24 @@ reference; positions, wires, labels and notes are left exactly as drawn. It then
 wires give exactly the nets in `design.py`. Anything else it reports as a PROBLEM to fix by hand in KiCad
 (for example, a part that changed symbol: right-click it > Change Symbol). `gen_sch.py --force` redraws from
 scratch and throws the hand layout away.
+
+## Automatic checks (pcbkit, November 2026)
+
+`sh scripts/export.sh` now also writes the reports below; `outputs/index.html` shows them all on one page.
+`scripts/electrical.py` gives the real voltages (including the simulated load dump), currents and heat sources.
+
+- `outputs/ratings-report.md`: every pin against its datasheet limits (`pcbkit/facts.json`, 18 parts checked
+  against their PDFs). Open items:
+  - R16 (680R 0805) reaches 95 % of its power rating at a 24 V jump start. The thermal estimate puts it 6 % over
+    its derated rating at 85 C, so a 1206 (0.25 W) would give margin.
+  - The 2.49k sensor pull-ups (R2, R5, R10, 0805) overheat only if a sensor wire is shorted to the battery during a
+    24 V jump start. That's unlikely, but 1206 parts would cover it too.
+- `outputs/review-report.md`: four decoupling capacitors are 5.6-7 mm from their IC pin (aim < 5 mm). This is
+  minor and needs no change.
+- `outputs/thermal-report.md`: at 85 C ambient Q3 runs at about 146 C and D7 at about 128 C, both within their
+  limits. Q3's figure uses the datasheet's minimum-copper value; its pours make it cooler.
+- `outputs/track-report.md`: no track is too narrow. VBAT and PUMP_N rely on their copper pours, so check by eye.
+- `outputs/harness.md`: pin 3 (pump + / solenoid +) and pin 5 (power ground) each carry about 12.5 A on one
+  AMPSEAL contact. The contacts take 16 AWG at most, which is fine for a short run, but not much margin.
+- `firmware/pins.h` and `firmware/bringup/bringup.ino`: pin numbers and scale factors generated from the design.
+- `outputs/bringup-checklist.md`, `outputs/WaterMethController.step`, `outputs/enclosure.scad`.
