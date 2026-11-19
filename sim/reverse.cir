@@ -1,0 +1,22 @@
+* Battery connected backwards (-14 V), then correctly (+13.8 V)
+.include models.lib
+.param VB=-14
+.step param VB list -14 13.8
+Vbat bat 0 PWL(0 0 1m {VB})
+Rh bat h1 40m
+Lh h1 vbat_in 3u
+M3 vbat_in rp_gate vbat_q vbat_q IPD50P04
+D11 rp_gate vbat_q DZ10
+R27 rp_gate 0 10k
+Rf3 vbat_q vbat 5m
+C15 vbat 0 100u Rser=28m
+D8 0 vbat SMCJ24A
+Rload vbat 0 5
+.tran 0 20m 0 2u
+.meas tran VBAT_end FIND V(vbat) AT 20m
+.meas tran VBAT_min MIN V(vbat)
+.meas tran I_bat_end FIND I(Rh) AT 20m
+.meas tran I_bat_pk MAX abs(I(Rh))
+.meas tran Vgs_Q3 FIND V(rp_gate,vbat_q) AT 20m
+.meas tran Vds_Q3 FIND V(vbat_in,vbat_q) AT 20m
+.end

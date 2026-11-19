@@ -1,0 +1,23 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\19707\Documents\MyElectricalDesigns\WaterMethController\sim\solenoid.cir
+Start Time: Wed Nov 18 10:42:10 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 2.675 seconds.
+
+Files loaded:
+C:\Users\19707\Documents\MyElectricalDesigns\WaterMethController\sim\solenoid.cir
+C:\Users\19707\Documents\MyElectricalDesigns\WaterMethController\sim\models.lib
+
+i_on: MAX(I(Lsol))=1.98440587521 FROM 0 TO 0.09
+v_soln_max: MAX(V(sol_n))=14.3107757568 FROM 0 TO 0.09
+v_over_bat: MAX(V(sol_n,vbat))=0.51203918457 FROM 0 TO 0.09
+i_d10_pk: MAX(I(D10))=1.98738145828 FROM 0 TO 0.09
+p_q2_on: AVG(V(sol_n)*Id(M2) )=0.0101059371348 FROM 0.03 TO 0.04
+t_rise90: I(Lsol)=1.78  AT 0.0108027555567
+t_fall10: I(Lsol)=0.2  AT 0.0500302058139
+e_d10: INTEG(V(sol_n,vbat)*I(D10) )=0.00333977225568 FROM 0.041 TO 0.09

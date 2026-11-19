@@ -1,0 +1,119 @@
+"""Orderable part numbers (rev D, November 2026 sourcing review).
+
+Every line is a real manufacturer part number that distributor BOM tools (Mouser, Digi-Key) can match:
+MPN fields hold only the part number, the maker is a separate column, and notes live in NOTES.
+Picked for: active / recommended-for-new-designs status, many distributors, same footprint as before.
+ALT lists drop-in alternates (same footprint and pinout) to use if the first choice is out of stock.
+"""
+
+# ref -> (manufacturer, MPN)
+ORDER = {
+    # --- semiconductors ------------------------------------------------------------------------
+    "U1": ("Diodes Incorporated", "AP63205WU-7"),
+    "U2": ("Texas Instruments", "TCAN1042VDRQ1"),  # automotive; MCP2562FD and TJA1057GT/3J backordered/obsolete at Mouser Nov 2026
+    "U3": ("Texas Instruments", "UCC27517ADBVR"),
+    "U6": ("Texas Instruments", "UCC27517ADBVR"),
+    "U4": ("Seeed Studio", "113991114"),            # XIAO ESP32S3 (no pins needed)
+    "U5": ("Texas Instruments", "INA240A1DR"),      # commercial grade of INA240A1QDRQ1 (long lead time)
+    "Q1": ("Infineon", "IPD025N06NATMA1"),
+    "Q2": ("Infineon", "IPD025N06NATMA1"),
+    "Q3": ("Infineon", "IPD50P04P4L11ATMA2"),       # replaces IPD90P04P4L-04 (flagged not for new designs)
+    "D1": ("Littelfuse", "SMBJ24A"),
+    "D8": ("Littelfuse", "SMCJ24A"),
+    "D2": ("Diodes Incorporated", "B340A-13-F"),    # replaces generic SS34
+    "D10": ("Diodes Incorporated", "B360AM-13-F"),  # current Diodes 60 V 3 A SMA; Mouser 13k in stock Nov 2026
+    "D3": ("onsemi", "MBR140SFT1G"),                # 40 V 1 A SOD-123FL, fits SOD-123 pads; 400k+ distributor stock
+    "D9": ("onsemi", "MBR140SFT1G"),
+    "D4": ("Lite-On", "LTST-C171KGKT"),
+    "D5": ("onsemi", "NUP2105LT1G"),                # replaces PESD2CAN,215 (discontinued)
+    "D6": ("Diodes Incorporated", "BZT52C15-7-F"),
+    "D11": ("onsemi", "SZMMSZ5240BT1G"),            # 10 V 500 mW SOD-123, automotive; Mouser 43k in stock Nov 2026
+    "D7": ("STMicroelectronics", "STPS1045B-TR"),
+    # --- passives with a specific part ---------------------------------------------------------
+    "L1": ("Wurth Elektronik", "74438357047"),      # WE-MAPI 4030 4.7 uH, replaces XAL4030-472ME (backordered)
+    "C15": ("Panasonic", "EEH-ZA1H101P"),
+    "C24": ("Panasonic", "EEH-ZA1H101P"),
+    "R22": ("Vishay Dale", "WSLP25125L000FEA"),
+    "F1": ("Littelfuse", "1812L050/60MR"),
+    "F2": ("Bourns", "MF-NSMF020-2"),
+    "F3": ("Keystone Electronics", "3568"),
+    "J1": ("TE Connectivity", "1-776261-1"),
+    "JP4": ("Wurth Elektronik", "61300211121"),
+}
+
+# generic chip resistors / capacitors: value + footprint -> (manufacturer, MPN)
+YAGEO = {"1k": "1KL", "2.49k": "2K49L", "10k": "10KL", "18k": "18KL", "120R": "120RL", "680R": "680RL",
+         "4.7k": "4K7L", "10R": "10RL", "100k": "100KL", "15k": "15KL"}
+CAPS = {
+    ("100nF", "0805"): ("Samsung Electro-Mechanics", "CL21B104KBCNNNC"),      # 50 V X7R
+    ("100nF 50V", "0805"): ("Samsung Electro-Mechanics", "CL21B104KBCNNNC"),
+    ("1uF 50V", "0805"): ("Yageo", "CC0805KKX7R9BB105"),                     # 50 V X7R, Mouser 467k Nov 2026
+    ("10uF 25V", "0805"): ("Yageo", "CC0805KKX5R8BB106"),                    # 25 V X5R; TDK C2012X5R1C106K085AC is not for new designs
+    ("22uF 16V", "1206"): ("Samsung Electro-Mechanics", "CL31A226MOHNNNE"),  # 16 V X5R 20 %, Mouser 58k Nov 2026
+    ("10uF 50V", "1206"): ("Murata", "GRT31CR61H106KE01L"),                  # 50 V X5R automotive (AEC-Q200), Mouser 56k Nov 2026
+    ("10uF 50V", "1210"): ("TDK", "C3225X7R1H106K250AC"),                    # 50 V X7R, Mouser 3k Nov 2026
+}
+
+# things that are not on the board but are needed to use it (for the ordering list only)
+EXTRAS = [
+    ("Littelfuse", "0297015.WXNV", 1, "F3", "15 A MINI blade fuse for the holder"),
+    ("Wurth Elektronik", "60900213421", 1, "JP4", "2.54 mm jumper shunt for CAN termination (fits the Wurth 61300211121 header)"),
+]
+# The AMPSEAL harness side (plug 776273-1, CPA clip 2373965-1, gold sockets 770520-3) is not in the order BOM:
+# Mouser has the plug backordered and sells the sockets only in reels of 5000.  See README "Harness".
+
+# parts bought from DigiKey instead of Mouser (out of stock at Mouser)
+SPARES = {"0297015.WXNV": 1}    # buy one spare blade fuse per order
+DIGIKEY = {"UCC27517ADBVR", "AP63205WU-7"}
+
+# Mouser's own catalog numbers for the Mouser BOM, so their BOM tool matches exactly.  A bare manufacturer
+# number can match the wrong maker: "3568" matched a Heyco vent plug, SMBJ24A is made by five companies.
+MOUSER_PN = {
+    "C3225X7R1H106K250AC": "810-C3225X7R1H106250", "CL21B104KBCNNNC": "187-CL21B104KBCNNNC",
+    "CL31A226MOHNNNE": "187-CL31A226MOHNNNE", "CC0805KKX5R8BB106": "603-CC805KKX5R8BB106",
+    "CC0805KKX7R9BB105": "603-CC805KKX7R9BB105", "EEH-ZA1H101P": "667-EEH-ZA1H101P",
+    "GRT31CR61H106KE01L": "81-GRT31CR61H106KE1L", "SMBJ24A": "576-SMBJ24A", "B340A-13-F": "621-B340A-F",
+    "MBR140SFT1G": "863-MBR140SFT1G", "LTST-C171KGKT": "859-LTST-C171KGKT", "NUP2105LT1G": "863-NUP2105LT1G",
+    "BZT52C15-7-F": "621-BZT52C15-F", "STPS1045B-TR": "511-STPS1045B-TR", "SMCJ24A": "576-SMCJ24A",
+    "B360AM-13-F": "621-B360AM-13-F", "SZMMSZ5240BT1G": "863-SZMMSZ5240BT1G", "1812L050/60MR": "576-1812L050/60MR",
+    "MF-NSMF020-2": "652-MF-NSMF020-2", "3568": "534-3568", "1-776261-1": "571-1-776261-1",
+    "61300211121": "710-61300211121", "74438357047": "710-74438357047", "IPD025N06NATMA1": "726-IPD025N06NATMA1",
+    "IPD50P04P4L11ATMA2": "726-IPD50P04P4L11AT2", "WSLP25125L000FEA": "71-WSLP25125L000FEA",
+    "TCAN1042VDRQ1": "595-TCAN1042VDRQ1", "113991114": "713-113991114", "INA240A1DR": "595-INA240A1DR",
+    "0297015.WXNV": "576-0297015.WXNV", "60900213421": "710-60900213421",
+}
+for _v in ("1KL", "2K49L", "10KL", "18KL", "120RL", "680RL", "4K7L", "10RL", "100KL", "15KL"):
+    MOUSER_PN["RC0805FR-07" + _v] = "603-RC0805FR-07" + _v
+
+ALT = {
+    "U2": "Microchip ATA6563-GAQW1 or MCP2562FD-E/SN, NXP TJA1051T/3/1J (all SOIC-8 with VIO on pin 5, same pinout)",
+    "U1": "AP63205QWU-7 (automotive grade of the same chip)",
+    "U5": "INA240A1D (same chip in tubes), INA240A1QDRQ1 (automotive grade)",
+    "Q3": "IPD85P04P4-07 (7.3 mohm, standard-level gate - fine with the 10 V gate clamp), SQD50P04-09L-GE3 (Vishay)",
+    "L1": "Coilcraft XGL4030-472MEC or XAL4030-472MEC (same pads)",
+    "D5": "SZNUP2105LT1G (automotive grade) or ST ESDCAN24-2BLY (same SOT-23 pinout)",
+    "D3": "onsemi MBR0540T1G (40 V 0.5 A SOD-123)",
+    "D2": "MCC SS34-LTP",
+    "D10": "onsemi SSA36 (Mouser 16k in stock Nov 2026)",
+    "D11": "onsemi MMSZ5240BT1G / MMSZ5240BT3G (commercial grade)",
+    "C4": "Yageo CC1206MKX5R7BB226 (22 uF 16 V X5R 1206)",
+    "C6": "Yageo CC0805KKX5R7BB106 (16 V version of the same part)",
+    "C14": "Taiyo Yuden UMK212B7105KG-T (1 uF 50 V X7R 0805)",
+    "C22": "TDK C3216X5R1H106K160AB (10 uF 50 V X5R 1206)",
+    "C1": "Samsung CL32B106KBJNNNE (10 uF 50 V X7R 1210)",
+    "JP4": "Samtec TSW-102-07-G-S or Amphenol 77311-118-02LF (any 2-pin 2.54 mm vertical header)",
+    "U3": "UCC27517ADBVT (250-piece reel) or UCC27517ADBVRG4 - same chip. NOT MCP1416 (different pinout) or FAN3111C (CMOS input, will not see 3.3 V logic)",
+}
+
+
+def lookup(p):
+    """(manufacturer, MPN) for a design part, or ('', '') for parts that are not ordered (mounting holes)."""
+    ref, val, fp = p["ref"], p["value"], p["fp"]
+    if ref in ORDER:
+        return ORDER[ref]
+    if p["sym"] == "Device:R" and fp.endswith("R_0805_2012Metric"):
+        return ("Yageo", "RC0805FR-07" + YAGEO[val])
+    if p["sym"] == "Device:C":
+        size = fp.split("_")[2]  # C_0805_2012Metric -> 0805
+        return CAPS[(val, size)]
+    return ("", "")

@@ -1,0 +1,33 @@
+* Generic models fitted to datasheet headline numbers (NOT manufacturer models).
+* IPD025N06N: 60 V, 2.5 mohm max @10 V, Vth ~3 V, Qg ~71 nC, Ciss ~5.3 nF
+.model IPD025N06N VDMOS(Rg=1.5 Vto=3.0 Rd=1.3m Rs=0.6m Rb=2m Kp=150 Cgdmax=1.5n Cgdmin=40p Cgs=5n Cjo=1.5n Is=10p Vds=60 Ron=2.5m Qg=71n)
+* IPD90P04P4L-04: -40 V, 4.3 mohm max @-10 V, logic level
+.model IPD90P04 VDMOS(pchan Rg=2 Vto=-1.7 Rd=2.6m Rs=1m Rb=3m Kp=120 Cgdmax=2n Cgdmin=300p Cgs=10n Cjo=3n Is=50p Vds=-40 Ron=4.3m Qg=100n)
+* STPS1045B: 45 V 10 A Schottky, Vf ~0.5-0.57 V @10 A
+.model STPS1045 D(Is=20u N=1.05 Rs=15m Cjo=500p Vj=0.4 M=0.5 BV=45 Ibv=1m)
+* SS36 / SS34: 3 A Schottky
+.model SS36 D(Is=5u N=1.1 Rs=40m Cjo=200p BV=60 Ibv=0.5m)
+.model SS34 D(Is=10u N=1.1 Rs=40m Cjo=250p BV=40 Ibv=0.5m)
+* SMCJ24A: Vbr 26.7-29.5 V @1 mA, Vc 38.9 V @38.6 A
+.model SMCJ24A D(Is=1n N=1.5 Rs=0.28 BV=28.1 Ibv=1m Cjo=1n)
+* SMBJ22A: Vbr 24.4-26.9 V @1 mA, Vc 35.5 V @16.9 A
+.model SMBJ22A D(Is=1n N=1.5 Rs=0.58 BV=25.6 Ibv=1m Cjo=500p)
+* 15 V and 10 V 0.4 W zeners (BZT52 class)
+.model DZ15 D(Is=1n N=1.5 Rs=5 BV=15 Ibv=5m)
+.model DZ10 D(Is=1n N=1.5 Rs=5 BV=10 Ibv=5m)
+* ESP32 pin protection diode (to 3V3)
+.model DESD D(Is=1n N=1.8 Rs=50)
+* MCP1416 output stage: ~1.5 A peak
+.model SWH SW(Ron=7 Roff=10Meg Vt=1.65 Vh=0.2)
+.model SWL SW(Ron=5 Roff=10Meg Vt=-1.65 Vh=0.2)
+.model SMBJ24A D(Is=1n N=1.5 Rs=0.70 BV=28.1 Ibv=1m Cjo=500p)
+* --- rev D sourcing review (November 2026) ---
+* IPD50P04P4L-11: -40 V, 10.6 mohm max @-10 V (8.2 typ), logic level, Qg ~ 40 nC
+.model IPD50P04 VDMOS(pchan Rg=2 Vto=-1.6 Rd=6.5m Rs=1.5m Rb=3m Kp=60 Cgdmax=1n Cgdmin=150p Cgs=4n Cjo=1.5n Is=50p Vds=-40 Ron=10.6m Qg=40n)
+* Diodes B340A (40 V 3 A SMA, Vf 0.5 V @ 3 A) and B360A (60 V 3 A SMA, Vf ~0.7 V @ 3 A)
+.model B340A D(Is=15u N=1.05 Rs=40m Cjo=200p BV=40 Ibv=0.5m)
+.model B360A D(Is=2u N=1.1 Rs=60m Cjo=150p BV=60 Ibv=0.5m)
+* UCC27517A output stage (TI SLUSBQ0C): ROH 5 ohm typ (P-channel only; the hybrid N-channel pull-up is
+* stronger during the edge, so this is pessimistic), ROL 0.5 ohm typ, VIH 2.4 V max / VIL 1.0 V min
+.model SWH_U SW(Ron=5 Roff=10Meg Vt=1.65 Vh=0.2)
+.model SWL_U SW(Ron=0.5 Roff=10Meg Vt=-1.65 Vh=0.2)

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+# KiCad local state, locks, backups, caches
+*.lck
+*.kicad_prl
+fp-info-cache
+WaterMethController-backups/
+~*
+# LTspice waveforms and logs (huge; regenerate with scripts/sim.py)
+*.raw
+*.log
+*.db
+sim/out/
+# raw API answers (regenerate with stock_check.py --raw)
+outputs/stock-raw/
+.history/
+.vscode/

@@ -1,0 +1,45 @@
+* Load dump on the supply. Case 1: suppressed (clamped alternator, 35 V peak, 1 ohm).
+* Case 2: unsuppressed ISO 16750-2 test A (101 V peak, 2 ohm, ~200 ms).
+.include models.lib
+.param CASE=1
+.step param CASE list 1 2
+.param VPK=if(CASE==1,35,101) RI=if(CASE==1,1,2) TAU=if(CASE==1,100m,60m)
+Vbat bat 0 EXP(13.8 {VPK} 10m 2m 15m {TAU})
+Rh bat vbat_in {RI}
+M3 vbat_in rp_gate vbat_q vbat_q IPD50P04
+D11 rp_gate vbat_q DZ10
+R27 rp_gate 0 10k
+Rf3 vbat_q vbat 5m
+C15 vbat 0 100u Rser=28m
+C22 vbat 0 12u Rser=4m
+D8 0 vbat SMCJ24A
+Rf1 vbat vfuse 0.5
+D2 vfuse vin B340A
+D1 0 vin SMBJ22A
+Cin vin 0 10u
+Rbuck vin 0 300
+R16 vin vdrv 100
+D6 0 vdrv DZ15
+C14 vdrv 0 1u
+Iq vdrv 0 2m
+R20 vfuse vadc 100k
+R21 vadc 0 15k
+C17 vadc 0 100n
+Desd vadc v33 DESD
+V33 v33 0 3.3
+.tran 0 600m 0 20u
+.meas tran VBAT_pk MAX V(vbat)
+.meas tran VIN_pk MAX V(vin)
+.meas tran VDRV_pk MAX V(vdrv)
+.meas tran I_D8_pk MAX -I(D8)
+.meas tran P_D8_pk MAX -V(vbat)*I(D8)
+.meas tran E_D8 INTEG -V(vbat)*I(D8)
+.meas tran P_D1_pk MAX -V(vin)*I(D1)
+.meas tran E_D1 INTEG -V(vin)*I(D1)
+.meas tran P_D6_pk MAX -V(vdrv)*I(D6)
+.meas tran E_D6 INTEG -V(vdrv)*I(D6)
+.meas tran P_R16_pk MAX V(vin,vdrv)*I(R16)
+.meas tran Vgs_Q3_pk MIN V(rp_gate,vbat_q)
+.meas tran VADC_pk MAX V(vadc)
+.meas tran I_esd_pk MAX I(Desd)
+.end

@@ -1,0 +1,5 @@
+#VRML V2.0 utf8
+# Simplified envelope of the TE AMPSEAL 14-way header (not TE's model)
+Transform { translation 8.000 -5.725 8.500 children [ Shape { appearance Appearance { material Material { diffuseColor 0.12 0.12 0.12 } } geometry Box { size 33.600 15.550 17.000 } } ] }
+Transform { translation 8.000 -11.925 9.050 children [ Shape { appearance Appearance { material Material { diffuseColor 0.12 0.12 0.12 } } geometry Box { size 48.800 9.250 18.100 } } ] }
+Transform { translation 8.000 -26.200 9.000 children [ Shape { appearance Appearance { material Material { diffuseColor 0.16 0.16 0.16 } } geometry Box { size 31.400 19.300 15.000 } } ] }

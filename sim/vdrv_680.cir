@@ -1,0 +1,20 @@
+* Gate-driver supply (R16 + D6 15 V zener) against steady supply voltage, incl. 24 V jump start
+.include models.lib
+.param VB=13.8 R16V=680
+.step param VB list 9 13.8 16 24
+Vbat vbat 0 {VB}
+Rf1 vbat vfuse 0.5
+D2 vfuse vin SS34
+D1 0 vin SMBJ22A
+Rbuck vin 0 300
+R16 vin vdrv {R16V}
+D6 0 vdrv DZ15
+C14 vdrv 0 1u
+* driver load: quiescent + 2 x gate charge at 20 kHz (71 nC x 20 kHz = 1.4 mA)
+Iq vdrv 0 3m
+.tran 0 20m 0 10u
+.meas tran VDRV FIND V(vdrv) AT 20m
+.meas tran I_D6 FIND -I(D6) AT 20m
+.meas tran P_D6 FIND -V(vdrv)*I(D6) AT 20m
+.meas tran P_R16 FIND V(vin,vdrv)*I(R16) AT 20m
+.end

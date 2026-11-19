@@ -1,0 +1,26 @@
+* Solenoid output with the UCC27517A gate driver (U6)
+.include models.lib
+Vbat bat 0 13.8
+Rh bat vbat 50m
+C15 vbat 0 100u
+Lsol vbat s1 30m
+Rsol s1 sol_n 6.9
+D10 sol_n vbat B360A
+M2 sol_n sgate 0 0 IPD025N06N
+Vdrv vdrv 0 13
+Vctl ctl 0 PULSE(0 3.3 1m 10n 10n 40m 1)
+R24 ctl 0 4.7k
+S1 vdrv sgdrv ctl 0 SWH_U
+S2 sgdrv 0 0 ctl SWL_U
+R25 sgdrv sgate 10
+R26 sgate 0 10k
+.tran 0 90m 0 2u
+.meas tran I_on MAX I(Lsol)
+.meas tran V_soln_max MAX V(sol_n)
+.meas tran V_over_bat MAX V(sol_n,vbat)
+.meas tran I_D10_pk MAX I(D10)
+.meas tran P_Q2_on AVG V(sol_n)*Id(M2) FROM 30m TO 40m
+.meas tran t_rise90 WHEN I(Lsol)=1.78 RISE=1
+.meas tran t_fall10 WHEN I(Lsol)=0.2 FALL=1
+.meas tran E_D10 INTEG V(sol_n,vbat)*I(D10) FROM 41m TO 90m
+.end

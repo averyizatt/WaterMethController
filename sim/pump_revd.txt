@@ -1,0 +1,131 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\19707\Documents\MyElectricalDesigns\WaterMethController\sim\pump_revd.cir
+Start Time: Wed Nov 18 10:41:01 2026
+
+.step f=250
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step f=500
+Direct Newton iteration succeeded in finding operating point.
+
+.step f=1000
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 25.255 seconds.
+
+Files loaded:
+C:\Users\19707\Documents\MyElectricalDesigns\WaterMethController\sim\pump_revd.cir
+C:\Users\19707\Documents\MyElectricalDesigns\WaterMethController\sim\models.lib
+
+
+Measurement: i_motor_avg
+  step	AVG(I(Lm) )	FROM	TO
+     1	9.57794205277	0.008	0.01
+     2	9.45759304026	0.008	0.01
+     3	9.45934830116	0.008	0.01
+
+Measurement: i_motor_pp
+  step	PP(I(Lm) )	FROM	TO
+     1	10.0098638535	0.008	0.01
+     2	7.08508062363	0.008	0.01
+     3	4.11169052124	0.008	0.01
+
+Measurement: p_q1
+  step	AVG(V(drn)*Id(M1) )	FROM	TO
+     1	0.255163005846	0.008	0.01
+     2	0.212685332973	0.008	0.01
+     3	0.196594777228	0.008	0.01
+
+Measurement: p_d7
+  step	AVG(V(pump_sw,vbat)*I(D7) )	FROM	TO
+     1	0.00650687419993	0.008	0.01
+     2	0.716806306238	0.008	0.01
+     3	0.865967029546	0.008	0.01
+
+Measurement: p_r22
+  step	AVG(V(pump_n,pump_sw)*I(R22) )	FROM	TO
+     1	0.493379822913	0.008	0.01
+     2	0.469595073064	0.008	0.01
+     3	0.454630337967	0.008	0.01
+
+Measurement: p_q3
+  step	AVG(V(vbat_in,vbat_q)*I(Rf3) )	FROM	TO
+     1	0.987009877731	0.008	0.01
+     2	0.83423215639	0.008	0.01
+     3	0.777876205294	0.008	0.01
+
+Measurement: i_c15_rms
+  step	RMS(I(C15) )	FROM	TO
+     1	0.109484098704	0.008	0.01
+     2	0.664980010447	0.008	0.01
+     3	0.978820528835	0.008	0.01
+
+Measurement: i_c24_rms
+  step	RMS(I(C24) )	FROM	TO
+     1	0.109484098704	0.008	0.01
+     2	0.664980010447	0.008	0.01
+     3	0.978820528835	0.008	0.01
+
+Measurement: i_c22_rms
+  step	RMS(I(C22) )	FROM	TO
+     1	0.0190325532826	0.008	0.01
+     2	0.108353909827	0.008	0.01
+     3	0.162365226645	0.008	0.01
+
+Measurement: vbat_pp
+  step	PP(V(vbat) )	FROM	TO
+     1	0.657599449158	0.008	0.01
+     2	1.42370223999	0.008	0.01
+     3	1.60225772858	0.008	0.01
+
+Measurement: vbat_min
+  step	MIN(V(vbat) )	FROM	TO
+     1	13.1397542953	0.008	0.01
+     2	13.1435651779	0.008	0.01
+     3	12.9248447418	0.008	0.01
+
+Measurement: vds_max
+  step	MAX(V(drn) )	FROM	TO
+     1	14.1943311691	0.008	0.01
+     2	32.4168205261	0.008	0.01
+     3	31.7566165924	0.008	0.01
+
+Measurement: vgs_max
+  step	MAX(V(gate) )	FROM	TO
+     1	13.3425102234	0.008	0.01
+     2	13.3665437698	0.008	0.01
+     3	13.4572544098	0.008	0.01
+
+Measurement: vdrv_avg
+  step	AVG(V(vdrv) )	FROM	TO
+     1	12.8200610055	0.008	0.01
+     2	12.9397612765	0.008	0.01
+     3	13.001437155	0.008	0.01
+
+Measurement: isense_adc
+  step	AVG(V(isadc) )	FROM	TO
+     1	0.911386017527	0.008	0.01
+     2	0.945759294477	0.008	0.01
+     3	0.945934820334	0.008	0.01
+
+Measurement: isense_pp
+  step	PP(V(isadc) )	FROM	TO
+     1	0.946226656437	0.008	0.01
+     2	0.605754613876	0.008	0.01
+     3	0.292156100273	0.008	0.01
+
+Measurement: t_off
+  step	t_off	FROM	TO
+     1	failed
+     2	2.36988808092e-08	0.00962016569065	0.00962018938953
+     3	2.38018399643e-08	0.00882016651758	0.00882019031942
+
+Measurement: t_on
+  step	t_on	FROM	TO
+     1	8.50315928086e-09	0.00802003069295	0.00802003919611
+     2	9.94616182123e-09	0.00802003067056	0.00802004061672
+     3	1.00183977728e-08	0.0080200305194	0.0080200405378

@@ -1,0 +1,18 @@
+* Analogue sensor input (pressure): 10k series, 18k to GND, 100 nF, into an ESP32 ADC pin
+.include models.lib
+.param VS=4.5
+.step param VS list 0.5 2.5 4.5 5 14 -14
+Vs sens 0 PWL(0 0 1u {VS})
+Rs sens adc 10k
+Rd adc 0 18k
+C adc 0 100n
+Dhi adc v33 DESD
+Dlo 0 adc DESD
+V33 v33 0 3.3
+.tran 0 20m 0 2u
+.meas tran V_ADC FIND V(adc) AT 20m
+.meas tran ratio PARAM V_ADC/VS
+.meas tran I_clamp_hi FIND I(Dhi) AT 20m
+.meas tran I_clamp_lo FIND I(Dlo) AT 20m
+.meas tran t_settle_90 WHEN V(adc)=0.9*V_ADC RISE=1
+.end

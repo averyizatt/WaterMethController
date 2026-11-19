@@ -1,0 +1,9 @@
+The schematic (*.kicad_sch) has been tidied by hand in KiCad and is now the master copy.
+
+While this file exists, scripts/gen_sch.py will NOT redraw the schematic.
+To bring part numbers / values / footprints from design.py into it, run:
+
+    python scripts/update_sch.py           (updates fields in place, then checks connections)
+    python scripts/update_sch.py --check   (check only)
+
+Delete this file (or run gen_sch.py --force) only if you want to throw the hand layout away and redraw.

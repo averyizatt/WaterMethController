@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "WaterMeth")(type "KiCad")(uri "${KIPRJMOD}/WaterMeth.pretty")(options "")(descr "Project footprints"))
+)

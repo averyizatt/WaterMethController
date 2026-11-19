@@ -1,0 +1,3954 @@
+{
+ "Mouser:810-C3225X7R1H106250": {
+  "t": 1795061326.314111,
+  "r": {
+   "found": true,
+   "shop_pn": "810-C3225X7R1H106250",
+   "mpn": "C3225X7R1H106K250AC",
+   "mfr": "TDK",
+   "stock": 2527,
+   "lifecycle": "",
+   "lead": "168 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     1.23
+    ],
+    [
+     10,
+     0.777
+    ],
+    [
+     50,
+     0.602
+    ],
+    [
+     100,
+     0.549
+    ],
+    [
+     500,
+     0.458
+    ],
+    [
+     1000,
+     0.398
+    ],
+    [
+     2000,
+     0.366
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/TDK/C3225X7R1H106K250AC?qs=P1JMDcb91o63VE%252BNwtSqAw%3D%3D",
+   "replacement": "",
+   "desc": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 1210 50VDC 10uF 10% X7R"
+  }
+ },
+ "Mouser:187-CL21B104KBCNNNC": {
+  "t": 1795061328.2414987,
+  "r": {
+   "found": true,
+   "shop_pn": "187-CL21B104KBCNNNC",
+   "mpn": "CL21B104KBCNNNC",
+   "mfr": "Samsung Electro-Mechanics",
+   "stock": 19231,
+   "lifecycle": "",
+   "lead": "364 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.045
+    ],
+    [
+     50,
+     0.031
+    ],
+    [
+     100,
+     0.027
+    ],
+    [
+     500,
+     0.019
+    ],
+    [
+     4000,
+     0.014
+    ],
+    [
+     8000,
+     0.012
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Samsung-Electro-Mechanics/CL21B104KBCNNNC?qs=349EhDEZ59pEfpnm5yBEmQ%3D%3D",
+   "replacement": "",
+   "desc": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 100nF+/-10% 50V X7R 2012"
+  }
+ },
+ "Mouser:187-CL31A226MOHNNNE": {
+  "t": 1795061330.4158561,
+  "r": {
+   "found": true,
+   "shop_pn": "187-CL31A226MOHNNNE",
+   "mpn": "CL31A226MOHNNNE",
+   "mfr": "Samsung Electro-Mechanics",
+   "stock": 793,
+   "lifecycle": "",
+   "lead": "364 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.48
+    ],
+    [
+     10,
+     0.29
+    ],
+    [
+     50,
+     0.216
+    ],
+    [
+     100,
+     0.194
+    ],
+    [
+     500,
+     0.155
+    ],
+    [
+     2000,
+     0.134
+    ],
+    [
+     4000,
+     0.122
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Samsung-Electro-Mechanics/CL31A226MOHNNNE?qs=X6jEic%2FHinDzl%2FddmaWcbA%3D%3D",
+   "replacement": "",
+   "desc": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 22uF+/-20% 16V X5R 3 1206"
+  }
+ },
+ "Mouser:603-CC805KKX5R8BB106": {
+  "t": 1795061332.468576,
+  "r": {
+   "found": true,
+   "shop_pn": "603-CC805KKX5R8BB106",
+   "mpn": "CC0805KKX5R8BB106",
+   "mfr": "YAGEO",
+   "stock": 140591,
+   "lifecycle": "",
+   "lead": "140 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.44
+    ],
+    [
+     10,
+     0.26
+    ],
+    [
+     50,
+     0.191
+    ],
+    [
+     100,
+     0.169
+    ],
+    [
+     500,
+     0.133
+    ],
+    [
+     2000,
+     0.109
+    ],
+    [
+     3000,
+     0.102
+    ],
+    [
+     9000,
+     0.098
+    ],
+    [
+     18000,
+     0.096
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/datasheet/3/508/1/upy-gphc_x5r_4v-to-50v.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/YAGEO/CC0805KKX5R8BB106?qs=57cj7OiSijm89pM64t1AGQ%3D%3D",
+   "replacement": "",
+   "desc": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 25V 10uF X5R 0805 10% HI CV"
+  }
+ },
+ "Mouser:603-CC805KKX7R9BB105": {
+  "t": 1795061334.962661,
+  "r": {
+   "found": true,
+   "shop_pn": "603-CC805KKX7R9BB105",
+   "mpn": "CC0805KKX7R9BB105",
+   "mfr": "YAGEO",
+   "stock": 465107,
+   "lifecycle": "",
+   "lead": "112 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.32
+    ],
+    [
+     10,
+     0.186
+    ],
+    [
+     50,
+     0.134
+    ],
+    [
+     100,
+     0.118
+    ],
+    [
+     500,
+     0.091
+    ],
+    [
+     2000,
+     0.061
+    ],
+    [
+     3000,
+     0.056
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/datasheet/3/508/1/UPY_GPHC_X7R_6_3V_TO_250V.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/YAGEO/CC0805KKX7R9BB105?qs=57cj7OiSijnrKSvL75vdbQ%3D%3D",
+   "replacement": "",
+   "desc": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 50V 1uF X7R 0805 10% HI CV"
+  }
+ },
+ "Mouser:667-EEH-ZA1H101P": {
+  "t": 1795061336.374216,
+  "r": {
+   "found": true,
+   "shop_pn": "667-EEH-ZA1H101P",
+   "mpn": "EEH-ZA1H101P",
+   "mfr": "Panasonic Industry",
+   "stock": 11372,
+   "lifecycle": "",
+   "lead": "259 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     2.1
+    ],
+    [
+     10,
+     1.44
+    ],
+    [
+     50,
+     1.23
+    ],
+    [
+     100,
+     1.08
+    ],
+    [
+     500,
+     0.91
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Panasonic-Industry/EEH-ZA1H101P?qs=7UCyOFMWVHbvfzidK7EbOA%3D%3D",
+   "replacement": "",
+   "desc": "Aluminum Organic Polymer Capacitors 100uF 50volt AEC-Q200"
+  }
+ },
+ "Mouser:81-GRT31CR61H106KE1L": {
+  "t": 1795061338.4573765,
+  "r": {
+   "found": true,
+   "shop_pn": "81-GRT31CR61H106KE1L",
+   "mpn": "GRT31CR61H106KE01L",
+   "mfr": "Murata Electronics",
+   "stock": 1467,
+   "lifecycle": "",
+   "lead": "365 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.85
+    ],
+    [
+     10,
+     0.518
+    ],
+    [
+     50,
+     0.383
+    ],
+    [
+     100,
+     0.341
+    ],
+    [
+     500,
+     0.297
+    ],
+    [
+     1000,
+     0.172
+    ],
+    [
+     2000,
+     0.171
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Murata-Electronics/GRT31CR61H106KE01L?qs=drgMNd%252BkGPOfk81gMUj0ow%3D%3D",
+   "replacement": "",
+   "desc": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 10 uF 50 VDC 10% 1206 X5R AEC-Q200"
+  }
+ },
+ "Mouser:576-SMBJ24A": {
+  "t": 1795061340.5155866,
+  "r": {
+   "found": true,
+   "shop_pn": "576-SMBJ24A",
+   "mpn": "SMBJ24A",
+   "mfr": "Littelfuse",
+   "stock": 134143,
+   "lifecycle": "",
+   "lead": "224 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.5
+    ],
+    [
+     10,
+     0.224
+    ],
+    [
+     100,
+     0.196
+    ],
+    [
+     500,
+     0.147
+    ],
+    [
+     1000,
+     0.139
+    ],
+    [
+     3000,
+     0.092
+    ],
+    [
+     9000,
+     0.079
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Littelfuse/SMBJ24A?qs=HR2RnyOI4E69o22M0SNNgg%3D%3D",
+   "replacement": "",
+   "desc": "ESD Protection Diodes / TVS Diodes 600W 24V 5% Uni-Directional"
+  }
+ },
+ "Mouser:621-B340A-F": {
+  "t": 1795061342.655951,
+  "r": {
+   "found": true,
+   "shop_pn": "621-B340A-F",
+   "mpn": "B340A-13-F",
+   "mfr": "Diodes Incorporated",
+   "stock": 2914,
+   "lifecycle": "",
+   "lead": "308 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.58
+    ],
+    [
+     10,
+     0.344
+    ],
+    [
+     100,
+     0.239
+    ],
+    [
+     500,
+     0.212
+    ],
+    [
+     5000,
+     0.111
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/datasheet/3/175/1/ds30891.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/Diodes-Incorporated/B340A-13-F?qs=aLaTXeBcTP9fj%2FYKVo6Q1A%3D%3D",
+   "replacement": "",
+   "desc": "Schottky Diodes & Rectifiers 40V 3A"
+  }
+ },
+ "Mouser:863-MBR140SFT1G": {
+  "t": 1795061344.6799674,
+  "r": {
+   "found": true,
+   "shop_pn": "863-MBR140SFT1G",
+   "mpn": "MBR140SFT1G",
+   "mfr": "onsemi",
+   "stock": 44504,
+   "lifecycle": "",
+   "lead": "217 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.6
+    ],
+    [
+     10,
+     0.269
+    ],
+    [
+     100,
+     0.236
+    ],
+    [
+     500,
+     0.178
+    ],
+    [
+     1000,
+     0.168
+    ],
+    [
+     3000,
+     0.128
+    ],
+    [
+     6000,
+     0.117
+    ],
+    [
+     9000,
+     0.111
+    ],
+    [
+     24000,
+     0.101
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/onsemi/MBR140SFT1G?qs=3JMERSakebrc0eIUjXPasA%3D%3D",
+   "replacement": "",
+   "desc": "Schottky Diodes & Rectifiers 1A 40V"
+  }
+ },
+ "Mouser:859-LTST-C171KGKT": {
+  "t": 1795061346.9551187,
+  "r": {
+   "found": true,
+   "shop_pn": "859-LTST-C171KGKT",
+   "mpn": "LTST-C171KGKT",
+   "mfr": "LITEON",
+   "stock": 134481,
+   "lifecycle": "",
+   "lead": "98 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.16
+    ],
+    [
+     10,
+     0.109
+    ],
+    [
+     100,
+     0.076
+    ],
+    [
+     500,
+     0.06
+    ],
+    [
+     1000,
+     0.055
+    ],
+    [
+     3000,
+     0.047
+    ],
+    [
+     6000,
+     0.044
+    ],
+    [
+     9000,
+     0.039
+    ],
+    [
+     24000,
+     0.038
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C171KGKT.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/LITEON/LTST-C171KGKT?qs=j1zysehuyChA38z%2F%252BFfUSw%3D%3D",
+   "replacement": "",
+   "desc": "Single Color LEDs Green Clear 571nm"
+  }
+ },
+ "Mouser:863-NUP2105LT1G": {
+  "t": 1795061348.9625971,
+  "r": {
+   "found": true,
+   "shop_pn": "863-NUP2105LT1G",
+   "mpn": "NUP2105LT1G",
+   "mfr": "onsemi",
+   "stock": 2223,
+   "lifecycle": "",
+   "lead": "364 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.44
+    ],
+    [
+     10,
+     0.193
+    ],
+    [
+     100,
+     0.169
+    ],
+    [
+     500,
+     0.126
+    ],
+    [
+     3000,
+     0.076
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/onsemi/NUP2105LT1G?qs=ZXBb0xZ9WeDHmiHN%252BYKtYA%3D%3D",
+   "replacement": "",
+   "desc": "ESD Protection Diodes / TVS Diodes 27V CAN BUS Protection"
+  }
+ },
+ "Mouser:621-BZT52C15-F": {
+  "t": 1795061351.0530145,
+  "r": {
+   "found": true,
+   "shop_pn": "621-BZT52C15-F",
+   "mpn": "BZT52C15-7-F",
+   "mfr": "Diodes Incorporated",
+   "stock": 2608,
+   "lifecycle": "",
+   "lead": "224 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.22
+    ],
+    [
+     10,
+     0.097
+    ],
+    [
+     100,
+     0.084
+    ],
+    [
+     500,
+     0.061
+    ],
+    [
+     1000,
+     0.053
+    ],
+    [
+     3000,
+     0.041
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Diodes-Incorporated/BZT52C15-7-F?qs=Zq5ylnUbLm6eEGp7%2FW8GPQ%3D%3D",
+   "replacement": "",
+   "desc": "Zener Diodes 500mW 15V Zener"
+  }
+ },
+ "Mouser:511-STPS1045B-TR": {
+  "t": 1795061353.2428055,
+  "r": {
+   "found": true,
+   "shop_pn": "511-STPS1045B-TR",
+   "mpn": "STPS1045B-TR",
+   "mfr": "STMicroelectronics",
+   "stock": 6455,
+   "lifecycle": "",
+   "lead": "105 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     1.12
+    ],
+    [
+     10,
+     0.517
+    ],
+    [
+     100,
+     0.458
+    ],
+    [
+     500,
+     0.353
+    ],
+    [
+     1000,
+     0.346
+    ],
+    [
+     2500,
+     0.263
+    ],
+    [
+     5000,
+     0.254
+    ],
+    [
+     10000,
+     0.248
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/STMicroelectronics/STPS1045B-TR?qs=1hqs2%252BlfS9dvO2y0RYGMgw%3D%3D",
+   "replacement": "",
+   "desc": "Schottky Diodes & Rectifiers 10 Amp 45 Volt"
+  }
+ },
+ "Mouser:576-SMCJ24A": {
+  "t": 1795061355.3008747,
+  "r": {
+   "found": true,
+   "shop_pn": "576-SMCJ24A",
+   "mpn": "SMCJ24A",
+   "mfr": "Littelfuse",
+   "stock": 43247,
+   "lifecycle": "",
+   "lead": "238 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.8
+    ],
+    [
+     10,
+     0.399
+    ],
+    [
+     100,
+     0.335
+    ],
+    [
+     500,
+     0.258
+    ],
+    [
+     3000,
+     0.178
+    ],
+    [
+     6000,
+     0.177
+    ],
+    [
+     9000,
+     0.173
+    ],
+    [
+     24000,
+     0.158
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Littelfuse/SMCJ24A?qs=HR2RnyOI4E6NUlefdeF8tg%3D%3D",
+   "replacement": "",
+   "desc": "ESD Protection Diodes / TVS Diodes 1.5kW 24V 5% Uni-Directional"
+  }
+ },
+ "Mouser:621-B360AM-13-F": {
+  "t": 1795061357.1381593,
+  "r": {
+   "found": true,
+   "shop_pn": "621-B360AM-13-F",
+   "mpn": "B360AM-13-F",
+   "mfr": "Diodes Incorporated",
+   "stock": 13040,
+   "lifecycle": "",
+   "lead": "224 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.89
+    ],
+    [
+     10,
+     0.404
+    ],
+    [
+     100,
+     0.356
+    ],
+    [
+     500,
+     0.297
+    ],
+    [
+     1000,
+     0.25
+    ],
+    [
+     2500,
+     0.224
+    ],
+    [
+     5000,
+     0.173
+    ],
+    [
+     10000,
+     0.162
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Diodes-Incorporated/B360AM-13-F?qs=26fMNUst%2FUDhkigF2%2FxYmw%3D%3D",
+   "replacement": "",
+   "desc": "Schottky Diodes & Rectifiers 3.0A SM Schottky 60Vrrm 0.70Vf 0.10Ir"
+  }
+ },
+ "Mouser:863-SZMMSZ5240BT1G": {
+  "t": 1795061359.5515277,
+  "r": {
+   "found": true,
+   "shop_pn": "863-SZMMSZ5240BT1G",
+   "mpn": "SZMMSZ5240BT1G",
+   "mfr": "onsemi",
+   "stock": 43406,
+   "lifecycle": "",
+   "lead": "364 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.34
+    ],
+    [
+     10,
+     0.152
+    ],
+    [
+     100,
+     0.132
+    ],
+    [
+     500,
+     0.098
+    ],
+    [
+     1000,
+     0.095
+    ],
+    [
+     3000,
+     0.072
+    ],
+    [
+     6000,
+     0.065
+    ],
+    [
+     24000,
+     0.057
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/onsemi/SZMMSZ5240BT1G?qs=TGocZbaWTKr%2FS4fBTCwHcg%3D%3D",
+   "replacement": "",
+   "desc": "Zener Diodes ZEN REG 0.5W 10V"
+  }
+ },
+ "Mouser:576-1812L050/60MR": {
+  "t": 1795061361.8026006,
+  "r": {
+   "found": true,
+   "shop_pn": "576-1812L050/60MR",
+   "mpn": "1812L050/60MR",
+   "mfr": "Littelfuse",
+   "stock": 21509,
+   "lifecycle": "",
+   "lead": "91 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     1.02
+    ],
+    [
+     10,
+     0.935
+    ],
+    [
+     50,
+     0.776
+    ],
+    [
+     100,
+     0.716
+    ],
+    [
+     250,
+     0.644
+    ],
+    [
+     500,
+     0.594
+    ],
+    [
+     1000,
+     0.468
+    ],
+    [
+     2000,
+     0.467
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Littelfuse/1812L050-60MR?qs=lM4gFlnEeEOTL6GzziLnSw%3D%3D",
+   "replacement": "",
+   "desc": "Resettable Fuses - PPTC 60V    500MA-HD  100A  SMD"
+  }
+ },
+ "Mouser:652-MF-NSMF020-2": {
+  "t": 1795061363.594833,
+  "r": {
+   "found": true,
+   "shop_pn": "652-MF-NSMF020-2",
+   "mpn": "MF-NSMF020-2",
+   "mfr": "Bourns",
+   "stock": 9725,
+   "lifecycle": "",
+   "lead": "203 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.37
+    ],
+    [
+     10,
+     0.334
+    ],
+    [
+     50,
+     0.278
+    ],
+    [
+     100,
+     0.256
+    ],
+    [
+     250,
+     0.23
+    ],
+    [
+     500,
+     0.212
+    ],
+    [
+     1000,
+     0.196
+    ],
+    [
+     3000,
+     0.166
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/datasheet/3/40/1/mf_nsmf.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/Bourns/MF-NSMF020-2?qs=akPjUZ2JQSPfBrKSDyos5g%3D%3D",
+   "replacement": "",
+   "desc": "Resettable Fuses - PPTC 24V    200MA-HD  10A   MAX"
+  }
+ },
+ "Mouser:534-3568": {
+  "t": 1795061365.7438507,
+  "r": {
+   "found": true,
+   "shop_pn": "534-3568",
+   "mpn": "3568",
+   "mfr": "Keystone Electronics",
+   "stock": 132266,
+   "lifecycle": "",
+   "lead": "122 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     1.15
+    ],
+    [
+     10,
+     0.895
+    ],
+    [
+     25,
+     0.807
+    ],
+    [
+     100,
+     0.722
+    ],
+    [
+     250,
+     0.718
+    ],
+    [
+     500,
+     0.656
+    ],
+    [
+     1000,
+     0.552
+    ],
+    [
+     2500,
+     0.513
+    ],
+    [
+     5000,
+     0.5
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/datasheet/3/201/1/3568.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/Keystone-Electronics/3568?qs=fP5bVVCrK%2Fd7nbA%2FPpwnKw%3D%3D",
+   "replacement": "",
+   "desc": "Fuse Holder .63 MINI FUSE HOLDER"
+  }
+ },
+ "Mouser:571-1-776261-1": {
+  "t": 1795061368.0233927,
+  "r": {
+   "found": true,
+   "shop_pn": "571-1-776261-1",
+   "mpn": "1-776261-1",
+   "mfr": "TE Connectivity / Raychem",
+   "stock": 155,
+   "lifecycle": "",
+   "lead": "91 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     12.57
+    ],
+    [
+     10,
+     11.98
+    ],
+    [
+     25,
+     9.97
+    ],
+    [
+     36,
+     9.81
+    ],
+    [
+     108,
+     9.08
+    ],
+    [
+     252,
+     7.87
+    ],
+    [
+     504,
+     7.07
+    ],
+    [
+     1008,
+     6.68
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/datasheet/3/80/49/ENG_CD_776261_B.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/TE-Connectivity-Raychem/1-776261-1?qs=tLAa1RwIH6dc9lGZyu%2FB6A%3D%3D",
+   "replacement": "",
+   "desc": "Automotive Connectors 14P AMPSEAL VERT ASSY"
+  }
+ },
+ "Mouser:710-61300211121": {
+  "t": 1795061369.9920678,
+  "r": {
+   "found": true,
+   "shop_pn": "710-61300211121",
+   "mpn": "61300211121",
+   "mfr": "Wurth Elektronik",
+   "stock": 327508,
+   "lifecycle": "",
+   "lead": "112 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.13
+    ],
+    [
+     10,
+     0.113
+    ],
+    [
+     25,
+     0.094
+    ],
+    [
+     50,
+     0.079
+    ],
+    [
+     100,
+     0.071
+    ],
+    [
+     1000,
+     0.065
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Wurth-Elektronik/61300211121?qs=t4813l51qx%252B1A5GYDQxPlw%3D%3D",
+   "replacement": "",
+   "desc": "Headers & Wire Housings WR-PHD 2.54mm 2Pin T HT Header"
+  }
+ },
+ "Mouser:710-74438357047": {
+  "t": 1795061372.0553536,
+  "r": {
+   "found": true,
+   "shop_pn": "710-74438357047",
+   "mpn": "74438357047",
+   "mfr": "Wurth Elektronik",
+   "stock": 11569,
+   "lifecycle": "",
+   "lead": "294 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     1.69
+    ],
+    [
+     10,
+     1.61
+    ],
+    [
+     50,
+     1.55
+    ],
+    [
+     100,
+     1.41
+    ],
+    [
+     700,
+     1.16
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Wurth-Elektronik/74438357047?qs=AQlKX63v8Rt8yoXjdOaJXg%3D%3D",
+   "replacement": "",
+   "desc": "Power Inductors - SMD WE-MAPI 4.7uH 3.9A DCR=44mOhms AEC-Q200"
+  }
+ },
+ "Mouser:726-IPD025N06NATMA1": {
+  "t": 1795061374.140586,
+  "r": {
+   "found": true,
+   "shop_pn": "726-IPD025N06NATMA1",
+   "mpn": "IPD025N06NATMA1",
+   "mfr": "Infineon Technologies",
+   "stock": 6160,
+   "lifecycle": "",
+   "lead": "119 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     3.3
+    ],
+    [
+     10,
+     1.72
+    ],
+    [
+     100,
+     1.44
+    ],
+    [
+     500,
+     1.23
+    ],
+    [
+     1000,
+     1.17
+    ],
+    [
+     2500,
+     1.15
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/datasheet/3/70/1/infineon_ipd025n06n_datasheet_en.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/Infineon-Technologies/IPD025N06NATMA1?qs=4MqXaUMeF55b%252Binfvn%2FsRw%3D%3D",
+   "replacement": "",
+   "desc": "MOSFETs N-Ch 60V 90A DPAK-2"
+  }
+ },
+ "Mouser:726-IPD50P04P4L11AT2": {
+  "t": 1795061376.2464128,
+  "r": {
+   "found": true,
+   "shop_pn": "726-IPD50P04P4L11AT2",
+   "mpn": "IPD50P04P4L11ATMA2",
+   "mfr": "Infineon Technologies",
+   "stock": 18145,
+   "lifecycle": "",
+   "lead": "84 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     1.81
+    ],
+    [
+     10,
+     0.862
+    ],
+    [
+     100,
+     0.769
+    ],
+    [
+     500,
+     0.606
+    ],
+    [
+     1000,
+     0.582
+    ],
+    [
+     2500,
+     0.497
+    ],
+    [
+     5000,
+     0.483
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/datasheet/3/70/1/infineon_ipd50p04p4l_11_datasheet_en.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/Infineon-Technologies/IPD50P04P4L11ATMA2?qs=GBLSl2AkirvowiraJj2rMw%3D%3D",
+   "replacement": "",
+   "desc": "MOSFETs MOSFET_(20V 40V)"
+  }
+ },
+ "Mouser:603-RC0805FR-071KL": {
+  "t": 1795061378.4517853,
+  "r": {
+   "found": true,
+   "shop_pn": "603-RC0805FR-071KL",
+   "mpn": "RC0805FR-071KL",
+   "mfr": "YAGEO",
+   "stock": 1883163,
+   "lifecycle": "",
+   "lead": "112 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.018
+    ],
+    [
+     100,
+     0.013
+    ],
+    [
+     1000,
+     0.01
+    ],
+    [
+     5000,
+     0.005
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/YAGEO/RC0805FR-071KL?qs=1ogmaHw32WJjeGY0DHXakQ%3D%3D",
+   "replacement": "",
+   "desc": "Thick Film Resistors - SMD General Purpose Chip Resistor 0805, 1kOhms, 1%, 1/8W"
+  }
+ },
+ "Mouser:603-RC0805FR-072K49L": {
+  "t": 1795061380.5663824,
+  "r": {
+   "found": true,
+   "shop_pn": "603-RC0805FR-072K49L",
+   "mpn": "RC0805FR-072K49L",
+   "mfr": "YAGEO",
+   "stock": 173031,
+   "lifecycle": "",
+   "lead": "112 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.018
+    ],
+    [
+     100,
+     0.013
+    ],
+    [
+     1000,
+     0.01
+    ],
+    [
+     5000,
+     0.007
+    ],
+    [
+     10000,
+     0.006
+    ],
+    [
+     25000,
+     0.005
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/YAGEO/RC0805FR-072K49L?qs=QrWOOBGzeCbaR%2FeulLJohg%3D%3D",
+   "replacement": "",
+   "desc": "Thick Film Resistors - SMD General Purpose Chip Resistor 0805, 2.49kOhms, 1%, 1/8W"
+  }
+ },
+ "Mouser:603-RC0805FR-0710KL": {
+  "t": 1795061382.5627859,
+  "r": {
+   "found": true,
+   "shop_pn": "603-RC0805FR-0710KL",
+   "mpn": "RC0805FR-0710KL",
+   "mfr": "YAGEO",
+   "stock": 4342955,
+   "lifecycle": "",
+   "lead": "112 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.018
+    ],
+    [
+     100,
+     0.012
+    ],
+    [
+     1000,
+     0.01
+    ],
+    [
+     5000,
+     0.007
+    ],
+    [
+     10000,
+     0.006
+    ],
+    [
+     25000,
+     0.005
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/YAGEO/RC0805FR-0710KL?qs=7bY8808IzHq6vrU3BeiiYw%3D%3D",
+   "replacement": "",
+   "desc": "Thick Film Resistors - SMD General Purpose Chip Resistor 0805, 10kOhms, 1%, 1/8W"
+  }
+ },
+ "Mouser:603-RC0805FR-0718KL": {
+  "t": 1795061384.8932004,
+  "r": {
+   "found": true,
+   "shop_pn": "603-RC0805FR-0718KL",
+   "mpn": "RC0805FR-0718KL",
+   "mfr": "YAGEO",
+   "stock": 54358,
+   "lifecycle": "",
+   "lead": "112 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.018
+    ],
+    [
+     100,
+     0.013
+    ],
+    [
+     1000,
+     0.01
+    ],
+    [
+     5000,
+     0.006
+    ],
+    [
+     25000,
+     0.005
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/YAGEO/RC0805FR-0718KL?qs=fRxXYNj8ftHMGSZn8b1esA%3D%3D",
+   "replacement": "",
+   "desc": "Thick Film Resistors - SMD General Purpose Chip Resistor 0805, 18kOhms, 1%, 1/8W"
+  }
+ },
+ "Mouser:603-RC0805FR-07120RL": {
+  "t": 1795061386.7839258,
+  "r": {
+   "found": true,
+   "shop_pn": "603-RC0805FR-07120RL",
+   "mpn": "RC0805FR-07120RL",
+   "mfr": "YAGEO",
+   "stock": 541435,
+   "lifecycle": "",
+   "lead": "112 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.018
+    ],
+    [
+     100,
+     0.013
+    ],
+    [
+     1000,
+     0.01
+    ],
+    [
+     5000,
+     0.007
+    ],
+    [
+     10000,
+     0.006
+    ],
+    [
+     25000,
+     0.005
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/YAGEO/RC0805FR-07120RL?qs=8Y8p%252BasKcI6vIO3xOajS2Q%3D%3D",
+   "replacement": "",
+   "desc": "Thick Film Resistors - SMD General Purpose Chip Resistor 0805, 120Ohms, 1%, 1/8W"
+  }
+ },
+ "Mouser:603-RC0805FR-07680RL": {
+  "t": 1795061389.093864,
+  "r": {
+   "found": true,
+   "shop_pn": "603-RC0805FR-07680RL",
+   "mpn": "RC0805FR-07680RL",
+   "mfr": "YAGEO",
+   "stock": 149188,
+   "lifecycle": "",
+   "lead": "112 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.021
+    ],
+    [
+     100,
+     0.013
+    ],
+    [
+     1000,
+     0.01
+    ],
+    [
+     5000,
+     0.007
+    ],
+    [
+     10000,
+     0.006
+    ],
+    [
+     25000,
+     0.005
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/YAGEO/RC0805FR-07680RL?qs=g6xwsc4j%252B%2FokQfkwsK2vhQ%3D%3D",
+   "replacement": "",
+   "desc": "Thick Film Resistors - SMD General Purpose Chip Resistor 0805, 680Ohms, 1%, 1/8W"
+  }
+ },
+ "Mouser:603-RC0805FR-074K7L": {
+  "t": 1795061390.932556,
+  "r": {
+   "found": true,
+   "shop_pn": "603-RC0805FR-074K7L",
+   "mpn": "RC0805FR-074K7L",
+   "mfr": "YAGEO",
+   "stock": 691159,
+   "lifecycle": "",
+   "lead": "112 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.018
+    ],
+    [
+     100,
+     0.013
+    ],
+    [
+     1000,
+     0.01
+    ],
+    [
+     5000,
+     0.007
+    ],
+    [
+     10000,
+     0.006
+    ],
+    [
+     25000,
+     0.005
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/YAGEO/RC0805FR-074K7L?qs=VLOqbHBAO5cYXbrd7RTmuQ%3D%3D",
+   "replacement": "",
+   "desc": "Thick Film Resistors - SMD General Purpose Chip Resistor 0805, 4.7kOhms, 1%, 1/8W"
+  }
+ },
+ "Mouser:603-RC0805FR-0710RL": {
+  "t": 1795061392.9135485,
+  "r": {
+   "found": true,
+   "shop_pn": "603-RC0805FR-0710RL",
+   "mpn": "RC0805FR-0710RL",
+   "mfr": "YAGEO",
+   "stock": 432531,
+   "lifecycle": "",
+   "lead": "112 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.038
+    ],
+    [
+     100,
+     0.024
+    ],
+    [
+     1000,
+     0.021
+    ],
+    [
+     5000,
+     0.015
+    ],
+    [
+     10000,
+     0.013
+    ],
+    [
+     25000,
+     0.011
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/YAGEO/RC0805FR-0710RL?qs=8Y8p%252BasKcI5T5bn0nqNRsw%3D%3D",
+   "replacement": "",
+   "desc": "Thick Film Resistors - SMD General Purpose Chip Resistor 0805, 10Ohms, 1%, 1/8W"
+  }
+ },
+ "Mouser:603-RC0805FR-07100KL": {
+  "t": 1795061395.6066735,
+  "r": {
+   "found": true,
+   "shop_pn": "603-RC0805FR-07100KL",
+   "mpn": "RC0805FR-07100KL",
+   "mfr": "YAGEO",
+   "stock": 1440868,
+   "lifecycle": "",
+   "lead": "112 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.018
+    ],
+    [
+     100,
+     0.013
+    ],
+    [
+     1000,
+     0.01
+    ],
+    [
+     5000,
+     0.007
+    ],
+    [
+     10000,
+     0.006
+    ],
+    [
+     25000,
+     0.005
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/YAGEO/RC0805FR-07100KL?qs=8Y8p%252BasKcI7rEWn6FcVdAA%3D%3D",
+   "replacement": "",
+   "desc": "Thick Film Resistors - SMD General Purpose Chip Resistor 0805, 100kOhms, 1%, 1/8W"
+  }
+ },
+ "Mouser:603-RC0805FR-0715KL": {
+  "t": 1795061397.4411166,
+  "r": {
+   "found": true,
+   "shop_pn": "603-RC0805FR-0715KL",
+   "mpn": "RC0805FR-0715KL",
+   "mfr": "YAGEO",
+   "stock": 343485,
+   "lifecycle": "",
+   "lead": "112 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.018
+    ],
+    [
+     100,
+     0.013
+    ],
+    [
+     1000,
+     0.01
+    ],
+    [
+     5000,
+     0.007
+    ],
+    [
+     10000,
+     0.006
+    ],
+    [
+     25000,
+     0.005
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/YAGEO/RC0805FR-0715KL?qs=8Y8p%252BasKcI4opTh4HnCDuA%3D%3D",
+   "replacement": "",
+   "desc": "Thick Film Resistors - SMD General Purpose Chip Resistor 0805, 15kOhms, 1%, 1/8W"
+  }
+ },
+ "Mouser:71-WSLP25125L000FEA": {
+  "t": 1795061399.272722,
+  "r": {
+   "found": true,
+   "shop_pn": "71-WSLP25125L000FEA",
+   "mpn": "WSLP25125L000FEA",
+   "mfr": "Vishay / Dale",
+   "stock": 43778,
+   "lifecycle": "",
+   "lead": "350 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     1.52
+    ],
+    [
+     10,
+     1.04
+    ],
+    [
+     25,
+     0.808
+    ],
+    [
+     100,
+     0.712
+    ],
+    [
+     250,
+     0.625
+    ],
+    [
+     500,
+     0.596
+    ],
+    [
+     1000,
+     0.513
+    ],
+    [
+     2000,
+     0.513
+    ],
+    [
+     4000,
+     0.393
+    ],
+    [
+     8000,
+     0.382
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Vishay-Dale/WSLP25125L000FEA?qs=2spUtbtSOvg97Y46VeGhKA%3D%3D",
+   "replacement": "",
+   "desc": "Current Sense Resistors - SMD 3watts .005ohms 1%"
+  }
+ },
+ "Mouser:595-TCAN1042VDRQ1": {
+  "t": 1795061401.681111,
+  "r": {
+   "found": true,
+   "shop_pn": "595-TCAN1042VDRQ1",
+   "mpn": "TCAN1042VDRQ1",
+   "mfr": "Texas Instruments",
+   "stock": 1157,
+   "lifecycle": "",
+   "lead": "182 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     2.23
+    ],
+    [
+     10,
+     1.66
+    ],
+    [
+     25,
+     1.51
+    ],
+    [
+     100,
+     1.35
+    ],
+    [
+     250,
+     1.28
+    ],
+    [
+     500,
+     1.24
+    ],
+    [
+     1000,
+     1.21
+    ],
+    [
+     2500,
+     1.18
+    ],
+    [
+     5000,
+     1.15
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Texas-Instruments/TCAN1042VDRQ1?qs=yDQnu9hAfI8tOcvXruCEuA%3D%3D",
+   "replacement": "",
+   "desc": "CAN Interface IC Automotive fault-pro tected CAN transcei A 595-TCAN1042VDQ1"
+  }
+ },
+ "Mouser:713-113991114": {
+  "t": 1795061403.4573116,
+  "r": {
+   "found": true,
+   "shop_pn": "713-113991114",
+   "mpn": "113991114",
+   "mfr": "Seeed Studio",
+   "stock": 1986,
+   "lifecycle": "",
+   "lead": "98 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     7.49
+    ]
+   ],
+   "datasheet": "https://www.mouser.com/datasheet/3/1361/1/esp32_s3_datasheet.pdf",
+   "url": "https://www.mouser.com/en/ProductDetail/Seeed-Studio/113991114?qs=3Rah4i%252BhyCEHk7Z4Wa73Xg%3D%3D",
+   "replacement": "",
+   "desc": "Multiprotocol Modules XIAO ESP32S3 - 2.4GHz WiFi, BLE 5.0, Dual-Core, Battery Charge,Smart Homes, IoT, Wearable Devices, Robotics"
+  }
+ },
+ "Mouser:595-INA240A1DR": {
+  "t": 1795061405.6822913,
+  "r": {
+   "found": true,
+   "shop_pn": "595-INA240A1DR",
+   "mpn": "INA240A1DR",
+   "mfr": "Texas Instruments",
+   "stock": 62,
+   "lifecycle": "",
+   "lead": "182 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     4.25
+    ],
+    [
+     10,
+     3.2
+    ],
+    [
+     25,
+     2.94
+    ],
+    [
+     100,
+     2.65
+    ],
+    [
+     250,
+     2.52
+    ],
+    [
+     500,
+     2.5
+    ],
+    [
+     1000,
+     2.35
+    ],
+    [
+     2500,
+     2.3
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Texas-Instruments/INA240A1DR?qs=AQlKX63v8Rv7XB07RTzuHA%3D%3D",
+   "replacement": "595-INA240A1D",
+   "desc": "Current Sense Amplifiers -4 to 80V bidirecti onal ultra-precise A A 595-INA240A1D"
+  }
+ },
+ "Mouser:576-0297015.WXNV": {
+  "t": 1795061407.723317,
+  "r": {
+   "found": true,
+   "shop_pn": "576-0297015.WXNV",
+   "mpn": "0297015.WXNV",
+   "mfr": "Littelfuse",
+   "stock": 32982,
+   "lifecycle": "",
+   "lead": "84 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.33
+    ],
+    [
+     10,
+     0.3
+    ],
+    [
+     50,
+     0.25
+    ],
+    [
+     100,
+     0.23
+    ],
+    [
+     250,
+     0.207
+    ],
+    [
+     500,
+     0.191
+    ],
+    [
+     1000,
+     0.19
+    ],
+    [
+     3000,
+     0.154
+    ],
+    [
+     6000,
+     0.142
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Littelfuse/0297015.WXNV?qs=ar9f0rk5DXBnu3UWIatUjA%3D%3D",
+   "replacement": "",
+   "desc": "Automotive Fuses 32V 15A Mini"
+  }
+ },
+ "Mouser:710-60900213421": {
+  "t": 1795061409.8020637,
+  "r": {
+   "found": true,
+   "shop_pn": "710-60900213421",
+   "mpn": "60900213421",
+   "mfr": "Wurth Elektronik",
+   "stock": 265914,
+   "lifecycle": "",
+   "lead": "98 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.31
+    ],
+    [
+     50,
+     0.286
+    ],
+    [
+     100,
+     0.263
+    ],
+    [
+     500,
+     0.239
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Wurth-Elektronik/60900213421?qs=W%252B2sBeLta1bsO5t19%2FBN7Q%3D%3D",
+   "replacement": "",
+   "desc": "Headers & Wire Housings WR-PHD 2.54mm Jumper with Test Point"
+  }
+ },
+ "Mouser:AP63205WU-7": {
+  "t": 1795061411.774139,
+  "r": {
+   "found": true,
+   "shop_pn": "621-AP63205WU-7",
+   "mpn": "AP63205WU-7",
+   "mfr": "Diodes Incorporated",
+   "stock": 0,
+   "lifecycle": "",
+   "lead": "224 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.91
+    ],
+    [
+     10,
+     0.648
+    ],
+    [
+     25,
+     0.543
+    ],
+    [
+     100,
+     0.511
+    ],
+    [
+     500,
+     0.501
+    ],
+    [
+     3000,
+     0.41
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Diodes-Incorporated/AP63205WU-7?qs=u16ybLDytRZtkj8PzdWCOw%3D%3D",
+   "replacement": "",
+   "desc": "Switching Voltage Regulators DCDC Conv HV Buck TSOT26 T&R 3K"
+  }
+ },
+ "Mouser:UCC27517ADBVR": {
+  "t": 1795061414.378617,
+  "r": {
+   "found": true,
+   "shop_pn": "595-UCC27517ADBVR",
+   "mpn": "UCC27517ADBVR",
+   "mfr": "Texas Instruments",
+   "stock": 0,
+   "lifecycle": "",
+   "lead": "182 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     1.0
+    ],
+    [
+     10,
+     0.727
+    ],
+    [
+     25,
+     0.647
+    ],
+    [
+     100,
+     0.61
+    ],
+    [
+     250,
+     0.582
+    ],
+    [
+     500,
+     0.558
+    ],
+    [
+     1000,
+     0.544
+    ],
+    [
+     3000,
+     0.514
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Texas-Instruments/UCC27517ADBVR?qs=e5T%2FzGlhGOZhJZidb%252B7EgQ%3D%3D",
+   "replacement": "595-UCC27517ADBVT",
+   "desc": "Gate Drivers 4A/4A SGL CH Hi-Spd Low-side Gate Dvr A A 595-UCC27517ADBVT"
+  }
+ },
+ "DigiKey:AP63205WU-7": {
+  "t": 1795061430.558672,
+  "r": {
+   "found": true,
+   "shop_pn": "AP63205WU-7DICT-ND",
+   "mpn": "AP63205WU-7",
+   "mfr": "Diodes Incorporated",
+   "stock": 3426,
+   "lifecycle": "Active",
+   "lead": "32 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.99
+    ],
+    [
+     10,
+     0.702
+    ],
+    [
+     25,
+     0.6316
+    ],
+    [
+     50,
+     0.5888
+    ],
+    [
+     100,
+     0.5536
+    ]
+   ],
+   "datasheet": "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf",
+   "url": "https://www.digikey.com/en/products/detail/diodes-incorporated/AP63205WU-7/9858424",
+   "replacement": "",
+   "desc": "IC REG BUCK 5V 2A TSOT23-6"
+  }
+ },
+ "DigiKey:UCC27517ADBVR": {
+  "t": 1795061452.1379406,
+  "r": {
+   "found": true,
+   "shop_pn": "296-41037-1-ND",
+   "mpn": "UCC27517ADBVR",
+   "mfr": "Texas Instruments",
+   "stock": 8427,
+   "lifecycle": "Active",
+   "lead": "26 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     1.06
+    ],
+    [
+     10,
+     0.766
+    ],
+    [
+     25,
+     0.6912
+    ],
+    [
+     100,
+     0.6093
+    ],
+    [
+     250,
+     0.57024
+    ],
+    [
+     500,
+     0.54672
+    ],
+    [
+     1000,
+     0.53244
+    ]
+   ],
+   "datasheet": "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fucc27517a",
+   "url": "https://www.digikey.com/en/products/detail/texas-instruments/UCC27517ADBVR/4342295",
+   "replacement": "",
+   "desc": "IC GATE DRVR LOW-SIDE SOT23-5"
+  }
+ },
+ "DigiKey:0297015.WXNV": {
+  "t": 1795061488.8587215,
+  "r": {
+   "found": true,
+   "shop_pn": "F992-ND",
+   "mpn": "0297015.WXNV",
+   "mfr": "Littelfuse Inc.",
+   "stock": 31226,
+   "lifecycle": "Active",
+   "lead": "12 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.39
+    ],
+    [
+     5,
+     0.326
+    ],
+    [
+     10,
+     0.301
+    ],
+    [
+     50,
+     0.2494
+    ],
+    [
+     100,
+     0.2301
+    ],
+    [
+     250,
+     0.20688
+    ],
+    [
+     500,
+     0.19082
+    ],
+    [
+     3000,
+     0.15467
+    ],
+    [
+     6000,
+     0.14248
+    ]
+   ],
+   "datasheet": "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1",
+   "url": "https://www.digikey.com/en/products/detail/littelfuse-inc/0297015-WXNV/146594",
+   "replacement": "",
+   "desc": "FUSE AUTO 15A 32VDC BLADE MINI"
+  }
+ },
+ "DigiKey:1812L050/60MR": {
+  "t": 1795061489.8789072,
+  "r": {
+   "found": true,
+   "shop_pn": "F8132CT-ND",
+   "mpn": "1812L050/60MR",
+   "mfr": "Littelfuse Inc.",
+   "stock": 25776,
+   "lifecycle": "Active",
+   "lead": "13 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     1.22
+    ],
+    [
+     5,
+     1.014
+    ],
+    [
+     10,
+     0.935
+    ],
+    [
+     50,
+     0.7756
+    ],
+    [
+     100,
+     0.7157
+    ],
+    [
+     250,
+     0.64324
+    ],
+    [
+     500,
+     0.59318
+    ]
+   ],
+   "datasheet": "https://www.littelfuse.com/assetdocs/resettable-ptcs-1812l-datasheet?assetguid=CA5C80CB-504E-4A8A-8E74-0107520A1717",
+   "url": "https://www.digikey.com/en/products/detail/littelfuse-inc/1812L050-60MR/6234813",
+   "replacement": "",
+   "desc": "PTC RESET FUSE 60V 500MA 1812"
+  }
+ },
+ "DigiKey:60900213421": {
+  "t": 1795061490.7666857,
+  "r": {
+   "found": true,
+   "shop_pn": "732-2678-ND",
+   "mpn": "60900213421",
+   "mfr": "W\u00fcrth Elektronik",
+   "stock": 109230,
+   "lifecycle": "Active",
+   "lead": "14 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.3
+    ],
+    [
+     10,
+     0.295
+    ],
+    [
+     50,
+     0.2718
+    ],
+    [
+     100,
+     0.2499
+    ],
+    [
+     500,
+     0.22706
+    ]
+   ],
+   "datasheet": "https://www.we-online.com/catalog/datasheet/60900213421.pdf",
+   "url": "https://www.digikey.com/en/products/detail/w\u00fcrth-elektronik/60900213421/2508447",
+   "replacement": "",
+   "desc": "JUMPER W/TEST PNT 1X2PINS 2.54MM"
+  }
+ },
+ "DigiKey:61300211121": {
+  "t": 1795061492.0779207,
+  "r": {
+   "found": true,
+   "shop_pn": "732-5315-ND",
+   "mpn": "61300211121",
+   "mfr": "W\u00fcrth Elektronik",
+   "stock": 381498,
+   "lifecycle": "Active",
+   "lead": "16 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.13
+    ],
+    [
+     10,
+     0.107
+    ],
+    [
+     25,
+     0.0892
+    ],
+    [
+     50,
+     0.075
+    ],
+    [
+     100,
+     0.0696
+    ]
+   ],
+   "datasheet": "https://www.we-online.com/components/products/datasheet/61300211121.pdf",
+   "url": "https://www.digikey.com/en/products/detail/w\u00fcrth-elektronik/61300211121/4846823",
+   "replacement": "",
+   "desc": "CONN HEADER VERT 2POS 2.54MM"
+  }
+ },
+ "DigiKey:74438357047": {
+  "t": 1795061493.0281742,
+  "r": {
+   "found": true,
+   "shop_pn": "732-11202-1-ND",
+   "mpn": "74438357047",
+   "mfr": "W\u00fcrth Elektronik",
+   "stock": 10825,
+   "lifecycle": "Active",
+   "lead": "42 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     1.69
+    ],
+    [
+     10,
+     1.607
+    ],
+    [
+     50,
+     1.548
+    ],
+    [
+     100,
+     1.407
+    ]
+   ],
+   "datasheet": "https://www.we-online.com/components/products/datasheet/74438357047.pdf",
+   "url": "https://www.digikey.com/en/products/detail/w\u00fcrth-elektronik/74438357047/6833540",
+   "replacement": "",
+   "desc": "FIXED IND 4.7UH 5.1A 44 MOHM SMD"
+  }
+ },
+ "DigiKey:B360AM-13-F": {
+  "t": 1795061494.017573,
+  "r": {
+   "found": true,
+   "shop_pn": "B360AM-13-FDICT-ND",
+   "mpn": "B360AM-13-F",
+   "mfr": "Diodes Incorporated",
+   "stock": 40057,
+   "lifecycle": "Active",
+   "lead": "32 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.93
+    ],
+    [
+     10,
+     0.576
+    ],
+    [
+     25,
+     0.4804
+    ],
+    [
+     50,
+     0.4214
+    ],
+    [
+     100,
+     0.3713
+    ]
+   ],
+   "datasheet": "https://www.diodes.com/assets/Datasheets/B360AM.pdf",
+   "url": "https://www.digikey.com/en/products/detail/diodes-incorporated/B360AM-13-F/5225291",
+   "replacement": "",
+   "desc": "DIODE SCHOTTKY 60V 3A SMA"
+  }
+ },
+ "DigiKey:BZT52C15-7-F": {
+  "t": 1795061495.0107837,
+  "r": {
+   "found": true,
+   "shop_pn": "BZT52C15-FDICT-ND",
+   "mpn": "BZT52C15-7-F",
+   "mfr": "Diodes Incorporated",
+   "stock": 452273,
+   "lifecycle": "Active",
+   "lead": "32 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.23
+    ],
+    [
+     10,
+     0.141
+    ],
+    [
+     25,
+     0.1164
+    ],
+    [
+     50,
+     0.1008
+    ],
+    [
+     100,
+     0.0873
+    ]
+   ],
+   "datasheet": "https://www.diodes.com/assets/Datasheets/ds18004.pdf",
+   "url": "https://www.digikey.com/en/products/detail/diodes-incorporated/BZT52C15-7-F/755469",
+   "replacement": "",
+   "desc": "DIODE ZENER 15V 500MW SOD123"
+  }
+ },
+ "DigiKey:C3225X7R1H106K250AC": {
+  "t": 1795061495.9708312,
+  "r": {
+   "found": true,
+   "shop_pn": "445-C3225X7R1H106K250ACCT-ND",
+   "mpn": "C3225X7R1H106K250AC",
+   "mfr": "TDK",
+   "stock": 0,
+   "lifecycle": "Active",
+   "lead": "32 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     1.02
+    ],
+    [
+     10,
+     0.647
+    ],
+    [
+     50,
+     0.5016
+    ],
+    [
+     100,
+     0.4569
+    ],
+    [
+     500,
+     0.38122
+    ]
+   ],
+   "datasheet": "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf",
+   "url": "https://www.digikey.com/en/products/detail/tdk/C3225X7R1H106K250AC/10413509",
+   "replacement": "",
+   "desc": "COMMERCIAL GRADE GENERAL PURPOSE"
+  }
+ },
+ "DigiKey:CL21B104KBCNNNC": {
+  "t": 1795061496.940395,
+  "r": {
+   "found": true,
+   "shop_pn": "1276-1003-1-ND",
+   "mpn": "CL21B104KBCNNNC",
+   "mfr": "Samsung Electro-Mechanics",
+   "stock": 3740570,
+   "lifecycle": "Active",
+   "lead": "61 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.045
+    ],
+    [
+     50,
+     0.0308
+    ],
+    [
+     100,
+     0.0263
+    ],
+    [
+     500,
+     0.01904
+    ]
+   ],
+   "datasheet": "//mm.digikey.com/Volume0/opasdata/d220001/medias/docus/609/CL21B104KBCNNN_Spec.pdf",
+   "url": "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661",
+   "replacement": "",
+   "desc": "CAP CER 0.1UF 50V X7R 0805"
+  }
+ },
+ "DigiKey:CL31A226MOHNNNE": {
+  "t": 1795061497.8596318,
+  "r": {
+   "found": true,
+   "shop_pn": "1276-3050-1-ND",
+   "mpn": "CL31A226MOHNNNE",
+   "mfr": "Samsung Electro-Mechanics",
+   "stock": 64013,
+   "lifecycle": "Active",
+   "lead": "61 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.48
+    ],
+    [
+     10,
+     0.29
+    ],
+    [
+     50,
+     0.216
+    ],
+    [
+     100,
+     0.1933
+    ],
+    [
+     500,
+     0.1549
+    ]
+   ],
+   "datasheet": "https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC_2512.pdf",
+   "url": "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL31A226MOHNNNE/3888708",
+   "replacement": "",
+   "desc": "CAP CER 22UF 16V X5R 1206"
+  }
+ },
+ "DigiKey:EEH-ZA1H101P": {
+  "t": 1795061498.7920375,
+  "r": {
+   "found": true,
+   "shop_pn": "P15442CT-ND",
+   "mpn": "EEH-ZA1H101P",
+   "mfr": "Panasonic Industry",
+   "stock": 0,
+   "lifecycle": "Active",
+   "lead": "37 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     2.05
+    ],
+    [
+     10,
+     1.34
+    ],
+    [
+     50,
+     1.0442
+    ],
+    [
+     100,
+     0.9508
+    ]
+   ],
+   "datasheet": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ABA0000C1221.pdf",
+   "url": "https://www.digikey.com/en/products/detail/panasonic-industry/EEH-ZA1H101P/3088128",
+   "replacement": "",
+   "desc": "CAP ALUMHYB 100UF 20% 50V SMD"
+  }
+ },
+ "DigiKey:GRT31CR61H106KE01L": {
+  "t": 1795061499.7338183,
+  "r": {
+   "found": true,
+   "shop_pn": "490-12456-1-ND",
+   "mpn": "GRT31CR61H106KE01L",
+   "mfr": "Murata Electronics",
+   "stock": 0,
+   "lifecycle": "Active",
+   "lead": "21 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.49
+    ],
+    [
+     10,
+     0.296
+    ],
+    [
+     50,
+     0.22
+    ],
+    [
+     100,
+     0.1969
+    ],
+    [
+     500,
+     0.15768
+    ]
+   ],
+   "datasheet": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT31CR61H106KE01-01A-EN_PDF_CERAMICCAPACITORSMD",
+   "url": "https://www.digikey.com/en/products/detail/murata-electronics/GRT31CR61H106KE01L/5416878",
+   "replacement": "",
+   "desc": "CAP CER 10UF 50V X5R 1206"
+  }
+ },
+ "DigiKey:INA240A1DR": {
+  "t": 1795061500.7613754,
+  "r": {
+   "found": true,
+   "shop_pn": "296-51172-1-ND",
+   "mpn": "INA240A1DR",
+   "mfr": "Texas Instruments",
+   "stock": 0,
+   "lifecycle": "Active",
+   "lead": "26 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     4.21
+    ],
+    [
+     10,
+     3.187
+    ],
+    [
+     25,
+     2.9308
+    ],
+    [
+     100,
+     2.649
+    ],
+    [
+     250,
+     2.5146
+    ],
+    [
+     500,
+     2.5046
+    ]
+   ],
+   "datasheet": "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fina240",
+   "url": "https://www.digikey.com/en/products/detail/texas-instruments/INA240A1DR/8538109",
+   "replacement": "",
+   "desc": "IC OP AMP 1CH 8-SOIC"
+  }
+ },
+ "DigiKey:MBR140SFT1G": {
+  "t": 1795061501.7623963,
+  "r": {
+   "found": true,
+   "shop_pn": "MBR140SFT1GOSCT-ND",
+   "mpn": "MBR140SFT1G",
+   "mfr": "onsemi",
+   "stock": 21987,
+   "lifecycle": "Active",
+   "lead": "31 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.6
+    ],
+    [
+     10,
+     0.37
+    ],
+    [
+     50,
+     0.2686
+    ],
+    [
+     100,
+     0.2356
+    ],
+    [
+     500,
+     0.17746
+    ]
+   ],
+   "datasheet": "https://www.onsemi.com/pdf/datasheet/mbr140sft1-d.pdf",
+   "url": "https://www.digikey.com/en/products/detail/onsemi/MBR140SFT1G/918583",
+   "replacement": "",
+   "desc": "DIODE SCHOTTKY 40V 1A SOD123FL"
+  }
+ },
+ "DigiKey:NUP2105LT1G": {
+  "t": 1795061503.912464,
+  "r": {
+   "found": true,
+   "shop_pn": "NUP2105LT1GOSCT-ND",
+   "mpn": "NUP2105LT1G",
+   "mfr": "onsemi",
+   "stock": 0,
+   "lifecycle": "Active",
+   "lead": "57 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.44
+    ],
+    [
+     10,
+     0.268
+    ],
+    [
+     50,
+     0.1928
+    ],
+    [
+     100,
+     0.1685
+    ],
+    [
+     500,
+     0.12552
+    ]
+   ],
+   "datasheet": "https://www.onsemi.com/pdf/datasheet/nup2105l-d.pdf",
+   "url": "https://www.digikey.com/en/products/detail/onsemi/NUP2105LT1G/1749081",
+   "replacement": "",
+   "desc": "TVS DIODE 24VWM 44VC SOT23-3"
+  }
+ },
+ "DigiKey:SMBJ24A": {
+  "t": 1795061507.0785885,
+  "r": {
+   "found": true,
+   "shop_pn": "SMBJ24ALFCT-ND",
+   "mpn": "SMBJ24A",
+   "mfr": "Littelfuse Inc.",
+   "stock": 284589,
+   "lifecycle": "Active",
+   "lead": "32 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.5
+    ],
+    [
+     10,
+     0.31
+    ],
+    [
+     50,
+     0.2238
+    ],
+    [
+     100,
+     0.1959
+    ],
+    [
+     500,
+     0.14666
+    ]
+   ],
+   "datasheet": "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=09A6AE9A-73CB-4AC4-ACAC-E6DAB92AB953&filename=Littelfuse-TVS-Diode-SMBJ-Datasheet",
+   "url": "https://www.digikey.com/en/products/detail/littelfuse-inc/SMBJ24A/285994",
+   "replacement": "",
+   "desc": "TVS DIODE 24VWM 38.9VC DO214AA"
+  }
+ },
+ "DigiKey:SMCJ24A": {
+  "t": 1795061510.2119324,
+  "r": {
+   "found": true,
+   "shop_pn": "SMCJ24ALFCT-ND",
+   "mpn": "SMCJ24A",
+   "mfr": "Littelfuse Inc.",
+   "stock": 24890,
+   "lifecycle": "Active",
+   "lead": "34 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.94
+    ],
+    [
+     10,
+     0.582
+    ],
+    [
+     50,
+     0.4274
+    ],
+    [
+     100,
+     0.3772
+    ],
+    [
+     500,
+     0.289
+    ]
+   ],
+   "datasheet": "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=37388813-0D6D-4329-969B-1AA8B7614AC1&filename=Littelfuse-TVS-Diode-SMCJ-Datasheet",
+   "url": "https://www.digikey.com/en/products/detail/littelfuse-inc/SMCJ24A/762394",
+   "replacement": "",
+   "desc": "TVS DIODE 24VWM 38.9VC DO214AB"
+  }
+ },
+ "DigiKey:STPS1045B-TR": {
+  "t": 1795061511.1802664,
+  "r": {
+   "found": true,
+   "shop_pn": "497-6572-1-ND",
+   "mpn": "STPS1045B-TR",
+   "mfr": "STMicroelectronics",
+   "stock": 3697,
+   "lifecycle": "Active",
+   "lead": "15 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     1.12
+    ],
+    [
+     10,
+     0.7
+    ],
+    [
+     50,
+     0.5166
+    ],
+    [
+     100,
+     0.4573
+    ],
+    [
+     500,
+     0.35294
+    ]
+   ],
+   "datasheet": "https://www.st.com/content/ccc/resource/technical/document/datasheet/3a/48/f3/37/fb/4a/43/df/CD00001539.pdf/files/CD00001539.pdf/jcr:content/translations/en.CD00001539.pdf",
+   "url": "https://www.digikey.com/en/products/detail/stmicroelectronics/STPS1045B-TR/1039591",
+   "replacement": "",
+   "desc": "DIODE SCHOTTKY 45V 10A DPAK"
+  }
+ },
+ "DigiKey:SZMMSZ5240BT1G": {
+  "t": 1795061512.0581052,
+  "r": {
+   "found": true,
+   "shop_pn": "SZMMSZ5240BT1GOSCT-ND",
+   "mpn": "SZMMSZ5240BT1G",
+   "mfr": "onsemi",
+   "stock": 20858,
+   "lifecycle": "Active",
+   "lead": "53 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.34
+    ],
+    [
+     10,
+     0.211
+    ],
+    [
+     50,
+     0.1514
+    ],
+    [
+     100,
+     0.1319
+    ],
+    [
+     500,
+     0.09748
+    ]
+   ],
+   "datasheet": "https://www.onsemi.com/pdf/datasheet/mmsz5221bt1-d.pdf",
+   "url": "https://www.digikey.com/en/products/detail/onsemi/SZMMSZ5240BT1G/3063362",
+   "replacement": "",
+   "desc": "DIODE ZENER 10V 500MW SOD123"
+  }
+ },
+ "DigiKey:TCAN1042VDRQ1": {
+  "t": 1795061512.8781111,
+  "r": {
+   "found": true,
+   "shop_pn": "296-46214-1-ND",
+   "mpn": "TCAN1042VDRQ1",
+   "mfr": "Texas Instruments",
+   "stock": 1439,
+   "lifecycle": "Active",
+   "lead": "26 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     2.23
+    ],
+    [
+     10,
+     1.653
+    ],
+    [
+     25,
+     1.5076
+    ],
+    [
+     100,
+     1.3475
+    ],
+    [
+     250,
+     1.27124
+    ],
+    [
+     500,
+     1.23164
+    ]
+   ],
+   "datasheet": "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Ftcan1042-q1",
+   "url": "https://www.digikey.com/en/products/detail/texas-instruments/TCAN1042VDRQ1/6572309",
+   "replacement": "",
+   "desc": "IC TXRX 8-SOIC"
+  }
+ },
+ "DigiKey:WSLP25125L000FEA": {
+  "t": 1795061513.8312352,
+  "r": {
+   "found": true,
+   "shop_pn": "541-10153-1-ND",
+   "mpn": "WSLP25125L000FEA",
+   "mfr": "Vishay Dale",
+   "stock": 3814,
+   "lifecycle": "Active",
+   "lead": "53 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     2.05
+    ],
+    [
+     10,
+     1.397
+    ],
+    [
+     25,
+     1.2476
+    ],
+    [
+     50,
+     1.1612
+    ],
+    [
+     100,
+     1.0927
+    ],
+    [
+     250,
+     1.02308
+    ],
+    [
+     500,
+     0.98276
+    ],
+    [
+     1000,
+     0.95065
+    ]
+   ],
+   "datasheet": "https://www.vishay.com/docs/30122/wslp.pdf",
+   "url": "https://www.digikey.com/en/products/detail/vishay-dale/WSLP25125L000FEA/9758421",
+   "replacement": "",
+   "desc": "RES 0.005 OHM 1% 3W 2512"
+  }
+ },
+ "DigiKey:1-776261-1": {
+  "t": 1795061982.694709,
+  "r": {
+   "found": true,
+   "shop_pn": "A122763-ND",
+   "mpn": "1-776261-1",
+   "mfr": "TE Connectivity AMP Connectors",
+   "stock": 0,
+   "lifecycle": "Active",
+   "lead": "13 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     12.59
+    ],
+    [
+     36,
+     9.77028
+    ],
+    [
+     108,
+     9.04148
+    ],
+    [
+     504,
+     8.11101
+    ],
+    [
+     1008,
+     7.72436
+    ]
+   ],
+   "datasheet": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773950-7&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=1-776261-1",
+   "url": "https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/1-776261-1/5009375",
+   "replacement": "",
+   "desc": "CONN HEADER VERT 14POS 4MM"
+  }
+ },
+ "DigiKey:113991114": {
+  "t": 1795061983.616593,
+  "r": {
+   "found": true,
+   "shop_pn": "1597-113991114-ND",
+   "mpn": "113991114",
+   "mfr": "Seeed Technology Co., Ltd",
+   "stock": 8736,
+   "lifecycle": "Active",
+   "lead": "4 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     7.49
+    ]
+   ],
+   "datasheet": "//mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6209/Seeed%20113991114.pdf",
+   "url": "https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/113991114/19285530",
+   "replacement": "",
+   "desc": "XIAO ESP32S3"
+  }
+ },
+ "DigiKey:3568": {
+  "t": 1795061986.1092653,
+  "r": {
+   "found": true,
+   "shop_pn": "36-3568-ND",
+   "mpn": "3568",
+   "mfr": "Keystone Electronics",
+   "stock": 80488,
+   "lifecycle": "Active",
+   "lead": "11 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     1.13
+    ],
+    [
+     10,
+     0.848
+    ],
+    [
+     25,
+     0.7596
+    ],
+    [
+     100,
+     0.71
+    ],
+    [
+     1000,
+     0.65
+    ],
+    [
+     2500,
+     0.57
+    ],
+    [
+     5000,
+     0.5
+    ]
+   ],
+   "datasheet": "https://www.keyelco.com/userAssets/file/K75p48.pdf",
+   "url": "https://www.digikey.com/en/products/detail/keystone-electronics/3568/2137306",
+   "replacement": "",
+   "desc": "FUSE HOLDER BLADE 500V 30A PCB"
+  }
+ },
+ "DigiKey:B340A-13-F": {
+  "t": 1795061987.107272,
+  "r": {
+   "found": true,
+   "shop_pn": "B340A-FDICT-ND",
+   "mpn": "B340A-13-F",
+   "mfr": "Diodes Incorporated",
+   "stock": 193449,
+   "lifecycle": "Active",
+   "lead": "44 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.57
+    ],
+    [
+     10,
+     0.349
+    ],
+    [
+     25,
+     0.2896
+    ],
+    [
+     50,
+     0.2522
+    ],
+    [
+     100,
+     0.2207
+    ]
+   ],
+   "datasheet": "https://www.diodes.com/assets/Datasheets/ds30891.pdf",
+   "url": "https://www.digikey.com/en/products/detail/diodes-incorporated/B340A-13-F/725015",
+   "replacement": "",
+   "desc": "DIODE SCHOTTKY 40V 3A SMA"
+  }
+ },
+ "DigiKey:CC0805KKX5R8BB106": {
+  "t": 1795061988.0440347,
+  "r": {
+   "found": true,
+   "shop_pn": "311-1869-1-ND",
+   "mpn": "CC0805KKX5R8BB106",
+   "mfr": "YAGEO",
+   "stock": 0,
+   "lifecycle": "Active",
+   "lead": "28 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.44
+    ],
+    [
+     10,
+     0.26
+    ],
+    [
+     50,
+     0.1902
+    ],
+    [
+     100,
+     0.1688
+    ],
+    [
+     500,
+     0.13288
+    ]
+   ],
+   "datasheet": "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X5R_4V-TO-50V",
+   "url": "https://www.digikey.com/en/products/detail/yageo/CC0805KKX5R8BB106/5195275",
+   "replacement": "",
+   "desc": "CAP CER 10UF 25V X5R 0805"
+  }
+ },
+ "DigiKey:CC0805KKX7R9BB105": {
+  "t": 1795061988.9501946,
+  "r": {
+   "found": true,
+   "shop_pn": "311-1886-1-ND",
+   "mpn": "CC0805KKX7R9BB105",
+   "mfr": "YAGEO",
+   "stock": 0,
+   "lifecycle": "Active",
+   "lead": "24 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.3
+    ],
+    [
+     10,
+     0.175
+    ],
+    [
+     50,
+     0.126
+    ],
+    [
+     100,
+     0.1108
+    ],
+    [
+     500,
+     0.08534
+    ]
+   ],
+   "datasheet": "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V",
+   "url": "https://www.digikey.com/en/products/detail/yageo/CC0805KKX7R9BB105/5195292",
+   "replacement": "",
+   "desc": "CAP CER 1UF 50V X7R 0805"
+  }
+ },
+ "DigiKey:IPD025N06NATMA1": {
+  "t": 1795061989.9444346,
+  "r": {
+   "found": true,
+   "shop_pn": "IPD025N06NATMA1CT-ND",
+   "mpn": "IPD025N06NATMA1",
+   "mfr": "Infineon Technologies",
+   "stock": 148,
+   "lifecycle": "Active",
+   "lead": "18 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     3.42
+    ],
+    [
+     10,
+     2.226
+    ],
+    [
+     50,
+     1.7104
+    ],
+    [
+     100,
+     1.5442
+    ],
+    [
+     500,
+     1.2528
+    ]
+   ],
+   "datasheet": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-ipd025n06n-datasheet-en.pdf",
+   "url": "https://www.digikey.com/en/products/detail/infineon-technologies/IPD025N06NATMA1/3721175",
+   "replacement": "",
+   "desc": "MOSFET N-CH 60V 90A TO252-3"
+  }
+ },
+ "DigiKey:IPD50P04P4L11ATMA2": {
+  "t": 1795061990.9117446,
+  "r": {
+   "found": true,
+   "shop_pn": "448-IPD50P04P4L11ATMA2CT-ND",
+   "mpn": "IPD50P04P4L11ATMA2",
+   "mfr": "Infineon Technologies",
+   "stock": 692,
+   "lifecycle": "Active",
+   "lead": "12 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     1.81
+    ],
+    [
+     10,
+     1.148
+    ],
+    [
+     50,
+     0.8614
+    ],
+    [
+     100,
+     0.7688
+    ],
+    [
+     500,
+     0.60602
+    ]
+   ],
+   "datasheet": "//mm.digikey.com/Volume0/opasdata/d220001/medias/docus/9065/IPD50P04P4L-11.pdf",
+   "url": "https://www.digikey.com/en/products/detail/infineon-technologies/IPD50P04P4L11ATMA2/11657629",
+   "replacement": "",
+   "desc": "MOSFET P-CH 40V 50A TO252-3"
+  }
+ },
+ "DigiKey:LTST-C171KGKT": {
+  "t": 1795061991.9793906,
+  "r": {
+   "found": true,
+   "shop_pn": "160-1426-1-ND",
+   "mpn": "LTST-C171KGKT",
+   "mfr": "Lite-On Inc.",
+   "stock": 381249,
+   "lifecycle": "Active",
+   "lead": "14 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.16
+    ],
+    [
+     10,
+     0.109
+    ],
+    [
+     100,
+     0.0752
+    ],
+    [
+     500,
+     0.05966
+    ],
+    [
+     1000,
+     0.05448
+    ]
+   ],
+   "datasheet": "https://optoelectronics.liteon.com/upload/download/DS22-2000-118/LTST-C171KGKT.pdf",
+   "url": "https://www.digikey.com/en/products/detail/liteon/LTST-C171KGKT/386799",
+   "replacement": "",
+   "desc": "LED GREEN CLEAR SMD"
+  }
+ },
+ "DigiKey:MF-NSMF020-2": {
+  "t": 1795061992.8772624,
+  "r": {
+   "found": true,
+   "shop_pn": "MF-NSMF020-2CT-ND",
+   "mpn": "MF-NSMF020-2",
+   "mfr": "Bourns Inc.",
+   "stock": 144000,
+   "lifecycle": "Active",
+   "lead": "29 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.38
+    ],
+    [
+     5,
+     0.314
+    ],
+    [
+     10,
+     0.29
+    ],
+    [
+     50,
+     0.2402
+    ],
+    [
+     100,
+     0.2216
+    ],
+    [
+     250,
+     0.19928
+    ],
+    [
+     500,
+     0.18382
+    ],
+    [
+     1000,
+     0.16954
+    ]
+   ],
+   "datasheet": "https://www.bourns.com/docs/product-datasheets/mf-nsmf.pdf?sfvrsn=39c76af6_20",
+   "url": "https://www.digikey.com/en/products/detail/bourns-inc/MF-NSMF020-2/1232783",
+   "replacement": "",
+   "desc": "PTC RESET FUSE 24V 200MA 1206"
+  }
+ },
+ "DigiKey:RC0805FR-07100KL": {
+  "t": 1795061993.8912795,
+  "r": {
+   "found": true,
+   "shop_pn": "311-100KCRCT-ND",
+   "mpn": "RC0805FR-07100KL",
+   "mfr": "YAGEO",
+   "stock": 241535,
+   "lifecycle": "Active",
+   "lead": "24 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.038
+    ],
+    [
+     25,
+     0.0284
+    ],
+    [
+     50,
+     0.0232
+    ],
+    [
+     100,
+     0.0192
+    ],
+    [
+     250,
+     0.01516
+    ],
+    [
+     500,
+     0.01288
+    ],
+    [
+     1000,
+     0.01108
+    ]
+   ],
+   "datasheet": "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L",
+   "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/727544",
+   "replacement": "",
+   "desc": "RES 100K OHM 1% 1/8W 0805"
+  }
+ },
+ "DigiKey:RC0805FR-0710KL": {
+  "t": 1795061994.7794392,
+  "r": {
+   "found": true,
+   "shop_pn": "311-10.0KCRCT-ND",
+   "mpn": "RC0805FR-0710KL",
+   "mfr": "YAGEO",
+   "stock": 1278430,
+   "lifecycle": "Active",
+   "lead": "24 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.038
+    ],
+    [
+     25,
+     0.0284
+    ],
+    [
+     50,
+     0.0232
+    ],
+    [
+     100,
+     0.0192
+    ],
+    [
+     250,
+     0.01516
+    ],
+    [
+     500,
+     0.01288
+    ],
+    [
+     1000,
+     0.01108
+    ]
+   ],
+   "datasheet": "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L",
+   "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0710KL/727535",
+   "replacement": "",
+   "desc": "RES 10K OHM 1% 1/8W 0805"
+  }
+ },
+ "DigiKey:RC0805FR-0710RL": {
+  "t": 1795061995.6335795,
+  "r": {
+   "found": true,
+   "shop_pn": "311-10.0CRCT-ND",
+   "mpn": "RC0805FR-0710RL",
+   "mfr": "YAGEO",
+   "stock": 530000,
+   "lifecycle": "Active",
+   "lead": "24 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.13
+    ],
+    [
+     10,
+     0.061
+    ],
+    [
+     25,
+     0.0468
+    ],
+    [
+     50,
+     0.0388
+    ],
+    [
+     100,
+     0.0327
+    ],
+    [
+     250,
+     0.02656
+    ],
+    [
+     500,
+     0.02306
+    ],
+    [
+     1000,
+     0.02028
+    ]
+   ],
+   "datasheet": "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L",
+   "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0710RL/727534",
+   "replacement": "",
+   "desc": "RES 10 OHM 1% 1/8W 0805"
+  }
+ },
+ "DigiKey:RC0805FR-07120RL": {
+  "t": 1795061996.5231156,
+  "r": {
+   "found": true,
+   "shop_pn": "311-120CRCT-ND",
+   "mpn": "RC0805FR-07120RL",
+   "mfr": "YAGEO",
+   "stock": 160863,
+   "lifecycle": "Active",
+   "lead": "24 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.038
+    ],
+    [
+     25,
+     0.0284
+    ],
+    [
+     50,
+     0.0232
+    ],
+    [
+     100,
+     0.0192
+    ],
+    [
+     250,
+     0.01516
+    ],
+    [
+     500,
+     0.01288
+    ],
+    [
+     1000,
+     0.01108
+    ]
+   ],
+   "datasheet": "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L",
+   "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07120RL/727575",
+   "replacement": "",
+   "desc": "RES 120 OHM 1% 1/8W 0805"
+  }
+ },
+ "DigiKey:RC0805FR-0715KL": {
+  "t": 1795061997.4484746,
+  "r": {
+   "found": true,
+   "shop_pn": "311-15.0KCRCT-ND",
+   "mpn": "RC0805FR-0715KL",
+   "mfr": "YAGEO",
+   "stock": 11874,
+   "lifecycle": "Active",
+   "lead": "24 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.038
+    ],
+    [
+     25,
+     0.0284
+    ],
+    [
+     50,
+     0.0232
+    ],
+    [
+     100,
+     0.0192
+    ],
+    [
+     250,
+     0.01516
+    ],
+    [
+     500,
+     0.01288
+    ],
+    [
+     1000,
+     0.01108
+    ]
+   ],
+   "datasheet": "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L",
+   "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0715KL/727608",
+   "replacement": "",
+   "desc": "RES 15K OHM 1% 1/8W 0805"
+  }
+ },
+ "DigiKey:RC0805FR-0718KL": {
+  "t": 1795061998.378777,
+  "r": {
+   "found": true,
+   "shop_pn": "311-18.0KCRCT-ND",
+   "mpn": "RC0805FR-0718KL",
+   "mfr": "YAGEO",
+   "stock": 33373,
+   "lifecycle": "Active",
+   "lead": "24 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.038
+    ],
+    [
+     25,
+     0.0284
+    ],
+    [
+     50,
+     0.0232
+    ],
+    [
+     100,
+     0.0192
+    ],
+    [
+     250,
+     0.01516
+    ],
+    [
+     500,
+     0.01288
+    ],
+    [
+     1000,
+     0.01108
+    ]
+   ],
+   "datasheet": "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L",
+   "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0718KL/727644",
+   "replacement": "",
+   "desc": "RES 18K OHM 1% 1/8W 0805"
+  }
+ },
+ "DigiKey:RC0805FR-071KL": {
+  "t": 1795061999.7280276,
+  "r": {
+   "found": true,
+   "shop_pn": "311-1.00KCRCT-ND",
+   "mpn": "RC0805FR-071KL",
+   "mfr": "YAGEO",
+   "stock": 536790,
+   "lifecycle": "Active",
+   "lead": "24 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.038
+    ],
+    [
+     25,
+     0.0284
+    ],
+    [
+     50,
+     0.0232
+    ],
+    [
+     100,
+     0.0192
+    ],
+    [
+     250,
+     0.01516
+    ],
+    [
+     500,
+     0.01288
+    ],
+    [
+     1000,
+     0.01108
+    ]
+   ],
+   "datasheet": "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L",
+   "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-071KL/727444",
+   "replacement": "",
+   "desc": "RES 1K OHM 1% 1/8W 0805"
+  }
+ },
+ "DigiKey:RC0805FR-072K49L": {
+  "t": 1795062000.723617,
+  "r": {
+   "found": true,
+   "shop_pn": "311-2.49KCRCT-ND",
+   "mpn": "RC0805FR-072K49L",
+   "mfr": "YAGEO",
+   "stock": 3794604,
+   "lifecycle": "Active",
+   "lead": "24 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.11
+    ],
+    [
+     10,
+     0.04
+    ],
+    [
+     25,
+     0.03
+    ],
+    [
+     50,
+     0.0246
+    ],
+    [
+     100,
+     0.0203
+    ],
+    [
+     250,
+     0.01608
+    ],
+    [
+     500,
+     0.01366
+    ],
+    [
+     1000,
+     0.01175
+    ]
+   ],
+   "datasheet": "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L",
+   "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-072K49L/727695",
+   "replacement": "",
+   "desc": "RES 2.49K OHM 1% 1/8W 0805"
+  }
+ },
+ "DigiKey:RC0805FR-074K7L": {
+  "t": 1795062001.6760433,
+  "r": {
+   "found": true,
+   "shop_pn": "311-4.70KCRCT-ND",
+   "mpn": "RC0805FR-074K7L",
+   "mfr": "YAGEO",
+   "stock": 472353,
+   "lifecycle": "Active",
+   "lead": "24 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.1
+    ],
+    [
+     10,
+     0.038
+    ],
+    [
+     25,
+     0.0284
+    ],
+    [
+     50,
+     0.0232
+    ],
+    [
+     100,
+     0.0192
+    ],
+    [
+     250,
+     0.01516
+    ],
+    [
+     500,
+     0.01288
+    ],
+    [
+     1000,
+     0.01108
+    ]
+   ],
+   "datasheet": "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L",
+   "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-074K7L/727929",
+   "replacement": "",
+   "desc": "RES 4.7K OHM 1% 1/8W 0805"
+  }
+ },
+ "DigiKey:RC0805FR-07680RL": {
+  "t": 1795062002.8004415,
+  "r": {
+   "found": true,
+   "shop_pn": "311-680CRCT-ND",
+   "mpn": "RC0805FR-07680RL",
+   "mfr": "YAGEO",
+   "stock": 169335,
+   "lifecycle": "Active",
+   "lead": "24 weeks",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.11
+    ],
+    [
+     10,
+     0.04
+    ],
+    [
+     25,
+     0.03
+    ],
+    [
+     50,
+     0.0246
+    ],
+    [
+     100,
+     0.0203
+    ],
+    [
+     250,
+     0.01608
+    ],
+    [
+     500,
+     0.01366
+    ],
+    [
+     1000,
+     0.01175
+    ]
+   ],
+   "datasheet": "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L",
+   "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07680RL/728101",
+   "replacement": "",
+   "desc": "RES 680 OHM 1% 1/8W 0805"
+  }
+ }
+}

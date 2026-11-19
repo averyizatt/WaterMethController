@@ -1,0 +1,70 @@
+* Pump driver, rev D: two 100 uF hybrid caps, 250 Hz - 1 kHz
+.include models.lib
+.param DUTY=0.8
+.param F=500
+* battery + harness (about 3 m of wire)
+Vbat bat 0 13.8
+Rh bat h1 40m
+Lh h1 vbat_in 3u
+* reverse protection Q3 (D=VBAT_IN G=RP_GATE S=VBAT_Q), D11, R27, fuse
+M3 vbat_in rp_gate vbat_q vbat_q IPD50P04
+D11 rp_gate vbat_q DZ10
+R27 rp_gate 0 10k
+Rf3 vbat_q vbat 5m
+* bulk caps: 100 uF hybrid (28 mohm ESR), 2 x 10 uF 50 V X7R derated to ~6 uF at 14 V
+C15 vbat c15e 100u
+C24 vbat c24e 100u
+Rc24 c24e 0 28m
+Resr c15e 0 28m
+C22 vbat c22e 12u
+Rc22 c22e 0 4m
+D8 0 vbat SMCJ24A
+* pump motor (connector pin 3 -> pump -> pin 2)
+Lm vbat m1 500u
+Rm m1 pump_n 1.1
+* shunt, freewheel, switch (15 nH of loop inductance)
+R22 pump_n pump_sw 5m
+D7 pump_sw vbat STPS1045
+Lloop pump_sw drn 15n
+M1 drn gate 0 0 IPD025N06N
+* gate drive: VIN -> R16 -> VDRV (D6, C14), MCP1416, R18, R19
+Rf1 vbat vfuse 0.5
+D2 vfuse vin B340A
+Cin vin 0 10u
+Rbuck vin 0 300
+R16 vin vdrv 100
+D6 0 vdrv DZ15
+C14 vdrv 0 1u
+Iq vdrv 0 1m
+Vpwm pwm 0 PULSE(0 3.3 20u 10n 10n {DUTY/F} {1/F})
+R17 pwm 0 4.7k
+S1 vdrv gdrv pwm 0 SWH
+S2 gdrv 0 0 pwm SWL
+R18 gdrv gate 10
+R19 gate 0 10k
+* INA240A1 (gain 20) + R23/C19
+Bina iso 0 V=limit(20*V(pump_n,pump_sw),0.005,3.1)
+R23 iso isadc 1k
+C19 isadc 0 100n
+.tran 0 10m 0 100n
+.options plotwinsize=0
+.four {F} 40 -1 I(C15)
+.meas tran I_motor_avg AVG I(Lm) FROM 8m TO 10m
+.meas tran I_motor_pp PP I(Lm) FROM 8m TO 10m
+.meas tran P_Q1 AVG V(drn)*Id(M1) FROM 8m TO 10m
+.meas tran P_D7 AVG V(pump_sw,vbat)*I(D7) FROM 8m TO 10m
+.meas tran P_R22 AVG V(pump_n,pump_sw)*I(R22) FROM 8m TO 10m
+.meas tran P_Q3 AVG V(vbat_in,vbat_q)*I(Rf3) FROM 8m TO 10m
+.meas tran I_C15_rms RMS I(C15) FROM 8m TO 10m
+.meas tran I_C24_rms RMS I(C24) FROM 8m TO 10m
+.meas tran I_C22_rms RMS I(C22) FROM 8m TO 10m
+.meas tran VBAT_pp PP V(vbat) FROM 8m TO 10m
+.meas tran VBAT_min MIN V(vbat) FROM 8m TO 10m
+.meas tran Vds_max MAX V(drn) FROM 8m TO 10m
+.meas tran Vgs_max MAX V(gate) FROM 8m TO 10m
+.meas tran VDRV_avg AVG V(vdrv) FROM 8m TO 10m
+.meas tran ISENSE_ADC AVG V(isadc) FROM 8m TO 10m
+.meas tran ISENSE_pp PP V(isadc) FROM 8m TO 10m
+.meas tran t_off TRIG V(drn) VAL=1.4 RISE=1 TD=8m TARG V(drn) VAL=12.4 RISE=1 TD=8m
+.meas tran t_on TRIG V(drn) VAL=12.4 FALL=1 TD=8m TARG V(drn) VAL=1.4 FALL=1 TD=8m
+.end

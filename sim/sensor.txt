@@ -1,0 +1,77 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\19707\Documents\MyElectricalDesigns\WaterMethController\sim\sensor.cir
+Start Time: Sun Nov 15 17:32:45 2026
+
+.step vs=-14
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step vs=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vs=2.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vs=4.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vs=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step vs=14
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 1.428 seconds.
+
+Files loaded:
+C:\Users\19707\Documents\MyElectricalDesigns\WaterMethController\sim\sensor.cir
+C:\Users\19707\Documents\MyElectricalDesigns\WaterMethController\sim\models.lib
+
+
+Measurement: v_adc
+  step	V(adc) 	at
+     1	-0.719398677349	0.02
+     2	0.321428596973	0.02
+     3	1.60714280605	0.02
+     4	2.89285707474	0.02
+     5	3.21428465843	0.02
+     6	3.97089266777	0.02
+
+Measurement: ratio
+  step	V_ADC/VS
+     1	0.0513856198106
+     2	0.642857193947
+     3	0.642857122421
+     4	0.642857127719
+     5	0.642856931686
+     6	0.283635190555
+
+Measurement: i_clamp_hi
+  step	I(Dhi) 	at
+     1	-1.00401942316e-09	0.02
+     2	-1.00297858907e-09	0.02
+     3	-1.00169283979e-09	0.02
+     4	-1.00024788452e-09	0.02
+     5	-8.41440694899e-10	0.02
+     6	0.000782304618042	0.02
+
+Measurement: i_clamp_lo
+  step	I(Dlo) 	at
+     1	0.00128809257876	0.02
+     2	-9.99317628647e-10	0.02
+     3	-1.00160713057e-09	0.02
+     4	-1.00289287985e-09	0.02
+     5	-1.00321428942e-09	0.02
+     6	-1.00397090641e-09	0.02
+
+Measurement: t_settle_90
+  step	V(adc)=0.9*V_ADC 
+     1	failed
+     2	0.00148071699855
+     3	0.0014807295917
+     4	0.00148073090152
+     5	0.00148072930592
+     6	0.00032577924554

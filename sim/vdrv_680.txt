@@ -1,0 +1,54 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\19707\Documents\MyElectricalDesigns\WaterMethController\sim\vdrv_680.cir
+Start Time: Sun Nov 15 17:43:29 2026
+
+.step vb=9
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step vb=13.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step vb=16
+Direct Newton iteration succeeded in finding operating point.
+
+.step vb=24
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.310 seconds.
+
+Files loaded:
+C:\Users\19707\Documents\MyElectricalDesigns\WaterMethController\sim\vdrv_680.cir
+C:\Users\19707\Documents\MyElectricalDesigns\WaterMethController\sim\models.lib
+
+
+Measurement: vdrv
+  step	V(vdrv) 	at
+     1	6.71283006668	0.02
+     2	11.4927845001	0.02
+     3	13.6848173141	0.02
+     4	15.0655212402	0.02
+
+Measurement: i_d6
+  step	-I(D6) 	at
+     1	1.00671282421e-09	0.02
+     2	1.01149277842e-09	0.02
+     3	1.01368480276e-09	0.02
+     4	0.00968443322927	0.02
+
+Measurement: p_d6
+  step	-V(vdrv)*I(D6) 	at
+     1	6.7578921149e-09	0.02
+     2	1.16248685259e-08	0.02
+     3	1.387209134e-08	0.02
+     4	0.145901034515	0.02
+
+Measurement: p_r16
+  step	V(vin,vdrv)*I(R16) 	at
+     1	0.00612000326917	0.02
+     2	0.00612000469968	0.02
+     3	0.00612000183865	0.02
+     4	0.10940848283	0.02
