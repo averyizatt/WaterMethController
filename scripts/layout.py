@@ -152,7 +152,7 @@ KEEPOUT_BOT = [(35.5 + DX, 22.0, 61.5 + DX, A[0] - 0.2),      # under the pump p
 
 SILK = [  # (text, x, y, size[, rotation]) - positions as moved by hand in KiCad (Nov 19 2026); "12V" removed
     ("IAT1", 10.3, 12.1, 1.0, 90), ("IAT2", 10.3, 21.25, 1.0, 90),
-    ("PRES", 10.3, 29.8, 1.0, 90), ("LVL", 10.1, 40.65, 1.0, 90),
+    ("PRES", 10.15, 29.9, 1.0, 90), ("LVL", 9.85, 41.0, 1.0, 90),
     ("CAN", 3.05, 53.8, 1.0), ("TERM", 3.05, 55.2, 1.0),
     ("averyizatt.com", 72.8, 63.5, 1.0),
     ("WATER-METH CTRL D", 40.75, 71.7, 1.0),
