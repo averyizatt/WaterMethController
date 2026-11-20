@@ -121,3 +121,39 @@ def lookup(p):
         size = fp.split("_")[2]  # C_0805_2012Metric -> 0805
         return CAPS[(val, size)]
     return ("", "")
+
+
+# ---- JLCPCB assembly (JLCPCB parts library, looked up 2026-11-20; prices in outputs/jlcpcb/lcsc-prices.json)
+# ASSEMBLY is NOT set, so the normal Mouser / DigiKey order stays as it is.  Make the files with
+#     python scripts/jlc_assembly.py --estimate 5            the exact parts
+#     python scripts/jlc_assembly.py --economy --estimate 5  plain passives swapped for JLCPCB "basic" parts
+LCSC = {
+    "C3225X7R1H106K250AC": "C138687",   # TDK out of stock at JLCPCB: Samsung CL32B106KBJNNNE (the listed alternate)
+    "CL21B104KBCNNNC": "C1711", "CL31A226MOHNNNE": "C1934",
+    "CC0805KKX5R8BB106": ("C15850", "basic"),   # Yageo: 14 left, 161 minimum - Samsung CL21A106KAYNNNE, same 10 uF 25 V X5R
+    "CC0805KKX7R9BB105": "C91185", "EEH-ZA1H101P": "C109086", "GRT31CR61H106KE01L": "C417124",
+    "SMBJ24A": "C224017", "SMCJ24A": "C224045",            # Littelfuse, as designed
+    "B340A-13-F": "C85098", "MBR140SFT1G": "C43381", "LTST-C171KGKT": "C98224", "NUP2105LT1G": "C14486",
+    "BZT52C15-7-F": "C177014", "STPS1045B-TR": "C86596", "B360AM-13-F": "C95798", "SZMMSZ5240BT1G": "C604811",
+    "1812L050/60MR": "C87383", "MF-NSMF020-2": "C185112", "74438357047": "C6707914", "IPD025N06NATMA1": "C3279005",
+    "RC0805FR-071KL": "C95781", "RC1206FR-072K49L": "C137332", "RC0805FR-0710KL": "C84376",
+    "RC0805FR-0718KL": "C114522", "RC0805FR-07120RL": "C114245", "RC1206FR-07680RL": "C137240",
+    "RC0805FR-074K7L": "C60816", "RC0805FR-0710RL": "C96347", "RC0805FR-07100KL": "C96346",
+    "RC0805FR-0715KL": "C114559",
+    "TCAN1042VDRQ1": "C485806", "INA240A1DR": "C2060769", "AP63205WU-7": "C2071056", "UCC27517ADBVR": "C2653784",
+    "113991114": "C20467913",            # Seeed XIAO ESP32S3, placed by JLCPCB as an SMD module
+}
+# same value, size and voltage as JLCPCB "basic" parts (no $3.07 loading fee each)
+LCSC_ECONOMY = {
+    "RC0805FR-071KL": ("C17513", "basic"), "RC0805FR-0710KL": ("C17414", "basic"), "RC0805FR-07120RL": ("C17437", "basic"),
+    "RC0805FR-074K7L": ("C17673", "basic"), "RC0805FR-0710RL": ("C17415", "basic"), "RC0805FR-07100KL": ("C149504", "basic"),
+    "RC0805FR-0715KL": ("C17475", "basic"),
+    "CL21B104KBCNNNC": ("C49678", "basic"),      # Yageo 100 nF 50 V X7R 0805
+    "CC0805KKX7R9BB105": ("C28323", "basic"),    # Samsung 1 uF 50 V X7R 0805
+    "GRT31CR61H106KE01L": ("C13585", "basic"),   # Samsung 10 uF 50 V X5R 1206 (not AEC-Q200 like the Murata GRT)
+}
+# soldered by hand (bought on the Mouser order): through-hole parts, and parts JLCPCB has none of
+JLC_HAND = {"J1", "F3", "JP4",      # AMPSEAL header, blade-fuse holder, jumper header (through-hole)
+            "Q3", "R22"}            # IPD50P04 and the WSLP 5 mohm shunt: 0 in stock at JLCPCB
+JLC_FEES = {"date": "2026-10-22", "eco_setup": 8.18, "eco_stencil": 1.53, "smt_joint": 0.0016, "eco_extended": 3.07,
+            "std_setup": 25.56, "std_stencil": 8.21, "std_feeder": 1.53, "std_fixture": 16.42}

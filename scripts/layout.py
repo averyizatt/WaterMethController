@@ -150,13 +150,12 @@ KEEPOUT_BOT = [(35.5 + DX, 22.0, 61.5 + DX, A[0] - 0.2),      # under the pump p
                (9.4, 22.2, 35.5 + DX, 26.2),                  # strip under the gate-driver ground vias
                (8.6, 6.0, 10.6, 56.0)]                        # spine past the sensor blocks
 
-SILK = [  # (text, x, y, size)
-    ("IAT1", 12.6, BLOCK_Y["IAT1"] + 4.3, 1.0), ("IAT2", 12.6, BLOCK_Y["IAT2"] + 4.3, 1.0),
-    ("PRES", 12.6, BLOCK_Y["PRESS"] + 4.3, 1.0), ("LVL", 12.6, BLOCK_Y["LEVEL"] + 4.3, 1.0),
-    ("12V", 12.6, BLOCK_Y["VBAT"] + 4.3, 1.0),
-    ("CAN", 3.0, 54.0, 1.0), ("TERM", 3.0, 55.4, 1.0),
+SILK = [  # (text, x, y, size[, rotation]) - positions as moved by hand in KiCad (Nov 19 2026); "12V" removed
+    ("IAT1", 10.3, 12.1, 1.0, 90), ("IAT2", 10.3, 21.25, 1.0, 90),
+    ("PRES", 10.3, 29.8, 1.0, 90), ("LVL", 10.1, 40.65, 1.0, 90),
+    ("CAN", 3.05, 53.8, 1.0), ("TERM", 3.05, 55.2, 1.0),
     ("averyizatt.com", 72.8, 63.5, 1.0),
-    ("WATER-METH CTRL D", 8.0, 1.4, 1.0),
+    ("WATER-METH CTRL D", 40.75, 71.7, 1.0),
 ]
 PINOUT_J1 = ["J1 CONNECTOR", "1  +5V SENSORS", "2  PUMP -", "3  PUMP+ SOL+ 12V", "4  +12V IN", "5  GROUND",
              "6  CAN H", "7  CAN L", "8  LEVEL SWITCH", "9  +12V IN", "10 IAT 1", "11 IAT 2", "12 PRESSURE / MAP INPUT",
