@@ -64,10 +64,10 @@ EXTRAS = [
 
 # parts bought from DigiKey instead of Mouser (out of stock at Mouser)
 SPARES = {"0297015.WXNV": 1}    # buy one spare blade fuse per order
-DIGIKEY = {"UCC27517ADBVR"}
+DIGIKEY = set()           # Dec 2026: everything is Mouser + LCSC (two suppliers)
 # parts neither Mouser nor DigiKey has (Dec 2026: AP63205WU-7 224-day lead, INA240A1DR 182-day lead at Mouser,
-# 0 at DigiKey).  LCSC had 36k / 1k in stock.  Their LCSC numbers are in LCSC below.
-LCSC_ORDER = {"AP63205WU-7", "INA240A1DR"}
+# 0 at DigiKey).  LCSC had 36k / 1k in stock.  (Mouser also had UCC27517ADBVT, the same chip on a small reel.)  Their LCSC numbers are in LCSC below.
+LCSC_ORDER = {"AP63205WU-7", "INA240A1DR", "UCC27517ADBVR"}   # UCC27517ADBVR: 0 at Mouser, LCSC 2,170
 
 # Mouser's own catalog numbers for the Mouser BOM, so their BOM tool matches exactly.  A bare manufacturer
 # number can match the wrong maker: "3568" matched a Heyco vent plug, SMBJ24A is made by five companies.
@@ -94,9 +94,7 @@ for _v in ("2K49L", "680RL"):
 ALT = {
     "U2": "Microchip ATA6563-GAQW1 or MCP2562FD-E/SN, NXP TJA1051T/3/1J (all SOIC-8 with VIO on pin 5, same pinout)",
     "U1": "AP63205QWU-7 (automotive grade of the same chip)",
-    "U5": "INA240A1D (same chip in tubes), INA240A1QDRQ1 (automotive grade); in stock at Mouser: ADI AD8418AWBRZ-RL "
-          "(same SOIC-8 pinout and gain 20, but bend pin 4 up before soldering - ADI says NC must not be connected "
-          "and this board grounds pin 4)",
+    "U5": "INA240A1D (same chip in tubes), INA240A1QDRQ1 (automotive grade)",
     "Q3": "IPD85P04P4-07 (7.3 mohm, standard-level gate - fine with the 10 V gate clamp), SQD50P04-09L-GE3 (Vishay)",
     "L1": "Coilcraft XGL4030-472MEC or XAL4030-472MEC (same pads)",
     "D5": "SZNUP2105LT1G (automotive grade) or ST ESDCAN24-2BLY (same SOT-23 pinout)",

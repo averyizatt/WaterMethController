@@ -1,6 +1,6 @@
 # Stock check - WaterMethController
 
-Checked 2026-12-01 11:51 through the Mouser / DigiKey APIs. The cart upload is still the final check.
+Checked 2026-12-01 11:55 through the Mouser / DigiKey APIs. The cart upload is still the final check.
 
 | Shop | Refs | MPN | Qty | Stock | Status | Unit | Line | Lifecycle | Lead | Other shop |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -44,10 +44,9 @@ Checked 2026-12-01 11:51 through the Mouser / DigiKey APIs. The cart upload is s
 | Mouser | U4 | 113991114 | 2 | 1651 | OK | $7.490 | $14.98 |  | 14 Days |  |
 | Mouser | F3 | 0297015.WXNV | 3 | 32528 | OK | $0.330 | $0.99 |  | 84 Days |  |
 | Mouser | JP4 | 60900213421 | 2 | 258304 | OK | $0.310 | $0.62 |  | 98 Days |  |
-| DigiKey | U3 U6 | UCC27517ADBVR | 4 | 7693 | OK | $1.130 | $4.52 | Active | 26 weeks |  |
 
-Parts total at these quantities: Mouser $110.34, DigiKey $4.52 (before shipping and tax).
+Parts total at these quantities: Mouser $110.34, DigiKey $0.00 (before shipping and tax).
 
 Every line is in stock and active.
 
-LCSC order (not checked here - look them up on lcsc.com): AP63205WU-7 x2, INA240A1DR x2
+LCSC order (not checked here - look them up on lcsc.com): AP63205WU-7 x2, UCC27517ADBVR x4, INA240A1DR x2
