@@ -1,14 +1,14 @@
 {
  "Mouser:810-C3225X7R1H106250": {
-  "t": 1795061326.314111,
+  "t": 1796150499.2346923,
   "r": {
    "found": true,
    "shop_pn": "810-C3225X7R1H106250",
    "mpn": "C3225X7R1H106K250AC",
    "mfr": "TDK",
-   "stock": 2527,
+   "stock": 0,
    "lifecycle": "",
-   "lead": "168 Days",
+   "lead": "224 Days",
    "min": 1,
    "mult": 1,
    "breaks": [
@@ -48,7 +48,7 @@
   }
  },
  "Mouser:187-CL21B104KBCNNNC": {
-  "t": 1795061328.2414987,
+  "t": 1796150501.0653405,
   "r": {
    "found": true,
    "shop_pn": "187-CL21B104KBCNNNC",
@@ -96,13 +96,13 @@
   }
  },
  "Mouser:187-CL31A226MOHNNNE": {
-  "t": 1795061330.4158561,
+  "t": 1796150503.261945,
   "r": {
    "found": true,
    "shop_pn": "187-CL31A226MOHNNNE",
    "mpn": "CL31A226MOHNNNE",
    "mfr": "Samsung Electro-Mechanics",
-   "stock": 793,
+   "stock": 114,
    "lifecycle": "",
    "lead": "364 Days",
    "min": 1,
@@ -144,13 +144,13 @@
   }
  },
  "Mouser:603-CC805KKX5R8BB106": {
-  "t": 1795061332.468576,
+  "t": 1796150505.3954294,
   "r": {
    "found": true,
    "shop_pn": "603-CC805KKX5R8BB106",
    "mpn": "CC0805KKX5R8BB106",
    "mfr": "YAGEO",
-   "stock": 140591,
+   "stock": 74399,
    "lifecycle": "",
    "lead": "140 Days",
    "min": 1,
@@ -200,13 +200,13 @@
   }
  },
  "Mouser:603-CC805KKX7R9BB105": {
-  "t": 1795061334.962661,
+  "t": 1796150507.438632,
   "r": {
    "found": true,
    "shop_pn": "603-CC805KKX7R9BB105",
    "mpn": "CC0805KKX7R9BB105",
    "mfr": "YAGEO",
-   "stock": 465107,
+   "stock": 329949,
    "lifecycle": "",
    "lead": "112 Days",
    "min": 1,
@@ -248,13 +248,13 @@
   }
  },
  "Mouser:667-EEH-ZA1H101P": {
-  "t": 1795061336.374216,
+  "t": 1796150509.5730796,
   "r": {
    "found": true,
    "shop_pn": "667-EEH-ZA1H101P",
    "mpn": "EEH-ZA1H101P",
    "mfr": "Panasonic Industry",
-   "stock": 11372,
+   "stock": 10050,
    "lifecycle": "",
    "lead": "259 Days",
    "min": 1,
@@ -288,13 +288,13 @@
   }
  },
  "Mouser:81-GRT31CR61H106KE1L": {
-  "t": 1795061338.4573765,
+  "t": 1796150511.667043,
   "r": {
    "found": true,
    "shop_pn": "81-GRT31CR61H106KE1L",
    "mpn": "GRT31CR61H106KE01L",
    "mfr": "Murata Electronics",
-   "stock": 1467,
+   "stock": 62944,
    "lifecycle": "",
    "lead": "365 Days",
    "min": 1,
@@ -336,13 +336,13 @@
   }
  },
  "Mouser:576-SMBJ24A": {
-  "t": 1795061340.5155866,
+  "t": 1796150513.6537483,
   "r": {
    "found": true,
    "shop_pn": "576-SMBJ24A",
    "mpn": "SMBJ24A",
    "mfr": "Littelfuse",
-   "stock": 134143,
+   "stock": 123622,
    "lifecycle": "",
    "lead": "224 Days",
    "min": 1,
@@ -384,13 +384,13 @@
   }
  },
  "Mouser:621-B340A-F": {
-  "t": 1795061342.655951,
+  "t": 1796150515.8465197,
   "r": {
    "found": true,
    "shop_pn": "621-B340A-F",
    "mpn": "B340A-13-F",
    "mfr": "Diodes Incorporated",
-   "stock": 2914,
+   "stock": 300013,
    "lifecycle": "",
    "lead": "308 Days",
    "min": 1,
@@ -424,15 +424,15 @@
   }
  },
  "Mouser:863-MBR140SFT1G": {
-  "t": 1795061344.6799674,
+  "t": 1796150517.9925196,
   "r": {
    "found": true,
    "shop_pn": "863-MBR140SFT1G",
    "mpn": "MBR140SFT1G",
    "mfr": "onsemi",
-   "stock": 44504,
+   "stock": 79005,
    "lifecycle": "",
-   "lead": "217 Days",
+   "lead": "245 Days",
    "min": 1,
    "mult": 1,
    "breaks": [
@@ -480,13 +480,13 @@
   }
  },
  "Mouser:859-LTST-C171KGKT": {
-  "t": 1795061346.9551187,
+  "t": 1796150520.1668503,
   "r": {
    "found": true,
    "shop_pn": "859-LTST-C171KGKT",
    "mpn": "LTST-C171KGKT",
    "mfr": "LITEON",
-   "stock": 134481,
+   "stock": 133010,
    "lifecycle": "",
    "lead": "98 Days",
    "min": 1,
@@ -536,13 +536,13 @@
   }
  },
  "Mouser:863-NUP2105LT1G": {
-  "t": 1795061348.9625971,
+  "t": 1796150522.1613023,
   "r": {
    "found": true,
    "shop_pn": "863-NUP2105LT1G",
    "mpn": "NUP2105LT1G",
    "mfr": "onsemi",
-   "stock": 2223,
+   "stock": 6260,
    "lifecycle": "",
    "lead": "364 Days",
    "min": 1,
@@ -576,13 +576,13 @@
   }
  },
  "Mouser:621-BZT52C15-F": {
-  "t": 1795061351.0530145,
+  "t": 1796150524.213569,
   "r": {
    "found": true,
    "shop_pn": "621-BZT52C15-F",
    "mpn": "BZT52C15-7-F",
    "mfr": "Diodes Incorporated",
-   "stock": 2608,
+   "stock": 1045,
    "lifecycle": "",
    "lead": "224 Days",
    "min": 1,
@@ -620,7 +620,7 @@
   }
  },
  "Mouser:511-STPS1045B-TR": {
-  "t": 1795061353.2428055,
+  "t": 1796150526.2762067,
   "r": {
    "found": true,
    "shop_pn": "511-STPS1045B-TR",
@@ -672,13 +672,13 @@
   }
  },
  "Mouser:576-SMCJ24A": {
-  "t": 1795061355.3008747,
+  "t": 1796150528.599472,
   "r": {
    "found": true,
    "shop_pn": "576-SMCJ24A",
    "mpn": "SMCJ24A",
    "mfr": "Littelfuse",
-   "stock": 43247,
+   "stock": 41448,
    "lifecycle": "",
    "lead": "238 Days",
    "min": 1,
@@ -724,13 +724,13 @@
   }
  },
  "Mouser:621-B360AM-13-F": {
-  "t": 1795061357.1381593,
+  "t": 1796150530.5598264,
   "r": {
    "found": true,
    "shop_pn": "621-B360AM-13-F",
    "mpn": "B360AM-13-F",
    "mfr": "Diodes Incorporated",
-   "stock": 13040,
+   "stock": 11451,
    "lifecycle": "",
    "lead": "224 Days",
    "min": 1,
@@ -750,23 +750,27 @@
     ],
     [
      500,
-     0.297
+     0.323
     ],
     [
      1000,
-     0.25
+     0.287
     ],
     [
      2500,
-     0.224
+     0.257
     ],
     [
      5000,
-     0.173
+     0.186
     ],
     [
      10000,
-     0.162
+     0.17
+    ],
+    [
+     25000,
+     0.16
     ]
    ],
    "datasheet": "",
@@ -776,13 +780,13 @@
   }
  },
  "Mouser:863-SZMMSZ5240BT1G": {
-  "t": 1795061359.5515277,
+  "t": 1796150532.5727472,
   "r": {
    "found": true,
    "shop_pn": "863-SZMMSZ5240BT1G",
    "mpn": "SZMMSZ5240BT1G",
    "mfr": "onsemi",
-   "stock": 43406,
+   "stock": 42196,
    "lifecycle": "",
    "lead": "364 Days",
    "min": 1,
@@ -828,13 +832,13 @@
   }
  },
  "Mouser:576-1812L050/60MR": {
-  "t": 1795061361.8026006,
+  "t": 1796150535.121519,
   "r": {
    "found": true,
    "shop_pn": "576-1812L050/60MR",
    "mpn": "1812L050/60MR",
    "mfr": "Littelfuse",
-   "stock": 21509,
+   "stock": 20226,
    "lifecycle": "",
    "lead": "91 Days",
    "min": 1,
@@ -880,13 +884,13 @@
   }
  },
  "Mouser:652-MF-NSMF020-2": {
-  "t": 1795061363.594833,
+  "t": 1796150536.9765995,
   "r": {
    "found": true,
    "shop_pn": "652-MF-NSMF020-2",
    "mpn": "MF-NSMF020-2",
    "mfr": "Bourns",
-   "stock": 9725,
+   "stock": 8549,
    "lifecycle": "",
    "lead": "203 Days",
    "min": 1,
@@ -894,35 +898,35 @@
    "breaks": [
     [
      1,
-     0.37
+     0.39
     ],
     [
      10,
-     0.334
+     0.296
     ],
     [
      50,
-     0.278
+     0.264
     ],
     [
      100,
-     0.256
+     0.246
     ],
     [
      250,
-     0.23
+     0.219
     ],
     [
      500,
-     0.212
+     0.186
     ],
     [
      1000,
-     0.196
+     0.173
     ],
     [
      3000,
-     0.166
+     0.158
     ]
    ],
    "datasheet": "https://www.mouser.com/datasheet/3/40/1/mf_nsmf.pdf",
@@ -932,13 +936,13 @@
   }
  },
  "Mouser:534-3568": {
-  "t": 1795061365.7438507,
+  "t": 1796150538.9048567,
   "r": {
    "found": true,
    "shop_pn": "534-3568",
    "mpn": "3568",
    "mfr": "Keystone Electronics",
-   "stock": 132266,
+   "stock": 128748,
    "lifecycle": "",
    "lead": "122 Days",
    "min": 1,
@@ -988,7 +992,7 @@
   }
  },
  "Mouser:571-1-776261-1": {
-  "t": 1795061368.0233927,
+  "t": 1796150541.0360134,
   "r": {
    "found": true,
    "shop_pn": "571-1-776261-1",
@@ -1040,13 +1044,13 @@
   }
  },
  "Mouser:710-61300211121": {
-  "t": 1795061369.9920678,
+  "t": 1796150543.179035,
   "r": {
    "found": true,
    "shop_pn": "710-61300211121",
    "mpn": "61300211121",
    "mfr": "Wurth Elektronik",
-   "stock": 327508,
+   "stock": 312923,
    "lifecycle": "",
    "lead": "112 Days",
    "min": 1,
@@ -1084,13 +1088,13 @@
   }
  },
  "Mouser:710-74438357047": {
-  "t": 1795061372.0553536,
+  "t": 1796150545.4118614,
   "r": {
    "found": true,
    "shop_pn": "710-74438357047",
    "mpn": "74438357047",
    "mfr": "Wurth Elektronik",
-   "stock": 11569,
+   "stock": 21266,
    "lifecycle": "",
    "lead": "294 Days",
    "min": 1,
@@ -1124,13 +1128,13 @@
   }
  },
  "Mouser:726-IPD025N06NATMA1": {
-  "t": 1795061374.140586,
+  "t": 1796150547.7010684,
   "r": {
    "found": true,
    "shop_pn": "726-IPD025N06NATMA1",
    "mpn": "IPD025N06NATMA1",
    "mfr": "Infineon Technologies",
-   "stock": 6160,
+   "stock": 6140,
    "lifecycle": "",
    "lead": "119 Days",
    "min": 1,
@@ -1161,20 +1165,20 @@
      1.15
     ]
    ],
-   "datasheet": "https://www.mouser.com/datasheet/3/70/1/infineon_ipd025n06n_datasheet_en.pdf",
+   "datasheet": "https://www.mouser.com/datasheet/3/70/2/infineon_ipd025n06n_datasheet_en.pdf",
    "url": "https://www.mouser.com/en/ProductDetail/Infineon-Technologies/IPD025N06NATMA1?qs=4MqXaUMeF55b%252Binfvn%2FsRw%3D%3D",
    "replacement": "",
    "desc": "MOSFETs N-Ch 60V 90A DPAK-2"
   }
  },
  "Mouser:726-IPD50P04P4L11AT2": {
-  "t": 1795061376.2464128,
+  "t": 1796150549.3733041,
   "r": {
    "found": true,
    "shop_pn": "726-IPD50P04P4L11AT2",
    "mpn": "IPD50P04P4L11ATMA2",
    "mfr": "Infineon Technologies",
-   "stock": 18145,
+   "stock": 15632,
    "lifecycle": "",
    "lead": "84 Days",
    "min": 1,
@@ -1216,13 +1220,13 @@
   }
  },
  "Mouser:603-RC0805FR-071KL": {
-  "t": 1795061378.4517853,
+  "t": 1796150551.607724,
   "r": {
    "found": true,
    "shop_pn": "603-RC0805FR-071KL",
    "mpn": "RC0805FR-071KL",
    "mfr": "YAGEO",
-   "stock": 1883163,
+   "stock": 1877069,
    "lifecycle": "",
    "lead": "112 Days",
    "min": 1,
@@ -1246,6 +1250,10 @@
     ],
     [
      5000,
+     0.006
+    ],
+    [
+     25000,
      0.005
     ]
    ],
@@ -1304,13 +1312,13 @@
   }
  },
  "Mouser:603-RC0805FR-0710KL": {
-  "t": 1795061382.5627859,
+  "t": 1796150556.2208226,
   "r": {
    "found": true,
    "shop_pn": "603-RC0805FR-0710KL",
    "mpn": "RC0805FR-0710KL",
    "mfr": "YAGEO",
-   "stock": 4342955,
+   "stock": 4261669,
    "lifecycle": "",
    "lead": "112 Days",
    "min": 1,
@@ -1352,13 +1360,13 @@
   }
  },
  "Mouser:603-RC0805FR-0718KL": {
-  "t": 1795061384.8932004,
+  "t": 1796150557.998302,
   "r": {
    "found": true,
    "shop_pn": "603-RC0805FR-0718KL",
    "mpn": "RC0805FR-0718KL",
    "mfr": "YAGEO",
-   "stock": 54358,
+   "stock": 48458,
    "lifecycle": "",
    "lead": "112 Days",
    "min": 1,
@@ -1382,6 +1390,10 @@
     ],
     [
      5000,
+     0.007
+    ],
+    [
+     10000,
      0.006
     ],
     [
@@ -1396,13 +1408,13 @@
   }
  },
  "Mouser:603-RC0805FR-07120RL": {
-  "t": 1795061386.7839258,
+  "t": 1796150559.9918709,
   "r": {
    "found": true,
    "shop_pn": "603-RC0805FR-07120RL",
    "mpn": "RC0805FR-07120RL",
    "mfr": "YAGEO",
-   "stock": 541435,
+   "stock": 533515,
    "lifecycle": "",
    "lead": "112 Days",
    "min": 1,
@@ -1492,13 +1504,13 @@
   }
  },
  "Mouser:603-RC0805FR-074K7L": {
-  "t": 1795061390.932556,
+  "t": 1796150564.3564277,
   "r": {
    "found": true,
    "shop_pn": "603-RC0805FR-074K7L",
    "mpn": "RC0805FR-074K7L",
    "mfr": "YAGEO",
-   "stock": 691159,
+   "stock": 173279,
    "lifecycle": "",
    "lead": "112 Days",
    "min": 1,
@@ -1540,13 +1552,13 @@
   }
  },
  "Mouser:603-RC0805FR-0710RL": {
-  "t": 1795061392.9135485,
+  "t": 1796150566.3571472,
   "r": {
    "found": true,
    "shop_pn": "603-RC0805FR-0710RL",
    "mpn": "RC0805FR-0710RL",
    "mfr": "YAGEO",
-   "stock": 432531,
+   "stock": 409167,
    "lifecycle": "",
    "lead": "112 Days",
    "min": 1,
@@ -1588,13 +1600,13 @@
   }
  },
  "Mouser:603-RC0805FR-07100KL": {
-  "t": 1795061395.6066735,
+  "t": 1796150568.4986591,
   "r": {
    "found": true,
    "shop_pn": "603-RC0805FR-07100KL",
    "mpn": "RC0805FR-07100KL",
    "mfr": "YAGEO",
-   "stock": 1440868,
+   "stock": 1383531,
    "lifecycle": "",
    "lead": "112 Days",
    "min": 1,
@@ -1636,13 +1648,13 @@
   }
  },
  "Mouser:603-RC0805FR-0715KL": {
-  "t": 1795061397.4411166,
+  "t": 1796150570.444442,
   "r": {
    "found": true,
    "shop_pn": "603-RC0805FR-0715KL",
    "mpn": "RC0805FR-0715KL",
    "mfr": "YAGEO",
-   "stock": 343485,
+   "stock": 353044,
    "lifecycle": "",
    "lead": "112 Days",
    "min": 1,
@@ -1684,13 +1696,13 @@
   }
  },
  "Mouser:71-WSLP25125L000FEA": {
-  "t": 1795061399.272722,
+  "t": 1796150572.9009397,
   "r": {
    "found": true,
    "shop_pn": "71-WSLP25125L000FEA",
    "mpn": "WSLP25125L000FEA",
    "mfr": "Vishay / Dale",
-   "stock": 43778,
+   "stock": 49854,
    "lifecycle": "",
    "lead": "350 Days",
    "min": 1,
@@ -1744,13 +1756,13 @@
   }
  },
  "Mouser:595-TCAN1042VDRQ1": {
-  "t": 1795061401.681111,
+  "t": 1796150574.9504259,
   "r": {
    "found": true,
    "shop_pn": "595-TCAN1042VDRQ1",
    "mpn": "TCAN1042VDRQ1",
    "mfr": "Texas Instruments",
-   "stock": 1157,
+   "stock": 1146,
    "lifecycle": "",
    "lead": "182 Days",
    "min": 1,
@@ -1800,15 +1812,15 @@
   }
  },
  "Mouser:713-113991114": {
-  "t": 1795061403.4573116,
+  "t": 1796150577.0404983,
   "r": {
    "found": true,
    "shop_pn": "713-113991114",
    "mpn": "113991114",
    "mfr": "Seeed Studio",
-   "stock": 1986,
+   "stock": 1651,
    "lifecycle": "",
-   "lead": "98 Days",
+   "lead": "14 Days",
    "min": 1,
    "mult": 1,
    "breaks": [
@@ -1824,13 +1836,13 @@
   }
  },
  "Mouser:595-INA240A1DR": {
-  "t": 1795061405.6822913,
+  "t": 1796150579.1952686,
   "r": {
    "found": true,
    "shop_pn": "595-INA240A1DR",
    "mpn": "INA240A1DR",
    "mfr": "Texas Instruments",
-   "stock": 62,
+   "stock": 0,
    "lifecycle": "",
    "lead": "182 Days",
    "min": 1,
@@ -1876,13 +1888,13 @@
   }
  },
  "Mouser:576-0297015.WXNV": {
-  "t": 1795061407.723317,
+  "t": 1796150581.27237,
   "r": {
    "found": true,
    "shop_pn": "576-0297015.WXNV",
    "mpn": "0297015.WXNV",
    "mfr": "Littelfuse",
-   "stock": 32982,
+   "stock": 32528,
    "lifecycle": "",
    "lead": "84 Days",
    "min": 1,
@@ -1902,7 +1914,7 @@
     ],
     [
      100,
-     0.23
+     0.231
     ],
     [
      250,
@@ -1911,10 +1923,6 @@
     [
      500,
      0.191
-    ],
-    [
-     1000,
-     0.19
     ],
     [
      3000,
@@ -1932,13 +1940,13 @@
   }
  },
  "Mouser:710-60900213421": {
-  "t": 1795061409.8020637,
+  "t": 1796150583.2711008,
   "r": {
    "found": true,
    "shop_pn": "710-60900213421",
    "mpn": "60900213421",
    "mfr": "Wurth Elektronik",
-   "stock": 265914,
+   "stock": 258304,
    "lifecycle": "",
    "lead": "98 Days",
    "min": 1,
@@ -1968,7 +1976,7 @@
   }
  },
  "Mouser:AP63205WU-7": {
-  "t": 1795061411.774139,
+  "t": 1796150585.5301814,
   "r": {
    "found": true,
    "shop_pn": "621-AP63205WU-7",
@@ -2064,13 +2072,13 @@
   }
  },
  "DigiKey:AP63205WU-7": {
-  "t": 1795061430.558672,
+  "t": 1796150584.3543634,
   "r": {
    "found": true,
    "shop_pn": "AP63205WU-7DICT-ND",
    "mpn": "AP63205WU-7",
    "mfr": "Diodes Incorporated",
-   "stock": 3426,
+   "stock": 0,
    "lifecycle": "Active",
    "lead": "32 weeks",
    "min": 1,
@@ -2078,23 +2086,23 @@
    "breaks": [
     [
      1,
-     0.99
+     0.93
     ],
     [
      10,
-     0.702
+     0.663
     ],
     [
      25,
-     0.6316
+     0.5956
     ],
     [
      50,
-     0.5888
+     0.5554
     ],
     [
      100,
-     0.5536
+     0.5222
     ]
    ],
    "datasheet": "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf",
@@ -2104,13 +2112,13 @@
   }
  },
  "DigiKey:UCC27517ADBVR": {
-  "t": 1795061452.1379406,
+  "t": 1796150587.3016245,
   "r": {
    "found": true,
    "shop_pn": "296-41037-1-ND",
    "mpn": "UCC27517ADBVR",
    "mfr": "Texas Instruments",
-   "stock": 8427,
+   "stock": 7693,
    "lifecycle": "Active",
    "lead": "26 weeks",
    "min": 1,
@@ -2118,31 +2126,31 @@
    "breaks": [
     [
      1,
-     1.06
+     1.13
     ],
     [
      10,
-     0.766
+     0.811
     ],
     [
      25,
-     0.6912
+     0.7324
     ],
     [
      100,
-     0.6093
+     0.6458
     ],
     [
      250,
-     0.57024
+     0.60448
     ],
     [
      500,
-     0.54672
+     0.57952
     ],
     [
      1000,
-     0.53244
+     0.56439
     ]
    ],
    "datasheet": "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fucc27517a",
@@ -2452,7 +2460,7 @@
   }
  },
  "DigiKey:C3225X7R1H106K250AC": {
-  "t": 1795061495.9708312,
+  "t": 1796150500.5064163,
   "r": {
    "found": true,
    "shop_pn": "445-C3225X7R1H106K250ACCT-ND",
@@ -2648,7 +2656,7 @@
   }
  },
  "DigiKey:INA240A1DR": {
-  "t": 1795061500.7613754,
+  "t": 1796150580.5262082,
   "r": {
    "found": true,
    "shop_pn": "296-51172-1-ND",
@@ -3952,13 +3960,13 @@
   }
  },
  "Mouser:603-RC1206FR-072K49L": {
-  "t": 1795066512.7844164,
+  "t": 1796150553.7312117,
   "r": {
    "found": true,
    "shop_pn": "603-RC1206FR-072K49L",
    "mpn": "RC1206FR-072K49L",
    "mfr": "YAGEO",
-   "stock": 11602,
+   "stock": 11251,
    "lifecycle": "",
    "lead": "112 Days",
    "min": 1,
@@ -4000,13 +4008,13 @@
   }
  },
  "Mouser:603-RC1206FR-07680RL": {
-  "t": 1795066515.0309684,
+  "t": 1796150562.2451646,
   "r": {
    "found": true,
    "shop_pn": "603-RC1206FR-07680RL",
    "mpn": "RC1206FR-07680RL",
    "mfr": "YAGEO",
-   "stock": 148418,
+   "stock": 147508,
    "lifecycle": "",
    "lead": "112 Days",
    "min": 1,
@@ -4037,7 +4045,7 @@
      0.009
     ],
     [
-     25000,
+     50000,
      0.008
     ]
    ],
@@ -4045,6 +4053,50 @@
    "url": "https://www.mouser.com/en/ProductDetail/YAGEO/RC1206FR-07680RL?qs=bz%2FLPVPAsTJ33YljGmSB%2Fg%3D%3D",
    "replacement": "",
    "desc": "Thick Film Resistors - SMD General Purpose Chip Resistor 1206, 680Ohms, 1%, 1/4W"
+  }
+ },
+ "Mouser:187-CL32B106KBJNNNE": {
+  "t": 1796151060.7355297,
+  "r": {
+   "found": true,
+   "shop_pn": "187-CL32B106KBJNNNE",
+   "mpn": "CL32B106KBJNNNE",
+   "mfr": "Samsung Electro-Mechanics",
+   "stock": 852,
+   "lifecycle": "",
+   "lead": "364 Days",
+   "min": 1,
+   "mult": 1,
+   "breaks": [
+    [
+     1,
+     0.69
+    ],
+    [
+     10,
+     0.428
+    ],
+    [
+     50,
+     0.326
+    ],
+    [
+     100,
+     0.294
+    ],
+    [
+     500,
+     0.241
+    ],
+    [
+     1000,
+     0.215
+    ]
+   ],
+   "datasheet": "",
+   "url": "https://www.mouser.com/en/ProductDetail/Samsung-Electro-Mechanics/CL32B106KBJNNNE?qs=349EhDEZ59rXK%2FOM74I5cg%3D%3D",
+   "replacement": "",
+   "desc": "Multilayer Ceramic Capacitors MLCC - SMD/SMT 10uF+/-10% 50V X7R 3 1210"
   }
  }
 }

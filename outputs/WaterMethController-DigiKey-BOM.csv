@@ -1,3 +1,2 @@
 Manufacturer Part Number,Manufacturer,Quantity,Qty per board,Customer Reference,Description
-AP63205WU-7,Diodes Incorporated,2,1,U1,"12 V -> 5 V 2 A buck regulator, fixed 5 V | alternate: AP63205QWU-7 (automotive grade of the same chip)"
 UCC27517ADBVR,Texas Instruments,4,2,U3 U6,"Low-side MOSFET gate driver, non-inverting (IN- tied to GND) | alternate: UCC27517ADBVT (250-piece reel) or UCC27517ADBVRG4 - same chip. NOT MCP1416 (different pinout) or FAN3111C (CMOS input, will not see 3.3 V logic)"

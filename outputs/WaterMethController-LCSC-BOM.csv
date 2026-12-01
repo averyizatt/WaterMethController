@@ -1,0 +1,3 @@
+LCSC Part Number,Manufacturer Part Number,Manufacturer,Quantity,Qty per board,Customer Reference,Description
+C2071056,AP63205WU-7,Diodes Incorporated,2,1,U1,"12 V -> 5 V 2 A buck regulator, fixed 5 V | alternate: AP63205QWU-7 (automotive grade of the same chip)"
+C2060769,INA240A1DR,Texas Instruments,2,1,U5,"PWM-rejecting current-sense amplifier, gain 20 | alternate: INA240A1D (same chip in tubes), INA240A1QDRQ1 (automotive grade); in stock at Mouser: ADI AD8418AWBRZ-RL (same SOIC-8 pinout and gain 20, but bend pin 4 up before soldering - ADI says NC must not be connected and this board grounds pin 4)"

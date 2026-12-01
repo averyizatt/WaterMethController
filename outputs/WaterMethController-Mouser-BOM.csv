@@ -1,5 +1,5 @@
 Mouser Part Number,Mfr Part Number,Manufacturer,Quantity,Qty per board,Customer Reference,Description
-810-C3225X7R1H106250,C3225X7R1H106K250AC,TDK,2,1,C1,10uF 50V | alternate: Samsung CL32B106KBJNNNE (10 uF 50 V X7R 1210)
+187-CL32B106KBJNNNE,CL32B106KBJNNNE,Samsung Electro-Mechanics,2,1,C1,10uF 50V | alternate: TDK C3225X7R1H106K250AC (the original 10 uF 50 V X7R 1210)
 187-CL21B104KBCNNNC,CL21B104KBCNNNC,Samsung Electro-Mechanics,26,13,C2 C3 C7 C8 C9 C10 C11 C12 C13 C16 C17 C18 C19,100nF 50V
 187-CL31A226MOHNNNE,CL31A226MOHNNNE,Samsung Electro-Mechanics,4,2,C4 C5,22uF 16V | alternate: Yageo CC1206MKX5R7BB226 (22 uF 16 V X5R 1206)
 603-CC805KKX5R8BB106,CC0805KKX5R8BB106,Yageo,10,1,C6,10uF 25V | alternate: Yageo CC0805KKX5R7BB106 (16 V version of the same part)
@@ -37,6 +37,5 @@ Mouser Part Number,Mfr Part Number,Manufacturer,Quantity,Qty per board,Customer 
 71-WSLP25125L000FEA,WSLP25125L000FEA,Vishay Dale,2,1,R22,Pump current shunt
 595-TCAN1042VDRQ1,TCAN1042VDRQ1,Texas Instruments,2,1,U2,"CAN FD transceiver, automotive, 3.3 V logic via VIO, STB tied low = always on (MCP2562 symbol used for its identical pinout) | alternate: Microchip ATA6563-GAQW1 or MCP2562FD-E/SN, NXP TJA1051T/3/1J (all SOIC-8 with VIO on pin 5, same pinout)"
 713-113991114,113991114,Seeed Studio,2,1,U4,Controller module | alternate: XIAO ESP32S3 with pre-soldered headers (not for SMD)
-595-INA240A1DR,INA240A1DR,Texas Instruments,2,1,U5,"PWM-rejecting current-sense amplifier, gain 20 | alternate: INA240A1D (same chip in tubes), INA240A1QDRQ1 (automotive grade)"
 576-0297015.WXNV,0297015.WXNV,Littelfuse,3,1,F3,15 A MINI blade fuse for the holder
 710-60900213421,60900213421,Wurth Elektronik,2,1,JP4,2.54 mm jumper shunt for CAN termination (fits the Wurth 61300211121 header)

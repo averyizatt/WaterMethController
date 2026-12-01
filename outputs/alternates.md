@@ -2,16 +2,24 @@
 
 From DigiKey's substitutes list. Candidates only: check pinout and ratings before using one.
 
-## D1 SMBJ24A (TVS DIODE 24VWM 38.9VC DO214AA)
+## C1 C3225X7R1H106K250AC (COMMERCIAL GRADE GENERAL PURPOSE)
 
 | MPN | Maker | Type | Stock | Price | Same package? | Description |
 |---|---|---|---|---|---|---|
-| SMBJ24A-13-F | Diodes Incorporated | Direct | 88453 | $0.63 | yes | TVS DIODE 24VWM 38.9VC SMB |
-| SMBJ24A-TR | STMicroelectronics | Similar | 13311 | $0.68 | yes | TVS DIODE 24VWM 38.9VC SMB |
-| SMBJ24A | Taiwan Semiconductor Corporation | Similar | 8263 | $0.63 | yes | TVS DIODE 24VWM 38.9VC DO214AA |
-| SMBJ22A/TR13 | YAGEO | Similar | 7404 | $0.4 | yes | TVS DIODE 22VWM 35.5VC DO214AA |
-| P6SMB27A | Taiwan Semiconductor Corporation | Similar | 5990 | $0.67 | yes | TVS DIODE 23.1VWM 37.5V DO214AA |
-| P6SMBJ24A | Diotec Semiconductor | Similar | 5053 | $0.38 | yes | TVS DIODE 24VWM 38.9VC DO214AA |
-| P6SMBJ24A_R1_00001 | Panjit International Inc. | Similar | 444 | $0.49 | yes | TVS DIODE 24VWM 38.9VC DO214AA |
-| SMBJ22A/TR7 | YAGEO | Similar | 0 | $0.11522 | yes | TVS DIODE 22VWM 35.5VC DO214AA |
+| CL32B106KBJNNNE | Samsung Electro-Mechanics | Parametric Equivalent | 285559 | $0.69 | ? | CAP CER 10UF 50V X7R 1210 |
+| GMT32X7R106K50NT1 | Cal-Chip Electronics, Inc. | Parametric Equivalent | 163222 | $0.1935 | ? | CAP CER 10UF 50V X7R 1210 |
+| CL32B106KBJNNWE | Samsung Electro-Mechanics | Parametric Equivalent | 163050 | $0.75 | ? | CAP CER 10UF 50V X7R 1210 |
+| GMC32X7R106K50NT | Cal-Chip Electronics, Inc. | Parametric Equivalent | 81039 | $0.96 | ? | CAP1210 X7R 10UF 10% 50V |
+| CC1210KKX7R9BB106 | YAGEO | Parametric Equivalent | 56347 | $1.59 | ? | CAP CER 10UF 50V X7R 1210 |
+| CNC6P1X7R1H106K250AE | TDK | Parametric Equivalent | 16540 | $1.31 | ? | CAP 1210 X7R 50V 10UF 10% 2.50MM |
+| UMJ325KB7106KMHP | Taiyo Yuden | Parametric Equivalent | 13878 | $1.16 | ? | CAP CER 10UF 50V X7R 1210 |
+| MCASU32MAB7106KPNA01 | Taiyo Yuden | Parametric Equivalent | 2995 | $0.88 | ? | CAP CER 10UF 50V X7R 1210 |
+
+## U5 INA240A1DR (IC OP AMP 1CH 8-SOIC)
+
+No substitutes listed (HTTP 200).
+
+## U1 AP63205WU-7 (IC REG BUCK 5V 2A TSOT23-6)
+
+No substitutes listed (HTTP 200).
 

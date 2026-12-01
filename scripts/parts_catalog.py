@@ -51,7 +51,7 @@ CAPS = {
     ("10uF 25V", "0805"): ("Yageo", "CC0805KKX5R8BB106"),                    # 25 V X5R; TDK C2012X5R1C106K085AC is not for new designs
     ("22uF 16V", "1206"): ("Samsung Electro-Mechanics", "CL31A226MOHNNNE"),  # 16 V X5R 20 %, Mouser 58k Nov 2026
     ("10uF 50V", "1206"): ("Murata", "GRT31CR61H106KE01L"),                  # 50 V X5R automotive (AEC-Q200), Mouser 56k Nov 2026
-    ("10uF 50V", "1210"): ("TDK", "C3225X7R1H106K250AC"),                    # 50 V X7R, Mouser 3k Nov 2026
+    ("10uF 50V", "1210"): ("Samsung Electro-Mechanics", "CL32B106KBJNNNE"),  # 50 V X7R; TDK C3225X7R1H106K250AC out everywhere Dec 2026 (224-day lead)
 }
 
 # things that are not on the board but are needed to use it (for the ordering list only)
@@ -64,12 +64,16 @@ EXTRAS = [
 
 # parts bought from DigiKey instead of Mouser (out of stock at Mouser)
 SPARES = {"0297015.WXNV": 1}    # buy one spare blade fuse per order
-DIGIKEY = {"UCC27517ADBVR", "AP63205WU-7"}
+DIGIKEY = {"UCC27517ADBVR"}
+# parts neither Mouser nor DigiKey has (Dec 2026: AP63205WU-7 224-day lead, INA240A1DR 182-day lead at Mouser,
+# 0 at DigiKey).  LCSC had 36k / 1k in stock.  Their LCSC numbers are in LCSC below.
+LCSC_ORDER = {"AP63205WU-7", "INA240A1DR"}
 
 # Mouser's own catalog numbers for the Mouser BOM, so their BOM tool matches exactly.  A bare manufacturer
 # number can match the wrong maker: "3568" matched a Heyco vent plug, SMBJ24A is made by five companies.
 MOUSER_PN = {
     "C3225X7R1H106K250AC": "810-C3225X7R1H106250", "CL21B104KBCNNNC": "187-CL21B104KBCNNNC",
+    "CL32B106KBJNNNE": "187-CL32B106KBJNNNE",
     "CL31A226MOHNNNE": "187-CL31A226MOHNNNE", "CC0805KKX5R8BB106": "603-CC805KKX5R8BB106",
     "CC0805KKX7R9BB105": "603-CC805KKX7R9BB105", "EEH-ZA1H101P": "667-EEH-ZA1H101P",
     "GRT31CR61H106KE01L": "81-GRT31CR61H106KE1L", "SMBJ24A": "576-SMBJ24A", "B340A-13-F": "621-B340A-F",
@@ -90,7 +94,9 @@ for _v in ("2K49L", "680RL"):
 ALT = {
     "U2": "Microchip ATA6563-GAQW1 or MCP2562FD-E/SN, NXP TJA1051T/3/1J (all SOIC-8 with VIO on pin 5, same pinout)",
     "U1": "AP63205QWU-7 (automotive grade of the same chip)",
-    "U5": "INA240A1D (same chip in tubes), INA240A1QDRQ1 (automotive grade)",
+    "U5": "INA240A1D (same chip in tubes), INA240A1QDRQ1 (automotive grade); in stock at Mouser: ADI AD8418AWBRZ-RL "
+          "(same SOIC-8 pinout and gain 20, but bend pin 4 up before soldering - ADI says NC must not be connected "
+          "and this board grounds pin 4)",
     "Q3": "IPD85P04P4-07 (7.3 mohm, standard-level gate - fine with the 10 V gate clamp), SQD50P04-09L-GE3 (Vishay)",
     "L1": "Coilcraft XGL4030-472MEC or XAL4030-472MEC (same pads)",
     "D5": "SZNUP2105LT1G (automotive grade) or ST ESDCAN24-2BLY (same SOT-23 pinout)",
@@ -102,7 +108,7 @@ ALT = {
     "C6": "Yageo CC0805KKX5R7BB106 (16 V version of the same part)",
     "C14": "Taiyo Yuden UMK212B7105KG-T (1 uF 50 V X7R 0805)",
     "C22": "TDK C3216X5R1H106K160AB (10 uF 50 V X5R 1206)",
-    "C1": "Samsung CL32B106KBJNNNE (10 uF 50 V X7R 1210)",
+    "C1": "TDK C3225X7R1H106K250AC (the original 10 uF 50 V X7R 1210)",
     "JP4": "Samtec TSW-102-07-G-S or Amphenol 77311-118-02LF (any 2-pin 2.54 mm vertical header)",
     "U3": "UCC27517ADBVT (250-piece reel) or UCC27517ADBVRG4 - same chip. NOT MCP1416 (different pinout) or FAN3111C (CMOS input, will not see 3.3 V logic)",
 }
@@ -129,6 +135,7 @@ def lookup(p):
 #     python scripts/jlc_assembly.py --economy --estimate 5  plain passives swapped for JLCPCB "basic" parts
 LCSC = {
     "C3225X7R1H106K250AC": "C138687",   # TDK out of stock at JLCPCB: Samsung CL32B106KBJNNNE (the listed alternate)
+    "CL32B106KBJNNNE": "C138687",
     "CL21B104KBCNNNC": "C1711", "CL31A226MOHNNNE": "C1934",
     "CC0805KKX5R8BB106": ("C15850", "basic"),   # Yageo: 14 left, 161 minimum - Samsung CL21A106KAYNNNE, same 10 uF 25 V X5R
     "CC0805KKX7R9BB105": "C91185", "EEH-ZA1H101P": "C109086", "GRT31CR61H106KE01L": "C417124",
