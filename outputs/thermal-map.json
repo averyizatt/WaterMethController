@@ -1,0 +1,108 @@
+{
+ "project": "WaterMethController",
+ "ambient_C": 85.0,
+ "air_C": 85.0,
+ "enclosed": false,
+ "settings": "horizontal board in still air",
+ "board_max_C": 120.6,
+ "hot_at_mm": [
+  145.3,
+  99.3
+ ],
+ "mean_rise_K": 18.1,
+ "heat_W": 3.225,
+ "over_limit": 0,
+ "cell_mm": 0.25,
+ "layers": 2,
+ "seconds": 5.4,
+ "parts": [
+  {
+   "ref": "D6",
+   "value": "15V",
+   "watts": 0.146,
+   "pad_C": 108.6,
+   "tj_C": 130.5,
+   "limit_C": 150,
+   "verdict": "WARM",
+   "datasheet_tj_C": 134.3,
+   "pct_rating": null
+  },
+  {
+   "ref": "U1",
+   "value": "AP63205WU",
+   "watts": 0.35,
+   "pad_C": 111.6,
+   "tj_C": 122.1,
+   "limit_C": 160,
+   "verdict": "OK",
+   "datasheet_tj_C": 116.2,
+   "pct_rating": null
+  },
+  {
+   "ref": "Q3",
+   "value": "IPD50P04P4L-11",
+   "watts": 0.987,
+   "pad_C": 118.6,
+   "tj_C": 121.6,
+   "limit_C": 175,
+   "verdict": "OK",
+   "datasheet_tj_C": 146.2,
+   "pct_rating": null
+  },
+  {
+   "ref": "D7",
+   "value": "STPS1045B",
+   "watts": 0.866,
+   "pad_C": 117.0,
+   "tj_C": 119.6,
+   "limit_C": 150,
+   "verdict": "OK",
+   "datasheet_tj_C": 128.3,
+   "pct_rating": null
+  },
+  {
+   "ref": "R22",
+   "value": "5mR 3W",
+   "watts": 0.493,
+   "pad_C": 113.8,
+   "tj_C": 115.8,
+   "limit_C": null,
+   "verdict": "OK",
+   "datasheet_tj_C": null,
+   "pct_rating": 36
+  },
+  {
+   "ref": "Q1",
+   "value": "IPD025N06N",
+   "watts": 0.263,
+   "pad_C": 112.6,
+   "tj_C": 113.3,
+   "limit_C": 175,
+   "verdict": "OK",
+   "datasheet_tj_C": 95.5,
+   "pct_rating": null
+  },
+  {
+   "ref": "R16",
+   "value": "680R",
+   "watts": 0.109,
+   "pad_C": 108.2,
+   "tj_C": 108.8,
+   "limit_C": null,
+   "verdict": "WARM",
+   "datasheet_tj_C": null,
+   "pct_rating": 81
+  },
+  {
+   "ref": "Q2",
+   "value": "IPD025N06N",
+   "watts": 0.01,
+   "pad_C": 101.4,
+   "tj_C": 101.4,
+   "limit_C": 175,
+   "verdict": "OK",
+   "datasheet_tj_C": 85.4,
+   "pct_rating": null
+  }
+ ]
+}
